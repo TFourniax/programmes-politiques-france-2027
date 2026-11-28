@@ -1,31 +1,38 @@
 {
   "errors": [],
-  "generated_at": "2026-11-28T09:04:31+00:00",
+  "generated_at": "2026-11-28T21:07:08+00:00",
   "partial": 0,
   "processed": 4,
-  "promoted": 0,
-  "proposals_created": 0,
+  "promoted": 1,
+  "proposals_created": 1,
   "provenance_updates": 0,
   "results": [
     {
-      "sha256": "bdcd4e1ba629b3680b94c4fdae6ba9a3160be03dc383aaaa4e7224bf8910f288",
-      "status": "not_confirmed",
-      "url": "https://www.youtube.com/shorts/IOZ8UyfbbWE"
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/juan-branco/2026-11-28-3afad0ff755a.md",
+      "proposals": [
+        "proposals/auto/economie-finances/auto-juan-branco-economie-finances-01bcdad48a4c.md"
+      ],
+      "sha256": "cc2672977d27fa904ee3e0ff96d4b0e1ab51ca61aa3007dd3677a0b1e8edc77d",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://www.youtube.com/shorts/KNfCtoWzYbU",
+      "verified_at": "2026-11-28T21:06:58+00:00"
     },
     {
-      "sha256": "fb16b1a76aa32f231e294153aa9d52f64de093180a7c9662958557807745b3b8",
+      "sha256": "4382fc7b6177c1582a9c4c01c1f4c5c6d22c4fb9426b42b2dadb30cc10b33951",
       "status": "not_confirmed",
-      "url": "https://www.youtube.com/shorts/L-erLsxQU3k"
+      "url": "https://www.youtube.com/shorts/-92TqX6ZeL0"
     },
     {
-      "sha256": "537cf6c6a21d1137a5737c90a9d316272216b78039eefc9490b8f6b43cd607f4",
+      "sha256": "99c55bcb1694c9927432e3b03a99c5a1474fca395cfd62bf3ba42b9e8874bc2a",
       "status": "not_confirmed",
-      "url": "https://www.youtube.com/shorts/HEoy1-ja3bs"
+      "url": "https://www.youtube.com/shorts/3FPq68BbZm8"
     },
     {
-      "sha256": "5b5e5f03078bbc9943b34c11a785bf25d4de52b1c1e05730cfe36a7ee00d9098",
+      "sha256": "8133094e639b96b2ba82f745edf3af91fa7081d9760973f27f69684111c0b3c2",
       "status": "not_confirmed",
-      "url": "https://www.youtube.com/shorts/jL1JOgl86Oc"
+      "url": "https://www.youtube.com/shorts/2at8nzavxSQ"
     }
   ],
   "status_updates": 0

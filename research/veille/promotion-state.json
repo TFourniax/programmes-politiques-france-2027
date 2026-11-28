@@ -5,6 +5,11 @@
       "source_url": "https://parti-equinoxe.fr/programme-2027/",
       "verified_at": "2026-11-08T07:33:47+00:00"
     },
+    "01bcdad48a4ca068e3fdaa682eae0e1ce35932964cdba1c17a09a0d215cc01f0": {
+      "proposal_id": "auto-juan-branco-economie-finances-01bcdad48a4c",
+      "source_url": "https://www.youtube.com/shorts/KNfCtoWzYbU",
+      "verified_at": "2026-11-28T21:06:58+00:00"
+    },
     "01c008d2181d2ab84fbeb8b9ae59338ae39d4c0c9ba88bb78c5090fb27caffd5": {
       "proposal_id": "auto-la-france-insoumise-ecologie-energie-01c008d2181d",
       "source_url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/",
@@ -3273,7 +3278,7 @@
   },
   "last_error_count": 0,
   "last_processed_count": 3,
-  "last_run_at": "2026-11-28T09:04:24+00:00",
+  "last_run_at": "2026-11-28T21:06:51+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -6018,6 +6023,26 @@
       "total": 1,
       "updated_at": "2026-10-03T12:42:44+00:00",
       "url": "https://www.youtube.com/watch?v=IbgQp18l998"
+    },
+    "0a032973eaa4faab7deeead8": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-11-28T21:07:03+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "4382fc7b6177c1582a9c4c01c1f4c5c6d22c4fb9426b42b2dadb30cc10b33951",
+      "source_title": "🔴✊L’UNITÉ AVEC LFI CONTRE L’EXTRÊME DROITE ?",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-11-28T21:07:04+00:00",
+      "url": "https://www.youtube.com/shorts/-92TqX6ZeL0"
     },
     "0a901488d31e931549ca0cf5": {
       "canonical_confirmations": [
@@ -10902,6 +10927,26 @@
       "total": 1,
       "updated_at": "2026-09-29T07:06:39+00:00",
       "url": "https://www.youtube.com/shorts/-GAf9URr70Y"
+    },
+    "1cc3861f7afee05a4a668436": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-11-28T21:06:47+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "053a08fde45982b197811f1fa2493cad7c8ff2bfd74d53de7895967038a6683f",
+      "source_title": "Une nouvelle candidature révolutionnaire pour une nouvelle époque",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-11-28T21:06:49+00:00",
+      "url": "https://www.revolutionpermanente.fr/Une-nouvelle-candidature-revolutionnaire-pour-une-nouvelle-epoque"
     },
     "1d4a4d813343f94f5d066c8e": {
       "canonical_confirmations": [
@@ -18647,6 +18692,65 @@
       "updated_at": "2026-09-22T12:46:11+00:00",
       "url": "https://www.unenouvelleenergie.fr/notre-programme/"
     },
+    "3afad0ff755a52479b01ef8c": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "juan-branco",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Je propose que la France demande une indemnité pour l’usage de son savoir",
+            "relevance": "direct",
+            "statement": "Juan Branco propose que la France demande une indemnité pour l'usage de son savoir par les modèles d'intelligence artificielle pour financer la création et ses propres modèles.",
+            "topic": "economie-finances"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition d'indemnité pour l'usage du savoir par l'IA est explicitement soutenue par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "juan-branco",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Je propose que la France demande une indemnité pour l’usage de son savoir",
+            "relevance": "direct",
+            "statement": "Juan Branco propose que la France demande une indemnité pour l'usage de son savoir par les modèles d'intelligence artificielle pour financer la création et ses propres modèles.",
+            "topic": "economie-finances"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition d'indemnité pour l'usage du savoir par l'IA est explicitement soutenue par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "completed_at": "2026-11-28T21:06:58+00:00",
+      "created_at": "2026-11-28T21:06:51+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "cc2672977d27fa904ee3e0ff96d4b0e1ab51ca61aa3007dd3677a0b1e8edc77d",
+      "source_title": "150 milliards d’euros pour financer la création ? | Juan Branco",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-11-28T21:06:58+00:00",
+      "url": "https://www.youtube.com/shorts/KNfCtoWzYbU"
+    },
     "3b1ce8439647f160461d0eb0": {
       "canonical_confirmations": [
         {
@@ -20939,6 +21043,26 @@
       "total": 1,
       "updated_at": "2026-10-23T22:24:47+00:00",
       "url": "https://rassemblementnational.fr/"
+    },
+    "3ec5eddc83e2f1e250f7543b": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-11-28T21:06:49+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "486d2e5989152e7b0c402b1a4233f84619a7ef58199f65f49896771c818797b3",
+      "source_title": "Plan thématique - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-11-28T21:06:51+00:00",
+      "url": "https://melenchon2027.fr/programme/plan-thematique/"
     },
     "3ed92de66c8f5083b4d09023": {
       "canonical_confirmations": [
@@ -43181,6 +43305,26 @@
       "total": 1,
       "updated_at": "2026-11-15T08:00:59+00:00",
       "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/"
+    },
+    "94e8ce73628e392a7132bb2c": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-11-28T21:07:04+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "99c55bcb1694c9927432e3b03a99c5a1474fca395cfd62bf3ba42b9e8874bc2a",
+      "source_title": "🟣 FÉMINISTES ET LYCÉENS SOLIDAIRES FACE À LA RÉPRESSION",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-11-28T21:07:06+00:00",
+      "url": "https://www.youtube.com/shorts/3FPq68BbZm8"
     },
     "94f075fc60d4ae4115fcbd77": {
       "canonical_confirmations": [],
@@ -72918,6 +73062,26 @@
       "updated_at": "2026-10-24T21:45:42+00:00",
       "url": "https://www.revolutionpermanente.fr/A-88-ans-de-la-fondation-de-la-IVe-Internationale-debats-strategiques-sur-le-Programme-de"
     },
+    "f7aa07dd87b85af6a3d8850a": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-11-28T21:07:06+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "8133094e639b96b2ba82f745edf3af91fa7081d9760973f27f69684111c0b3c2",
+      "source_title": "🔴✊ IL FAUT LUTTER CONTRE LES EXCLUSIONS DES LYCÉENS MOBILISÉS",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-11-28T21:07:08+00:00",
+      "url": "https://www.youtube.com/shorts/2at8nzavxSQ"
+    },
     "f7acc00ced15db9d83dd9716": {
       "canonical_confirmations": [
         {
@@ -74531,7 +74695,7 @@
       "statuses": [],
       "text_truncated": false,
       "total": 1,
-      "updated_at": "2026-11-28T09:03:53+00:00",
+      "updated_at": "2026-11-28T21:06:47+00:00",
       "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/"
     },
     "fbfdd2a6e7e25958dd7bfd81": {
@@ -76919,6 +77083,15 @@
       "status": "promoted",
       "url": "https://rassemblementnational.fr/"
     },
+    "2ed2083c9f2b": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-11-28T21:06:47+00:00",
+      "reason": null,
+      "source_sha256": "6dd9e109b380f611bd98ae54ad9be2c5d206706c60a076148b9e427dca6d3c3b",
+      "status": "not_confirmed",
+      "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/"
+    },
     "2ee1c3dca4dc": {
       "chunks_done": null,
       "chunks_total": 1,
@@ -77989,6 +78162,15 @@
       "source_sha256": "bfd9e9ef84ff76dcaf050e2729f841e7f6907dab609cfa2b7c399fecc42204d8",
       "status": "promoted",
       "url": "https://solutiondemocratique.fr/presidentielle-2027-une-votation-organisee-a-chambery-autour-de-la-candidature-citoyenne-de-clara-egger/"
+    },
+    "4af18eaf461a": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-11-28T21:06:51+00:00",
+      "reason": null,
+      "source_sha256": "486d2e5989152e7b0c402b1a4233f84619a7ef58199f65f49896771c818797b3",
+      "status": "not_confirmed",
+      "url": "https://melenchon2027.fr/programme/plan-thematique/"
     },
     "4b569c637ab7": {
       "chunks_done": null,
@@ -83320,6 +83502,15 @@
       "source_sha256": "c15f0fe118be314113da6e7d4b7d1d59cd28439463506578208d8953500ebc8d",
       "status": "promoted",
       "url": "https://www.unenouvelleenergie.fr/notre-programme/"
+    },
+    "f9787c056031": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-11-28T21:06:49+00:00",
+      "reason": null,
+      "source_sha256": "053a08fde45982b197811f1fa2493cad7c8ff2bfd74d53de7895967038a6683f",
+      "status": "not_confirmed",
+      "url": "https://www.revolutionpermanente.fr/Une-nouvelle-candidature-revolutionnaire-pour-une-nouvelle-epoque"
     },
     "f9d6b01d1776": {
       "chunks_done": null,

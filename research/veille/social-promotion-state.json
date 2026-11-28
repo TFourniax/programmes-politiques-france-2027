@@ -283,6 +283,15 @@
       "status": "not_confirmed",
       "url": "https://www.youtube.com/watch?v=iAjYlBZ__Y8"
     },
+    "0c676bbe4edd83aef205": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-11-28T21:07:02+00:00",
+      "provenance_updates": [],
+      "source_sha256": "cc2672977d27fa904ee3e0ff96d4b0e1ab51ca61aa3007dd3677a0b1e8edc77d",
+      "status": "promoted",
+      "url": "https://www.youtube.com/shorts/KNfCtoWzYbU"
+    },
     "0cbc55d0c8a7734c49c0": {
       "chunks_done": null,
       "chunks_total": null,
@@ -889,6 +898,15 @@
       "source_sha256": "14fd6fa85bcca514dd1519e0f5251aafe61d7b507d02897bf5abea3ac065adc3",
       "status": "not_confirmed",
       "url": "https://www.youtube.com/shorts/iWtC75FZtko"
+    },
+    "32da3b51f61d27bb58e6": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-11-28T21:07:04+00:00",
+      "provenance_updates": [],
+      "source_sha256": "4382fc7b6177c1582a9c4c01c1f4c5c6d22c4fb9426b42b2dadb30cc10b33951",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/-92TqX6ZeL0"
     },
     "32f05987b23fe7b3c8ea": {
       "chunks_done": null,
@@ -2203,6 +2221,15 @@
       "status": "not_confirmed",
       "url": "https://www.youtube.com/watch?v=eXFpfLrJN6w"
     },
+    "7a6cd930560431979985": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-11-28T21:07:06+00:00",
+      "provenance_updates": [],
+      "source_sha256": "99c55bcb1694c9927432e3b03a99c5a1474fca395cfd62bf3ba42b9e8874bc2a",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/3FPq68BbZm8"
+    },
     "7adf722b6574b6ff50b6": {
       "chunks_done": null,
       "chunks_total": null,
@@ -3402,6 +3429,15 @@
       "source_sha256": "e8d8ad0daccf2ce3bcbf92533fc780672457684c72e86e328f5195d67c5b8bfa",
       "status": "not_confirmed",
       "url": "https://www.youtube.com/shorts/abrTYIElsmY"
+    },
+    "c1b3ef654fe9b99eb348": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-11-28T21:07:08+00:00",
+      "provenance_updates": [],
+      "source_sha256": "8133094e639b96b2ba82f745edf3af91fa7081d9760973f27f69684111c0b3c2",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/2at8nzavxSQ"
     },
     "c1b71c77e71ac77e22a4": {
       "chunks_done": null,
@@ -4664,6 +4700,6 @@
   },
   "last_error_count": 0,
   "last_processed_count": 4,
-  "last_run_at": "2026-11-28T09:04:31+00:00",
+  "last_run_at": "2026-11-28T21:07:08+00:00",
   "version": 2
 }
