@@ -8,10 +8,10 @@ Ce rapport est dérivé automatiquement du corpus courant. Il sert à piloter la
 
 - 68 acteurs référencés ;
 - 28 candidatures actives ou déclarées suivies ;
-- 1615 propositions atomiques courantes ;
+- 1625 propositions atomiques courantes ;
 - 179 / 816 cases acteur × thème couvertes (21.9 %) ;
 - 86 / 336 cases candidat actif × thème couvertes (25.6 %) ;
-- 1583 propositions marquées vérifiées ; 153 appuyées par au moins deux documents de preuve.
+- 1593 propositions marquées vérifiées ; 153 appuyées par au moins deux documents de preuve.
 
 ## Priorités documentaires
 
@@ -42,7 +42,7 @@ Ce rapport est dérivé automatiquement du corpus courant. Il sert à piloter la
 - **Fiscalité & redistribution** (`fiscalite-redistribution`) — 15 acteur(s), 83 proposition(s), dernière preuve 2026-11-25.
 - **Économie & finances publiques** (`economie-finances`) — 18 acteur(s), 146 proposition(s), dernière preuve 2026-11-29.
 - **Services publics** (`services-publics`) — 18 acteur(s), 315 proposition(s), dernière preuve 2026-11-25.
-- **Écologie & énergie** (`ecologie-energie`) — 19 acteur(s), 268 proposition(s), dernière preuve 2026-11-26.
+- **Écologie & énergie** (`ecologie-energie`) — 19 acteur(s), 278 proposition(s), dernière preuve 2026-11-29.
 - **Institutions & démocratie** (`institutions-democratie`) — 20 acteur(s), 288 proposition(s), dernière preuve 2026-11-29.
 - **Pouvoir d’achat & travail** (`pouvoir-achat-travail`) — 23 acteur(s), 110 proposition(s), dernière preuve 2026-11-29.
 

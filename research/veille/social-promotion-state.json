@@ -65,6 +65,15 @@
       "status": "not_confirmed",
       "url": "https://www.youtube.com/shorts/59bueV-BWyg"
     },
+    "04f216e1a504c38fada6": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-11-29T21:27:50+00:00",
+      "provenance_updates": [],
+      "source_sha256": "98a8dfdd35204b178ab74f62308960313a320ef2ca25b14eb0742175b5426dbe",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/nTFuXTFi4Yk"
+    },
     "053feee9d7ca3d5372eb": {
       "chunks_done": null,
       "chunks_total": 1,
@@ -2383,6 +2392,24 @@
       "status": "not_confirmed",
       "url": "https://www.youtube.com/shorts/nFtXVIKg-bI"
     },
+    "8490726ec1a352772cfc": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-11-29T21:27:52+00:00",
+      "provenance_updates": [],
+      "source_sha256": "98a8dfdd35204b178ab74f62308960313a320ef2ca25b14eb0742175b5426dbe",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/nTA1ppZ-PqM"
+    },
+    "8492b8127ed1d17e6f0a": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-11-29T21:27:39+00:00",
+      "provenance_updates": [],
+      "source_sha256": "21510c19e68d3fa082049c14d1463dcb765e52cf23ba733547a5cb4456ca2c5f",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/jHG4vPKm86k"
+    },
     "84d44b21e878f88dbccf": {
       "chunks_done": null,
       "chunks_total": null,
@@ -2914,6 +2941,17 @@
       "source_sha256": "7b409d4808f1cc8a4f2cfdce6f2c6dc23a9647bd966c785cc76f9f10a9390802",
       "status": "not_confirmed",
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3n2mfnm4w5227"
+    },
+    "a48d07277ee0eae31119": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-11-29T21:27:48+00:00",
+      "provenance_updates": [
+        "auto-equinoxe-ecologie-energie-72a60779ed53"
+      ],
+      "source_sha256": "21510c19e68d3fa082049c14d1463dcb765e52cf23ba733547a5cb4456ca2c5f",
+      "status": "promoted",
+      "url": "https://www.youtube.com/shorts/-HYR63kuH-Y"
     },
     "a493a8c4d5baa21f6b8e": {
       "chunks_done": null,
@@ -4736,6 +4774,6 @@
   },
   "last_error_count": 0,
   "last_processed_count": 4,
-  "last_run_at": "2026-11-29T08:58:09+00:00",
+  "last_run_at": "2026-11-29T21:27:53+00:00",
   "version": 2
 }

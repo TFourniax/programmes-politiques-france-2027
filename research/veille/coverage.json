@@ -6,18 +6,18 @@
     "actors": 68,
     "declared_or_active_candidates": 28,
     "topics": 12,
-    "current_proposals": 1615,
+    "current_proposals": 1625,
     "covered_actor_topic_cells": 179,
     "total_actor_topic_cells": 816,
     "actor_topic_coverage_ratio": 0.2194,
     "active_candidate_covered_cells": 86,
     "active_candidate_total_cells": 336,
     "active_candidate_topic_coverage_ratio": 0.256,
-    "verified_proposals": 1583,
+    "verified_proposals": 1593,
     "multi_source_proposals": 153,
     "latest_evidence_at": "2026-11-29",
     "certainty_counts": {
-      "explicit": 1586,
+      "explicit": 1596,
       "explicit_but_conditional": 3,
       "explicit_but_underspecified": 26
     }
@@ -995,7 +995,7 @@
       "type": "party",
       "status": null,
       "confidence": null,
-      "current_proposals": 284,
+      "current_proposals": 294,
       "covered_topics": [
         "ecologie-energie",
         "economie-finances",
@@ -1014,7 +1014,7 @@
         "numerique-ia"
       ],
       "latest_evidence_at": "2026-11-26",
-      "verified_proposals": 281,
+      "verified_proposals": 291,
       "multi_source_proposals": 33
     },
     {
@@ -1923,7 +1923,7 @@
         "defense-international",
         "numerique-ia"
       ],
-      "latest_evidence_at": "2026-11-22",
+      "latest_evidence_at": "2026-11-29",
       "verified_proposals": 37,
       "multi_source_proposals": 12
     },
@@ -2019,11 +2019,11 @@
     {
       "id": "ecologie-energie",
       "label": "Écologie & énergie",
-      "current_proposals": 268,
+      "current_proposals": 278,
       "actors_covered": 19,
       "actor_coverage_ratio": 0.2794,
-      "latest_evidence_at": "2026-11-26",
-      "verified_proposals": 262,
+      "latest_evidence_at": "2026-11-29",
+      "verified_proposals": 272,
       "multi_source_proposals": 15
     },
     {

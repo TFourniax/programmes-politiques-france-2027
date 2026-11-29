@@ -1,11 +1,11 @@
 {
   "errors": [],
-  "generated_at": "2026-11-29T08:57:41+00:00",
+  "generated_at": "2026-11-29T21:27:33+00:00",
   "historical_skipped": 0,
   "partial": 0,
   "processed": 3,
   "promoted": 1,
-  "proposals_created": 0,
+  "proposals_created": 10,
   "results": [
     {
       "sha256": "768279ca4ef517ae15cb3ad5ae07aac7c2b7042245f9d7784446459224862b84",
@@ -13,24 +13,30 @@
       "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/"
     },
     {
-      "document": "corpus/2027/auto/candidates/anasse-kazib/2026-11-29-1a15317fdc74.md",
-      "provenance_updates": [
-        "auto-anasse-kazib-economie-finances-98fed100363d",
-        "auto-anasse-kazib-pouvoir-achat-travail-81103508afc3",
-        "auto-revolution-permanente-institutions-democratie-eb42478a9b83",
-        "prop-kazib-retraite-60-55",
-        "prop-kazib-smic-2000"
-      ],
-      "reason": "canonical_duplicate_evidence",
-      "sha256": "5cbadebf5e063f3952e110742c25c5d31f7a97736ed90fac6a9d4668adcaf316",
-      "status": "promoted",
-      "url": "https://www.revolutionpermanente.fr/2000-personnes-pour-lancer-la-candidature-d-Anasse-Kazib-et-porter-une-voix-revolutionnaire-en-2027",
-      "verified_at": "2026-11-29T08:57:38+00:00"
+      "sha256": "2089abe8bdb8f3d4405f8c66b45119412f71c69ce4f9f9e519302f5c041933e3",
+      "status": "not_confirmed",
+      "url": "https://parti-equinoxe.fr/le-programme-dequinoxe-pour-lelection-presidentielle/"
     },
     {
-      "sha256": "fce90a7053887df0389e7a9b9bc8469269e2ffb06e2c84bb657bca6e731cde72",
-      "status": "not_confirmed",
-      "url": "https://www.revolutionpermanente.fr/Une-nouvelle-candidature-revolutionnaire-pour-une-nouvelle-epoque"
+      "chunks_total": 3,
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-11-25-cdacc66afc66.md",
+      "proposals": [
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-958c873165cc.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-8b0fd793453d.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-2f0cfd215a77.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-dce3158f2ceb.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-2b07f7e66ea3.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-c0c4dccbd6cc.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-e085d02cce42.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-d0cd2af76ffd.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-299185bf8c94.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-bd8cf16733d4.md"
+      ],
+      "sha256": "1b0c8d2191047f4526dd1cab1614633184b9f8e5e4807de82ad65db1a958d6d4",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+      "verified_at": "2026-11-29T21:27:09+00:00"
     }
   ],
   "status_updates": 0
