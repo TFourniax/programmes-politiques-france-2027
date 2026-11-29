@@ -3278,7 +3278,7 @@
   },
   "last_error_count": 0,
   "last_processed_count": 3,
-  "last_run_at": "2026-11-28T21:06:51+00:00",
+  "last_run_at": "2026-11-29T08:57:41+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -10363,6 +10363,120 @@
       "updated_at": "2026-10-06T19:03:01+00:00",
       "url": "https://solutiondemocratique.fr/programme-lfi-2027/"
     },
+    "1a15317fdc74fcfc0711ebaf": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "anasse-kazib",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "la semaine de 28h",
+            "relevance": "direct",
+            "statement": "Instaurer la semaine de 28h.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La semaine de 28h est explicitement soutenue et déjà présente dans le canonique.",
+            "related_proposal_id": "auto-anasse-kazib-pouvoir-achat-travail-81103508afc3",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "anasse-kazib",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "la retraite à 60 ans et 55 ans pour les métiers publics",
+            "relevance": "direct",
+            "statement": "Fixer l'âge de départ à la retraite à 60 ans et 55 ans pour les métiers publics.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La retraite à 60 ans et 55 ans pour les métiers publics est explicitement soutenue et déjà présente dans le canonique.",
+            "related_proposal_id": "prop-kazib-retraite-60-55",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "anasse-kazib",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "le SMIC à 2000 euros",
+            "relevance": "direct",
+            "statement": "Porter le SMIC à 2000 euros.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "Le SMIC à 2000 euros est explicitement soutenu et déjà présent dans le canonique.",
+            "related_proposal_id": "prop-kazib-smic-2000",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "anasse-kazib",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "l’expropriation des grands groupes stratégiques de l’économie française",
+            "relevance": "direct",
+            "statement": "Exproprier les grands groupes stratégiques de l'économie française sous le contrôle des travailleurs.",
+            "topic": "economie-finances"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "L'expropriation des grands groupes stratégiques est explicitement soutenue et déjà présente dans le canonique.",
+            "related_proposal_id": "auto-anasse-kazib-economie-finances-98fed100363d",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "revolution-permanente",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "l’abrogation de l’ensemble des lois sécuritaires et islamophobes",
+            "relevance": "party_platform",
+            "statement": "Abroger l'ensemble des lois sécuritaires et islamophobes.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 4,
+            "reason": "L'abrogation des lois sécuritaires et islamophobes est explicitement soutenue et déjà présente dans le canonique.",
+            "related_proposal_id": "auto-revolution-permanente-institutions-democratie-eb42478a9b83",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-11-29T08:57:38+00:00",
+      "created_at": "2026-11-29T08:57:16+00:00",
+      "document_types": [
+        "campaign_website_page",
+        "campaign_website_page"
+      ],
+      "done": [
+        0,
+        1
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "5cbadebf5e063f3952e110742c25c5d31f7a97736ed90fac6a9d4668adcaf316",
+      "source_title": "2000 personnes pour lancer la candidature d'Anasse Kazib et porter une voix révolutionnaire en 2027",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 2,
+      "updated_at": "2026-11-29T08:57:25+00:00",
+      "url": "https://www.revolutionpermanente.fr/2000-personnes-pour-lancer-la-candidature-d-Anasse-Kazib-et-porter-une-voix-revolutionnaire-en-2027"
+    },
     "1a428230491d18e056a9dceb": {
       "canonical_confirmations": [
         {
@@ -11590,6 +11704,26 @@
       "total": 1,
       "updated_at": "2026-10-20T22:29:41+00:00",
       "url": "https://attalpresident.fr/programme/dette-de-letat"
+    },
+    "1ebaab52346a01af32d2cf01": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-11-29T08:58:07+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "950826b80b63525f2d603ccbe25b1163da84b0f632e81d75be135934853c4d8a",
+      "source_title": "« Avec la privatisation de la RATP, on rencontre des problèmes sur les conditions du travail et le p",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-11-29T08:58:08+00:00",
+      "url": "https://www.youtube.com/shorts/Q-pZ34RjOU0"
     },
     "1f20608c950110809f95f754": {
       "canonical_confirmations": [],
@@ -13093,6 +13227,26 @@
       "total": 1,
       "updated_at": "2026-08-13T16:21:31+00:00",
       "url": "https://trajectoire2027.fr/programme.html"
+    },
+    "24893a7c1faf1998c9bf4cdc": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-11-29T08:57:49+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "502e3d0f73639679e6ed51f890e1f24b5bedf9c236c4874950cdce716ca6cff7",
+      "source_title": "🔴 RP ramène un docker italien à son meeting à Paris le 21 NOVEMBRE ??",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-11-29T08:58:06+00:00",
+      "url": "https://www.youtube.com/shorts/29_5cEff-ZI"
     },
     "2490d151b5b8404ab0938f60": {
       "canonical_confirmations": [
@@ -18691,6 +18845,26 @@
       "total": 1,
       "updated_at": "2026-09-22T12:46:11+00:00",
       "url": "https://www.unenouvelleenergie.fr/notre-programme/"
+    },
+    "3ab2d9b771e1c43330010030": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-11-29T08:57:14+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "768279ca4ef517ae15cb3ad5ae07aac7c2b7042245f9d7784446459224862b84",
+      "source_title": "Réunion publique avec Murielle Lepvraud, Manuel Bompard et Manon Aubry - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-11-29T08:57:15+00:00",
+      "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/"
     },
     "3afad0ff755a52479b01ef8c": {
       "canonical_confirmations": [
@@ -45696,6 +45870,26 @@
       "updated_at": "2026-10-22T06:16:40+00:00",
       "url": "https://rassemblementnational.fr/"
     },
+    "9ec1c9e9e1460aabd14f90ba": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-11-29T08:57:39+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "fce90a7053887df0389e7a9b9bc8469269e2ffb06e2c84bb657bca6e731cde72",
+      "source_title": "Une nouvelle candidature révolutionnaire pour une nouvelle époque",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-11-29T08:57:40+00:00",
+      "url": "https://www.revolutionpermanente.fr/Une-nouvelle-candidature-revolutionnaire-pour-une-nouvelle-epoque"
+    },
     "9eceac92b46a1df8561b3fff": {
       "canonical_confirmations": [],
       "claims": [],
@@ -63710,6 +63904,26 @@
       "updated_at": "2026-09-17T17:45:40+00:00",
       "url": "https://www.youtube.com/shorts/-MJb3pQiQRY"
     },
+    "d2f0772db28342317e1b353c": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-11-29T08:57:45+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "5c1c67beac12c08e37ce1e5121e36281d2b6d055c2a9aa71363a0140b508f3c4",
+      "source_title": "Le podcast de Marine Tondelier | ÉPISODE #1 | La leçon de vie d'une enfant placée avec Rania Kissi !",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-11-29T08:57:48+00:00",
+      "url": "https://www.youtube.com/watch?v=gaHa7wB_qfs"
+    },
     "d36ff056c685e415957560cc": {
       "canonical_confirmations": [],
       "claims": [],
@@ -70359,6 +70573,26 @@
       "updated_at": "2026-09-29T23:07:13+00:00",
       "url": "https://www.youtube.com/shorts/CmEEoxUPnsE"
     },
+    "ed1c7e0ca7273058dbf6eeb8": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-11-29T08:57:41+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "171b3c0a34f8d100d02930a44eca1317f76856bd196997e1100ad2e27362ba2d",
+      "source_title": "Une colère ne suffit pas | Juan Branco",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-11-29T08:57:44+00:00",
+      "url": "https://www.youtube.com/shorts/HK3buPTQZVo"
+    },
     "ed40042d596acb3bd79cd0f1": {
       "canonical_confirmations": [],
       "claims": [],
@@ -75600,6 +75834,15 @@
       "status": "promoted",
       "url": "https://attalpresident.fr/programme/dette-de-letat"
     },
+    "0162402ae92c": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-11-29T08:57:38+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "5cbadebf5e063f3952e110742c25c5d31f7a97736ed90fac6a9d4668adcaf316",
+      "status": "promoted",
+      "url": "https://www.revolutionpermanente.fr/2000-personnes-pour-lancer-la-candidature-d-Anasse-Kazib-et-porter-une-voix-revolutionnaire-en-2027"
+    },
     "01abf3fcbff3": {
       "chunks_done": null,
       "chunks_total": null,
@@ -80480,6 +80723,15 @@
       "status": "promoted",
       "url": "https://solutiondemocratique.fr/a-quelle-condition-nous-sommes-pret-a-retirer-notre-candidature-a-la-presidentielle/"
     },
+    "99d27a3163f1": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-11-29T08:57:15+00:00",
+      "reason": null,
+      "source_sha256": "768279ca4ef517ae15cb3ad5ae07aac7c2b7042245f9d7784446459224862b84",
+      "status": "not_confirmed",
+      "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/"
+    },
     "99d98b6043d0": {
       "chunks_done": null,
       "chunks_total": null,
@@ -81661,6 +81913,15 @@
       "source_sha256": "dd42279496133ea19b300b702c32359b2c2dfaaa8a6b395553962696bda26eee",
       "status": "not_confirmed",
       "url": "https://upr.fr/notre-programme/programme-2012"
+    },
+    "bd3642b0134d": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-11-29T08:57:40+00:00",
+      "reason": null,
+      "source_sha256": "fce90a7053887df0389e7a9b9bc8469269e2ffb06e2c84bb657bca6e731cde72",
+      "status": "not_confirmed",
+      "url": "https://www.revolutionpermanente.fr/Une-nouvelle-candidature-revolutionnaire-pour-une-nouvelle-epoque"
     },
     "bdaab3e0894d": {
       "chunks_done": null,
