@@ -1,0 +1,39 @@
+{
+  "errors": [],
+  "generated_at": "2026-11-30T10:03:38+00:00",
+  "partial": 0,
+  "processed": 4,
+  "promoted": 1,
+  "proposals_created": 1,
+  "provenance_updates": 0,
+  "results": [
+    {
+      "sha256": "e86cfb5bd42d066d893a678eeb55e7163692bbc94bb228c63023402fb852a73b",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/hIxGfyv3BnM"
+    },
+    {
+      "sha256": "c5c27fc34821c4bb13c4a2b9b6d73a85f63286c25b61307bacf2bd7c98876215",
+      "status": "not_confirmed",
+      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n2gl3tfngs2x"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/marine-tondelier/2026-11-16-bfcda1a11949.md",
+      "proposals": [
+        "proposals/auto/economie-finances/auto-marine-tondelier-economie-finances-ccab013f0e8d.md"
+      ],
+      "sha256": "0c20266c6e3177c78fd2a4e9f59101e107229dc5e39346c28a879e9ae4f17daa",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n2gg2wwkbs2h",
+      "verified_at": "2026-11-30T10:03:30+00:00"
+    },
+    {
+      "sha256": "2ddb1fe0b79b4446286c7afffe25e65523afc4534ff936a09b733d4ff6390c0e",
+      "status": "not_confirmed",
+      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n2gej34yms2r"
+    }
+  ],
+  "status_updates": 0
+}

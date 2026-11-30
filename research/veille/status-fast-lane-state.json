@@ -217,6 +217,13 @@
       "reason": "candidate_match_not_unique",
       "status": "ambiguous"
     },
+    "116bdd1aa955": {
+      "event_url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/",
+      "owner": "La France insoumise",
+      "processed_at": "2026-11-30T10:00:26+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "11790ff34ddd": {
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne",
       "owner": "Gabriel Attal",
@@ -411,6 +418,13 @@
       "event_url": "https://melenchon2027.fr/programme/livre/",
       "owner": "La France insoumise",
       "processed_at": "2026-11-17T21:52:42+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    "1c0c3531e83a": {
+      "event_url": "https://www.revolutionpermanente.fr/Une-nouvelle-candidature-revolutionnaire-pour-une-nouvelle-epoque",
+      "owner": "Anasse Kazib",
+      "processed_at": "2026-11-30T10:00:29+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
@@ -2927,7 +2941,7 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-11-29T21:24:24+00:00",
+      "processed_at": "2026-11-30T10:00:29+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
@@ -3651,7 +3665,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2026-11-29T21:24:24+00:00",
+  "last_run_at": "2026-11-30T10:00:29+00:00",
   "last_updated_count": 0,
   "version": 1
 }
