@@ -1,0 +1,46 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-01T04:04:22+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 2,
+  "proposals_created": 4,
+  "results": [
+    {
+      "sha256": "1cce11ade7a46c4e808617231d0ab792c4fb290e28c352b1ea40a6d5218c7034",
+      "status": "not_confirmed",
+      "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/"
+    },
+    {
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-11-25-5c5e34d7d41e.md",
+      "provenance_updates": [
+        "auto-jean-luc-melenchon-institutions-democratie-8e09285dec35"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "e9be7df3142182d013ec546b7b4039d069fc3cf89d230ae976181c8cd7a0d270",
+      "status": "promoted",
+      "url": "https://melenchon2027.fr/programme/livre",
+      "verified_at": "2026-12-01T04:04:01+00:00"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-11-07-2bbb9f4b4474.md",
+      "proposals": [
+        "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-e46fe7b94025.md",
+        "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-844bfe2c018d.md",
+        "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-bd3301494926.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-02489898dd0e.md"
+      ],
+      "provenance_updates": [
+        "auto-la-france-insoumise-pouvoir-achat-travail-8fc6c8b075ee"
+      ],
+      "sha256": "a42e4323c128dbb8da15edaffbb56ef8891fde3c07c96c660d9296249ff02c8f",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1/",
+      "verified_at": "2026-12-01T04:04:21+00:00"
+    }
+  ],
+  "status_updates": 0
+}

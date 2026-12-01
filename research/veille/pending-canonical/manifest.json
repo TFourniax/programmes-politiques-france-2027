@@ -1,7 +1,7 @@
 {
   "version": 1,
   "created_at": "2026-08-17T19:57:19.441897+00:00",
-  "updated_at": "2026-11-30T10:03:42.326897+00:00",
+  "updated_at": "2026-12-01T04:04:34.728659+00:00",
   "files": [
     {
       "path": "corpus/2027/auto/candidates/anasse-kazib/2026-08-28-38891602d9d9.md",
@@ -1174,6 +1174,11 @@
       "size": 3192
     },
     {
+      "path": "corpus/2027/auto/partys/la-france-insoumise/2026-11-07-2bbb9f4b4474.md",
+      "sha256": "c76d8da3cbe245cf0f39aaa3b265dd0b91dd7812fc8a4e509661457307790199",
+      "size": 2477
+    },
+    {
       "path": "corpus/2027/auto/partys/la-france-insoumise/2026-11-07-354253e9c9b0.md",
       "sha256": "e3c073c6997f6ec0eb5aa5429e93458f2f846e455ea1304542f3d20859b2f0a7",
       "size": 1924
@@ -1362,6 +1367,11 @@
       "path": "corpus/2027/auto/partys/la-france-insoumise/2026-11-21-710eb094723e.md",
       "sha256": "1d6aa752d649cdf1d7ea3fc6d03e569261675cd8350a22d5f92dd5854aa4d0ba",
       "size": 1689
+    },
+    {
+      "path": "corpus/2027/auto/partys/la-france-insoumise/2026-11-25-5c5e34d7d41e.md",
+      "sha256": "ab7aa08838da0b11165906f9fc3ebdaacab5d745622e4e8ced093a79a4bf4c41",
+      "size": 1701
     },
     {
       "path": "corpus/2027/auto/partys/la-france-insoumise/2026-11-25-904ef92708e1.md",
@@ -2529,6 +2539,11 @@
       "size": 1352
     },
     {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-02489898dd0e.md",
+      "sha256": "e34b9ccb66193d11999e6e2c023b2f0be552087b8c3e7d7bad1d44837a5aa70a",
+      "size": 1250
+    },
+    {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-02d999500b95.md",
       "sha256": "113655699230bb922dc7b3dbe5c236e98532782d0f8ca9fd808244d4015e0274",
       "size": 1620
@@ -3224,14 +3239,29 @@
       "size": 1428
     },
     {
+      "path": "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-844bfe2c018d.md",
+      "sha256": "f6e0357c7265aee984f89c7f2a2947a149c46ccf7fe49c875945642662bb2ce9",
+      "size": 1381
+    },
+    {
       "path": "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-9a731a26e71c.md",
       "sha256": "c938967d854b6ba2a0201a4b12c450aad9a153e148850b96c6248fe9182b324f",
       "size": 1492
     },
     {
+      "path": "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-bd3301494926.md",
+      "sha256": "1db1b6b98971c175acc74fa8f4049e402132449d109609320f647001f32536a7",
+      "size": 1427
+    },
+    {
       "path": "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-cf2b8c160410.md",
       "sha256": "7cab29ef9ec3ce97e90833fdc8845ed6b896cfe697f538f9c790139932c8a28c",
       "size": 1722
+    },
+    {
+      "path": "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-e46fe7b94025.md",
+      "sha256": "a73a4b0589c44f16da189dad12d5504b142177fa2f617f731cd9ef79e3ec1bcf",
+      "size": 1273
     },
     {
       "path": "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-e4d28c838539.md",
@@ -3750,8 +3780,8 @@
     },
     {
       "path": "proposals/auto/institutions-democratie/auto-jean-luc-melenchon-institutions-democratie-8e09285dec35.md",
-      "sha256": "dc37c29a3bb042d5288fa79bbfc686a4c520772e91bb3609ce999643c2e58e75",
-      "size": 1710
+      "sha256": "a9db70c08301e7511de1133db1b958687e70d07926fc15a2f3d8f5de7a954dac",
+      "size": 1760
     },
     {
       "path": "proposals/auto/institutions-democratie/auto-la-france-insoumise-institutions-democratie-0235d763feca.md",
@@ -4117,6 +4147,11 @@
       "path": "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-878839509754.md",
       "sha256": "ae1029234b0fe26def63dd3165d10cdeda83a465f77ea048560f0f47e2a1e91c",
       "size": 1514
+    },
+    {
+      "path": "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-8fc6c8b075ee.md",
+      "sha256": "c416b9186e630dbc931963a977dfe4ffde9055d3ce1bc43b8d13cfe7994c2dcc",
+      "size": 1893
     },
     {
       "path": "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-9bf999d1a456.md",
