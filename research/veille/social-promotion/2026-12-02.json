@@ -1,0 +1,39 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-02T04:46:12+00:00",
+  "partial": 0,
+  "processed": 4,
+  "promoted": 1,
+  "proposals_created": 1,
+  "provenance_updates": 0,
+  "results": [
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/partys/les-ecologistes/2026-12-01-6165895d8d72.md",
+      "proposals": [
+        "proposals/auto/ecologie-energie/auto-les-ecologistes-ecologie-energie-ba37ad5f724b.md"
+      ],
+      "sha256": "e341028f85ff25237364f5027835b63662516716d6e231d408e2b426ea1c5cc7",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://www.youtube.com/shorts/lyhqlgKnYfE",
+      "verified_at": "2026-12-02T04:46:01+00:00"
+    },
+    {
+      "sha256": "5f29f8310cd1e5d0f21606e1a6e40d919d02a8882672df3f093ebc86d409b317",
+      "status": "not_confirmed",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n3mnqcfpi22o"
+    },
+    {
+      "sha256": "377834d99486057ed8c1bbb3b20b18fb71693fd8d6b6a6cb24f1e460a3f10551",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/u8hTLUXm-Fg"
+    },
+    {
+      "sha256": "5301c4bc81ef63e613c84d90ad0ff94449d7af8c82b7fa0f71b77a1f78f3706c",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/BBBLYzh-5M8"
+    }
+  ],
+  "status_updates": 0
+}

@@ -1,0 +1,41 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-02T04:45:54+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 2,
+  "proposals_created": 0,
+  "results": [
+    {
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-02-468ad0dfa374.md",
+      "provenance_updates": [
+        "auto-jean-luc-melenchon-ecologie-energie-86b4527633fe",
+        "auto-jean-luc-melenchon-institutions-democratie-8e09285dec35"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "56790e7d43fb4715d07b08dda5fc36227ad91f94205ccd236dfdc07afb8ba3bb",
+      "status": "promoted",
+      "url": "https://melenchon2027.fr/programme/livre/",
+      "verified_at": "2026-12-02T04:45:40+00:00"
+    },
+    {
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-02-eb928fdbf7ba.md",
+      "provenance_updates": [
+        "auto-jean-luc-melenchon-ecologie-energie-86b4527633fe",
+        "auto-jean-luc-melenchon-institutions-democratie-8e09285dec35"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "56790e7d43fb4715d07b08dda5fc36227ad91f94205ccd236dfdc07afb8ba3bb",
+      "status": "promoted",
+      "url": "https://melenchon2027.fr/programme/livre",
+      "verified_at": "2026-12-02T04:45:52+00:00"
+    },
+    {
+      "sha256": "38d3bf34f8dbd2ffb12ceb47459697dbd437befd396b14cb08bb99cdd95719d8",
+      "status": "not_confirmed",
+      "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/"
+    }
+  ],
+  "status_updates": 0
+}

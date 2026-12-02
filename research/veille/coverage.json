@@ -6,20 +6,20 @@
     "actors": 68,
     "declared_or_active_candidates": 28,
     "topics": 12,
-    "current_proposals": 1630,
+    "current_proposals": 1631,
     "covered_actor_topic_cells": 180,
     "total_actor_topic_cells": 816,
     "actor_topic_coverage_ratio": 0.2206,
     "active_candidate_covered_cells": 87,
     "active_candidate_total_cells": 336,
     "active_candidate_topic_coverage_ratio": 0.2589,
-    "verified_proposals": 1598,
-    "multi_source_proposals": 154,
-    "latest_evidence_at": "2026-11-29",
+    "verified_proposals": 1599,
+    "multi_source_proposals": 155,
+    "latest_evidence_at": "2026-12-02",
     "certainty_counts": {
       "explicit": 1601,
       "explicit_but_conditional": 3,
-      "explicit_but_underspecified": 26
+      "explicit_but_underspecified": 27
     }
   },
   "topic_catalog": [
@@ -821,9 +821,9 @@
         "economie-finances",
         "numerique-ia"
       ],
-      "latest_evidence_at": "2026-11-25",
+      "latest_evidence_at": "2026-12-02",
       "verified_proposals": 7,
-      "multi_source_proposals": 1
+      "multi_source_proposals": 2
     },
     {
       "id": "juan-branco",
@@ -1106,7 +1106,7 @@
       "type": "party",
       "status": null,
       "confidence": null,
-      "current_proposals": 119,
+      "current_proposals": 120,
       "covered_topics": [
         "defense-international",
         "ecologie-energie",
@@ -1123,8 +1123,8 @@
       ],
       "coverage_ratio": 1.0,
       "gaps": [],
-      "latest_evidence_at": "2026-11-18",
-      "verified_proposals": 119,
+      "latest_evidence_at": "2026-12-01",
+      "verified_proposals": 120,
       "multi_source_proposals": 6
     },
     {
@@ -2019,12 +2019,12 @@
     {
       "id": "ecologie-energie",
       "label": "Écologie & énergie",
-      "current_proposals": 279,
+      "current_proposals": 280,
       "actors_covered": 19,
       "actor_coverage_ratio": 0.2794,
-      "latest_evidence_at": "2026-11-29",
-      "verified_proposals": 273,
-      "multi_source_proposals": 15
+      "latest_evidence_at": "2026-12-02",
+      "verified_proposals": 274,
+      "multi_source_proposals": 16
     },
     {
       "id": "institutions-democratie",
@@ -2032,7 +2032,7 @@
       "current_proposals": 288,
       "actors_covered": 20,
       "actor_coverage_ratio": 0.2941,
-      "latest_evidence_at": "2026-11-29",
+      "latest_evidence_at": "2026-12-02",
       "verified_proposals": 284,
       "multi_source_proposals": 46
     },
@@ -3618,7 +3618,7 @@
       "status": "declared_presidential",
       "coverage_ratio": 0.4167,
       "current_proposals": 7,
-      "latest_evidence_at": "2026-11-25",
+      "latest_evidence_at": "2026-12-02",
       "topics": [
         {
           "id": "pouvoir-achat-travail",
@@ -3679,16 +3679,16 @@
           "label": "Écologie & énergie",
           "covered": true,
           "current_proposals": 2,
-          "latest_evidence_at": "2026-11-25",
+          "latest_evidence_at": "2026-12-02",
           "verified_proposals": 2,
-          "multi_source_proposals": 0
+          "multi_source_proposals": 1
         },
         {
           "id": "institutions-democratie",
           "label": "Institutions & démocratie",
           "covered": true,
           "current_proposals": 1,
-          "latest_evidence_at": "2026-11-25",
+          "latest_evidence_at": "2026-12-02",
           "verified_proposals": 1,
           "multi_source_proposals": 1
         },
@@ -5791,7 +5791,7 @@
       "status": "declared_presidential",
       "coverage_ratio": 0.4167,
       "current_proposals": 7,
-      "latest_evidence_at": "2026-11-25",
+      "latest_evidence_at": "2026-12-02",
       "gaps": [
         "retraites",
         "fiscalite-redistribution",

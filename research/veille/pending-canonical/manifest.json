@@ -1,7 +1,7 @@
 {
   "version": 1,
   "created_at": "2026-08-17T19:57:19.441897+00:00",
-  "updated_at": "2026-12-01T04:04:34.728659+00:00",
+  "updated_at": "2026-12-02T04:46:16.973628+00:00",
   "files": [
     {
       "path": "corpus/2027/auto/candidates/anasse-kazib/2026-08-28-38891602d9d9.md",
@@ -1399,6 +1399,16 @@
       "size": 2112
     },
     {
+      "path": "corpus/2027/auto/partys/la-france-insoumise/2026-12-02-468ad0dfa374.md",
+      "sha256": "73deaa094b883f302cfc58ab28ff68fe358eaee7b2596af3ce18c21603b43af7",
+      "size": 1841
+    },
+    {
+      "path": "corpus/2027/auto/partys/la-france-insoumise/2026-12-02-eb928fdbf7ba.md",
+      "sha256": "813c07ea3729b222c22ee108a1f6e3cc34acb85303c7a2be68cf8f075ef79154",
+      "size": 1885
+    },
+    {
       "path": "corpus/2027/auto/partys/les-ecologistes/2026-08-17-9c2f01b4f3fc.md",
       "sha256": "7428e5a97fe23cdf12e989ff8d3971e9ff7e57ab52e42db197319b471f78a620",
       "size": 1735
@@ -1422,6 +1432,11 @@
       "path": "corpus/2027/auto/partys/les-ecologistes/2026-11-18-188d0d63c12c.md",
       "sha256": "5deecfcdb51cb90f31b07114cc8efeced29d4325b13857e7a3b057ca14cdf09c",
       "size": 1849
+    },
+    {
+      "path": "corpus/2027/auto/partys/les-ecologistes/2026-12-01-6165895d8d72.md",
+      "sha256": "379fef1029ca1d2fb748ea882a98f2b9b23c841afa240747ac2ef96d7a3d9fcf",
+      "size": 1384
     },
     {
       "path": "corpus/2027/auto/partys/nouvelle-energie/2026-08-18-f489a53bb3fe.md",
@@ -2525,8 +2540,8 @@
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-jean-luc-melenchon-ecologie-energie-86b4527633fe.md",
-      "sha256": "e190f4ab3bd2f1230f4a2b49d14923fee7aee2917fbbcaf925989828b0151566",
-      "size": 1253
+      "sha256": "4bbd300c7437d6de866d57aa8fa478d22ad3c956f6eec3a2865b7d41338d3502",
+      "size": 1720
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-01c008d2181d.md",
@@ -3007,6 +3022,11 @@
       "path": "proposals/auto/ecologie-energie/auto-les-ecologistes-ecologie-energie-b89b625f8789.md",
       "sha256": "1b05eb186f8d9265b0aabb5652f95be0cfdc957c3f43139fe7c04365232ae68e",
       "size": 1377
+    },
+    {
+      "path": "proposals/auto/ecologie-energie/auto-les-ecologistes-ecologie-energie-ba37ad5f724b.md",
+      "sha256": "8f6befb366563b4d42a708db337f2d10d40a31c35a91d1769487981a1b5f7bef",
+      "size": 1202
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-les-ecologistes-ecologie-energie-c3bc519390d8.md",
@@ -3780,8 +3800,8 @@
     },
     {
       "path": "proposals/auto/institutions-democratie/auto-jean-luc-melenchon-institutions-democratie-8e09285dec35.md",
-      "sha256": "a9db70c08301e7511de1133db1b958687e70d07926fc15a2f3d8f5de7a954dac",
-      "size": 1760
+      "sha256": "b0e5559186bef3b5180aae68ca42807a7040bf142cd8e4a850932f2ab2602b1b",
+      "size": 1928
     },
     {
       "path": "proposals/auto/institutions-democratie/auto-la-france-insoumise-institutions-democratie-0235d763feca.md",

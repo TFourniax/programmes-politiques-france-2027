@@ -2460,6 +2460,11 @@
       "source_url": "https://melenchon2027.fr/programme2025/livre/chapitre12/",
       "verified_at": "2026-08-12T22:06:51+00:00"
     },
+    "ba37ad5f724ba73f0f31c161ed1b745da4da69c04e5516afeea6a33afa50439b": {
+      "proposal_id": "auto-les-ecologistes-ecologie-energie-ba37ad5f724b",
+      "source_url": "https://www.youtube.com/shorts/lyhqlgKnYfE",
+      "verified_at": "2026-12-02T04:46:01+00:00"
+    },
     "ba7d06d05e34ee3e4dbf783ce79b41c8eb9d53a7d241d444ae65652e55bfc669": {
       "proposal_id": "auto-la-france-insoumise-economie-finances-ba7d06d05e34",
       "source_url": "https://melenchon2027.fr/programme2025/livre/chapitre7/",
@@ -3353,7 +3358,7 @@
   },
   "last_error_count": 0,
   "last_processed_count": 3,
-  "last_run_at": "2026-12-01T04:04:22+00:00",
+  "last_run_at": "2026-12-02T04:45:54+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -18629,6 +18634,26 @@
       "updated_at": "2026-08-16T07:54:48+00:00",
       "url": "https://www.unenouvelleenergie.fr/notre-programme/"
     },
+    "392ab7cf6a67f930e5163a9f": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-02T04:46:06+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "5f29f8310cd1e5d0f21606e1a6e40d919d02a8882672df3f093ebc86d409b317",
+      "source_title": "La France d'Emmanuel Macron est triste comme jamais parce qu'elle refuse de vous écouter. Maintenant, imaginez une France où vos demandes sont entendues et traduites en lois à l'A",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-02T04:46:07+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n3mnqcfpi22o"
+    },
     "39b6239aaaefc59c63a8ff96": {
       "canonical_confirmations": [],
       "claims": [],
@@ -24312,6 +24337,64 @@
       "total": 1,
       "updated_at": "2026-11-26T22:33:29+00:00",
       "url": "https://www.youtube.com/shorts/jmK9ZJ5anZo"
+    },
+    "468ad0dfa374b8b5125e6327": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "jean-luc-melenchon",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Fonder la 6 e République",
+            "relevance": "direct",
+            "statement": "Jean-Luc Mélenchon propose de fonder la sixième République.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition de fonder la sixième République est explicitement présente dans la source et déjà présente dans le canon.",
+            "related_proposal_id": "auto-jean-luc-melenchon-institutions-democratie-8e09285dec35",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "jean-luc-melenchon",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Planification écologique",
+            "relevance": "direct",
+            "statement": "Jean-Luc Mélenchon propose une planification écologique.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La planification écologique est explicitement présente dans la source et déjà présente dans le canon.",
+            "related_proposal_id": "auto-jean-luc-melenchon-ecologie-energie-86b4527633fe",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-02T04:45:40+00:00",
+      "created_at": "2026-12-02T04:45:28+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "56790e7d43fb4715d07b08dda5fc36227ad91f94205ccd236dfdc07afb8ba3bb",
+      "source_title": "L’Avenir en commun – Table des matières - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-02T04:45:33+00:00",
+      "url": "https://melenchon2027.fr/programme/livre/"
     },
     "4698908ef42b70a635bb0995": {
       "canonical_confirmations": [
@@ -31108,6 +31191,65 @@
       "updated_at": "2026-11-16T23:01:27+00:00",
       "url": "https://melenchon2027.fr/programme/plan-investissement-productif/"
     },
+    "6165895d8d72fe83b1b6bb1e": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "les-ecologistes",
+            "actor_type": "party",
+            "certainty": "explicit_but_underspecified",
+            "evidence_quote": "Une France de la prospérité écologique.",
+            "relevance": "party_platform",
+            "statement": "Le parti propose une France de la prospérité écologique.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition est explicitement présente dans la source avec la mention d'une France de la prospérité écologique par le parti.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "les-ecologistes",
+            "actor_type": "party",
+            "certainty": "explicit_but_underspecified",
+            "evidence_quote": "Une France de la prospérité écologique.",
+            "relevance": "party_platform",
+            "statement": "Le parti propose une France de la prospérité écologique.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition est explicitement présente dans la source avec la mention d'une France de la prospérité écologique par le parti.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "completed_at": "2026-12-02T04:46:01+00:00",
+      "created_at": "2026-12-02T04:45:55+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "e341028f85ff25237364f5027835b63662516716d6e231d408e2b426ea1c5cc7",
+      "source_title": "Nos luttes, nos lois !",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-02T04:46:01+00:00",
+      "url": "https://www.youtube.com/shorts/lyhqlgKnYfE"
+    },
     "61dad21f7e1373a6f10dcd9d": {
       "canonical_confirmations": [],
       "claims": [],
@@ -31315,6 +31457,26 @@
       "total": 1,
       "updated_at": "2026-08-15T13:55:19+00:00",
       "url": "https://solutiondemocratique.fr/comparatif-candidats-programme-elections-presidentielles-france-2027/"
+    },
+    "62609719f781b10af30a875e": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-02T04:46:10+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "5301c4bc81ef63e613c84d90ad0ff94449d7af8c82b7fa0f71b77a1f78f3706c",
+      "source_title": "🔴 ETAT ESPAGNOL. Nos camarades du Courant Révolution Permanente (CRT- Courant des travailleurs révo",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-02T04:46:11+00:00",
+      "url": "https://www.youtube.com/shorts/BBBLYzh-5M8"
     },
     "62bc89cdcb2c13a5993a408e": {
       "canonical_confirmations": [
@@ -36689,6 +36851,26 @@
       "updated_at": "2026-08-20T10:10:57+00:00",
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3mtiodeoqu22q"
     },
+    "754049c83612f5815a533b21": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-02T04:45:53+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "38d3bf34f8dbd2ffb12ceb47459697dbd437befd396b14cb08bb99cdd95719d8",
+      "source_title": "Réunion publique avec Murielle Lepvraud, Manuel Bompard et Manon Aubry - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-02T04:45:54+00:00",
+      "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/"
+    },
     "75a3c93ffe1db7507aefdb0f": {
       "canonical_confirmations": [],
       "claims": [],
@@ -41087,6 +41269,26 @@
       "total": 1,
       "updated_at": "2026-08-22T02:38:24+00:00",
       "url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/"
+    },
+    "89a44686f636b2eaa6fb70f4": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-02T04:46:08+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "377834d99486057ed8c1bbb3b20b18fb71693fd8d6b6a6cb24f1e460a3f10551",
+      "source_title": "🔴 ETAT ESPAGNOL. Nos camarades du Courant Révolution Permanente (CRT- Courant des travailleurs révo",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-02T04:46:09+00:00",
+      "url": "https://www.youtube.com/shorts/u8hTLUXm-Fg"
     },
     "8a496dad2fa25ce9a4fb6807": {
       "canonical_confirmations": [],
@@ -70893,6 +71095,64 @@
       "updated_at": "2026-11-09T08:12:03+00:00",
       "url": "https://www.youtube.com/shorts/-6He9myqCzQ"
     },
+    "eb928fdbf7ba7f6a4e3188fa": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "jean-luc-melenchon",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Fonder la 6 e République",
+            "relevance": "direct",
+            "statement": "Fonder la 6e République et donner le pouvoir au peuple.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition de fonder la 6e République est explicitement présente dans la source et correspond au canonique existant.",
+            "related_proposal_id": "auto-jean-luc-melenchon-institutions-democratie-8e09285dec35",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "jean-luc-melenchon",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Pour une bifurcation écologique et sociale",
+            "relevance": "direct",
+            "statement": "Mettre en oeuvre une bifurcation écologique et sociale avec une planification écologique.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La bifurcation écologique et sociale et la planification écologique sont explicitement présentes dans la source et correspondent au canonique existant.",
+            "related_proposal_id": "auto-jean-luc-melenchon-ecologie-energie-86b4527633fe",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-02T04:45:52+00:00",
+      "created_at": "2026-12-02T04:45:41+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "56790e7d43fb4715d07b08dda5fc36227ad91f94205ccd236dfdc07afb8ba3bb",
+      "source_title": "L’Avenir en commun – Table des matières - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-02T04:45:46+00:00",
+      "url": "https://melenchon2027.fr/programme/livre"
+    },
     "ebdf9e3b3ba73235730df593": {
       "canonical_confirmations": [],
       "claims": [],
@@ -81708,6 +81968,15 @@
       "status": "not_confirmed",
       "url": "https://attalpresident.fr/actualites/annonce-de-candidature"
     },
+    "a0ae9429cd67": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-02T04:45:40+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "56790e7d43fb4715d07b08dda5fc36227ad91f94205ccd236dfdc07afb8ba3bb",
+      "status": "promoted",
+      "url": "https://melenchon2027.fr/programme/livre/"
+    },
     "a0e1aadbfa7f": {
       "chunks_done": null,
       "chunks_total": 1,
@@ -84326,6 +84595,15 @@
       "status": "not_confirmed",
       "url": "https://attalpresident.fr/actualites/annonce-de-candidature"
     },
+    "f06b40ad0b67": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-02T04:45:54+00:00",
+      "reason": null,
+      "source_sha256": "38d3bf34f8dbd2ffb12ceb47459697dbd437befd396b14cb08bb99cdd95719d8",
+      "status": "not_confirmed",
+      "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/"
+    },
     "f08b232de44f": {
       "chunks_done": null,
       "chunks_total": null,
@@ -84334,6 +84612,15 @@
       "source_sha256": "0c70c8298ac2e290733dc75fe8cda471f58d1e4da4fe7c44c779ad91e333c892",
       "status": "promoted",
       "url": "https://rassemblementnational.fr/"
+    },
+    "f0a27db29842": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-02T04:45:52+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "56790e7d43fb4715d07b08dda5fc36227ad91f94205ccd236dfdc07afb8ba3bb",
+      "status": "promoted",
+      "url": "https://melenchon2027.fr/programme/livre"
     },
     "f121808d07c8": {
       "chunks_done": null,
