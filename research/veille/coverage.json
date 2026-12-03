@@ -6,18 +6,18 @@
     "actors": 68,
     "declared_or_active_candidates": 28,
     "topics": 12,
-    "current_proposals": 1631,
+    "current_proposals": 1632,
     "covered_actor_topic_cells": 180,
     "total_actor_topic_cells": 816,
     "actor_topic_coverage_ratio": 0.2206,
     "active_candidate_covered_cells": 87,
     "active_candidate_total_cells": 336,
     "active_candidate_topic_coverage_ratio": 0.2589,
-    "verified_proposals": 1599,
-    "multi_source_proposals": 155,
+    "verified_proposals": 1600,
+    "multi_source_proposals": 156,
     "latest_evidence_at": "2026-12-02",
     "certainty_counts": {
-      "explicit": 1601,
+      "explicit": 1602,
       "explicit_but_conditional": 3,
       "explicit_but_underspecified": 27
     }
@@ -91,7 +91,7 @@
       "type": "candidate",
       "status": "declared_presidential",
       "confidence": "high",
-      "current_proposals": 18,
+      "current_proposals": 19,
       "covered_topics": [
         "economie-finances",
         "fiscalite-redistribution",
@@ -109,8 +109,8 @@
         "securite-justice",
         "numerique-ia"
       ],
-      "latest_evidence_at": "2026-11-29",
-      "verified_proposals": 15,
+      "latest_evidence_at": "2026-12-02",
+      "verified_proposals": 16,
       "multi_source_proposals": 10
     },
     {
@@ -1676,9 +1676,9 @@
         "defense-international",
         "numerique-ia"
       ],
-      "latest_evidence_at": "2026-11-29",
+      "latest_evidence_at": "2026-12-02",
       "verified_proposals": 25,
-      "multi_source_proposals": 8
+      "multi_source_proposals": 9
     },
     {
       "id": "sarah-knafo",
@@ -1959,12 +1959,12 @@
     {
       "id": "pouvoir-achat-travail",
       "label": "Pouvoir d’achat & travail",
-      "current_proposals": 110,
+      "current_proposals": 111,
       "actors_covered": 23,
       "actor_coverage_ratio": 0.3382,
-      "latest_evidence_at": "2026-11-29",
-      "verified_proposals": 104,
-      "multi_source_proposals": 19
+      "latest_evidence_at": "2026-12-02",
+      "verified_proposals": 105,
+      "multi_source_proposals": 20
     },
     {
       "id": "retraites",
@@ -2083,16 +2083,16 @@
       "name": "Anasse Kazib",
       "status": "declared_presidential",
       "coverage_ratio": 0.5833,
-      "current_proposals": 18,
-      "latest_evidence_at": "2026-11-29",
+      "current_proposals": 19,
+      "latest_evidence_at": "2026-12-02",
       "topics": [
         {
           "id": "pouvoir-achat-travail",
           "label": "Pouvoir d’achat & travail",
           "covered": true,
-          "current_proposals": 8,
-          "latest_evidence_at": "2026-11-29",
-          "verified_proposals": 6,
+          "current_proposals": 9,
+          "latest_evidence_at": "2026-12-02",
+          "verified_proposals": 7,
           "multi_source_proposals": 5
         },
         {
@@ -5855,8 +5855,8 @@
       "name": "Anasse Kazib",
       "status": "declared_presidential",
       "coverage_ratio": 0.5833,
-      "current_proposals": 18,
-      "latest_evidence_at": "2026-11-29",
+      "current_proposals": 19,
+      "latest_evidence_at": "2026-12-02",
       "gaps": [
         "europe-souverainete",
         "defense-international",
