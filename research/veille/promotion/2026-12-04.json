@@ -1,0 +1,42 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-04T08:25:10+00:00",
+  "historical_skipped": 0,
+  "partial": 1,
+  "processed": 3,
+  "promoted": 1,
+  "proposals_created": 6,
+  "results": [
+    {
+      "chunks_total": 2,
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-03-0815d4ac3a4e.md",
+      "proposals": [
+        "proposals/auto/services-publics/auto-jean-luc-melenchon-services-publics-6a9d75df705a.md",
+        "proposals/auto/pouvoir-achat-travail/auto-jean-luc-melenchon-pouvoir-achat-travail-7a5d6743f4c4.md",
+        "proposals/auto/services-publics/auto-jean-luc-melenchon-services-publics-862628341ec4.md",
+        "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-d1e00cd0721c.md",
+        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-fe70b29686f4.md",
+        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-7079d131fa4d.md"
+      ],
+      "sha256": "b06ef070a8b849bbe585551a36255e2011de68833357ada92eff531d16ad6f02",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+      "verified_at": "2026-12-04T08:24:47+00:00"
+    },
+    {
+      "sha256": "7b6a6de835ce3f24917022a07069439d26e150b76120e8c25205cda0ac7d7122",
+      "status": "not_confirmed",
+      "url": "https://melenchon2027.fr/programme/plan-thematique/"
+    },
+    {
+      "chunks_done": 2,
+      "chunks_remaining": 1,
+      "chunks_total": 3,
+      "sha256": "ccccd77f1dd3c3094bee4e128c27f90f226848d25d3de2280d76458b859b0922",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/"
+    }
+  ],
+  "status_updates": 0
+}

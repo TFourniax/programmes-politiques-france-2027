@@ -1,0 +1,52 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-04T08:25:58+00:00",
+  "partial": 0,
+  "processed": 4,
+  "promoted": 3,
+  "proposals_created": 2,
+  "provenance_updates": 1,
+  "results": [
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/partys/les-ecologistes/2026-12-03-05e57925bad5.md",
+      "proposals": [
+        "proposals/auto/ecologie-energie/auto-les-ecologistes-ecologie-energie-5feadef86a67.md"
+      ],
+      "sha256": "7618cde82b3f6dc15da81847bee6cec4cef18fb87823f46ae9a6b3a3d4c85c20",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n3rzuiwwds2d",
+      "verified_at": "2026-12-04T08:25:23+00:00"
+    },
+    {
+      "document": "corpus/2027/auto/partys/les-ecologistes/2026-12-03-466bb80239b5.md",
+      "provenance_updates": [
+        "auto-les-ecologistes-ecologie-energie-5feadef86a67"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "fc29bdd69133a10a137f23278e9dc1ddc11d9ef0005f68815e0e977764ee7e1d",
+      "status": "promoted",
+      "url": "https://www.youtube.com/watch?v=HcvEeDYlN2Q",
+      "verified_at": "2026-12-04T08:25:37+00:00"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/partys/les-ecologistes/2026-12-03-b1943234283b.md",
+      "proposals": [
+        "proposals/auto/pouvoir-achat-travail/auto-les-ecologistes-pouvoir-achat-travail-c59127c13a28.md"
+      ],
+      "sha256": "473a39568d2580c8851c402d95d0b2b36951f4f57356ac94798a226d10eff78b",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n3ruldzeec2j",
+      "verified_at": "2026-12-04T08:25:52+00:00"
+    },
+    {
+      "sha256": "15088956107769b4f6918afe02e2261c9f9251ca809bf02629f2edbb0edd26ff",
+      "status": "not_confirmed",
+      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n3rtlstur22y"
+    }
+  ],
+  "status_updates": 0
+}
