@@ -1,0 +1,42 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-05T21:26:44+00:00",
+  "historical_skipped": 0,
+  "partial": 1,
+  "processed": 3,
+  "promoted": 1,
+  "proposals_created": 6,
+  "results": [
+    {
+      "sha256": "62abe01de635ae7ddb6435dcacdb0bb4a4e4720f9d2d10b122240c423f631e02",
+      "status": "not_confirmed",
+      "url": "https://www.revolutionpermanente.fr/Une-nouvelle-candidature-revolutionnaire-pour-une-nouvelle-epoque"
+    },
+    {
+      "chunks_total": 3,
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-02-5311b2c0fd5f.md",
+      "proposals": [
+        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-f9191d78afbb.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-f8cee70a9a22.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-a1f2986dafa8.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-e71c818de4c5.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-a6f0b69e61cb.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-d284a3e7c1d4.md"
+      ],
+      "sha256": "ccccd77f1dd3c3094bee4e128c27f90f226848d25d3de2280d76458b859b0922",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+      "verified_at": "2026-12-05T21:26:16+00:00"
+    },
+    {
+      "chunks_done": 2,
+      "chunks_remaining": 2,
+      "chunks_total": 4,
+      "sha256": "fa1f9587a05b340484114f1e2a002f589fe596cd786ca8cae0a185bc6c2452e5",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+    }
+  ],
+  "status_updates": 0
+}

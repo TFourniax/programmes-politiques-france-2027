@@ -1,0 +1,22 @@
+{
+  "errors": [
+    {
+      "error": "ValueError: HTTP 404",
+      "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
+      "owner": "Équinoxe",
+      "processed_at": "2026-12-05T21:23:34+00:00"
+    }
+  ],
+  "generated_at": "2026-12-05T21:23:35+00:00",
+  "processed": 1,
+  "results": [
+    {
+      "event_url": "https://www.revolutionpermanente.fr/Une-nouvelle-candidature-revolutionnaire-pour-une-nouvelle-epoque",
+      "owner": "Anasse Kazib",
+      "processed_at": "2026-12-05T21:23:35+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    }
+  ],
+  "updated": 0
+}

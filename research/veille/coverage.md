@@ -8,10 +8,10 @@ Ce rapport est dérivé automatiquement du corpus courant. Il sert à piloter la
 
 - 68 acteurs référencés ;
 - 28 candidatures actives ou déclarées suivies ;
-- 1640 propositions atomiques courantes ;
+- 1646 propositions atomiques courantes ;
 - 180 / 816 cases acteur × thème couvertes (22.1 %) ;
 - 87 / 336 cases candidat actif × thème couvertes (25.9 %) ;
-- 1608 propositions marquées vérifiées ; 157 appuyées par au moins deux documents de preuve.
+- 1614 propositions marquées vérifiées ; 157 appuyées par au moins deux documents de preuve.
 
 ## Priorités documentaires
 
@@ -40,8 +40,8 @@ Ce rapport est dérivé automatiquement du corpus courant. Il sert à piloter la
 - **Sécurité & justice** (`securite-justice`) — 14 acteur(s), 163 proposition(s), dernière preuve 2026-11-25.
 - **Europe & souveraineté** (`europe-souverainete`) — 15 acteur(s), 132 proposition(s), dernière preuve 2026-11-26.
 - **Fiscalité & redistribution** (`fiscalite-redistribution`) — 15 acteur(s), 83 proposition(s), dernière preuve 2026-11-25.
-- **Services publics** (`services-publics`) — 18 acteur(s), 319 proposition(s), dernière preuve 2026-12-03.
-- **Écologie & énergie** (`ecologie-energie`) — 19 acteur(s), 281 proposition(s), dernière preuve 2026-12-03.
+- **Services publics** (`services-publics`) — 18 acteur(s), 320 proposition(s), dernière preuve 2026-12-03.
+- **Écologie & énergie** (`ecologie-energie`) — 19 acteur(s), 286 proposition(s), dernière preuve 2026-12-03.
 - **Économie & finances publiques** (`economie-finances`) — 19 acteur(s), 150 proposition(s), dernière preuve 2026-11-29.
 - **Institutions & démocratie** (`institutions-democratie`) — 20 acteur(s), 288 proposition(s), dernière preuve 2026-12-02.
 - **Pouvoir d’achat & travail** (`pouvoir-achat-travail`) — 23 acteur(s), 114 proposition(s), dernière preuve 2026-12-03.
