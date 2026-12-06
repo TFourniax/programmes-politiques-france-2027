@@ -1,0 +1,55 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-06T21:27:54+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 2,
+  "proposals_created": 11,
+  "results": [
+    {
+      "chunks_total": 2,
+      "document": "corpus/2027/auto/candidates/anasse-kazib/2026-12-06-df6fc9f3a06b.md",
+      "proposals": [
+        "proposals/auto/securite-justice/auto-anasse-kazib-securite-justice-6a204dd28616.md"
+      ],
+      "provenance_updates": [
+        "auto-anasse-kazib-economie-finances-98fed100363d",
+        "auto-anasse-kazib-pouvoir-achat-travail-81103508afc3",
+        "auto-anasse-kazib-pouvoir-achat-travail-9dd581e1c937"
+      ],
+      "sha256": "b63f8d8cd59b78d39205ee191b1b22001e1758d232a8eb0e1b26117bd5797ed2",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://www.revolutionpermanente.fr/Plus-de-400-personnes-a-Toulouse-pour-lancer-la-candidature-d-Anasse-Kazib-en-2027",
+      "verified_at": "2026-12-06T21:27:23+00:00"
+    },
+    {
+      "sha256": "85b8f243db984c056bc727482f366cdbcacf4a58b591a0d02b75281f73a6b4ae",
+      "status": "not_confirmed",
+      "url": "https://www.revolutionpermanente.fr/ANASSE-KAZIB-a-TOULOUSE-pour-porter-une-candidature-OUVRIERE-et-REVOLUTIONNAIRE-en-2027"
+    },
+    {
+      "chunks_total": 4,
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-01-8c07ec791119.md",
+      "proposals": [
+        "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-ae95319981e3.md",
+        "proposals/auto/retraites/auto-la-france-insoumise-retraites-072a5c2fa1c0.md",
+        "proposals/auto/institutions-democratie/auto-la-france-insoumise-institutions-democratie-60baf504d23e.md",
+        "proposals/auto/securite-justice/auto-la-france-insoumise-securite-justice-136a98cca677.md",
+        "proposals/auto/fiscalite-redistribution/auto-la-france-insoumise-fiscalite-redistribution-65d53a04127f.md",
+        "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-1e14c5a26222.md",
+        "proposals/auto/retraites/auto-la-france-insoumise-retraites-35aa617fdb0e.md",
+        "proposals/auto/institutions-democratie/auto-la-france-insoumise-institutions-democratie-a9cd303630cd.md",
+        "proposals/auto/europe-souverainete/auto-la-france-insoumise-europe-souverainete-d777f9d10e29.md",
+        "proposals/auto/europe-souverainete/auto-la-france-insoumise-europe-souverainete-ab7ea24a885e.md"
+      ],
+      "sha256": "fa1f9587a05b340484114f1e2a002f589fe596cd786ca8cae0a185bc6c2452e5",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+      "verified_at": "2026-12-06T21:27:36+00:00"
+    }
+  ],
+  "status_updates": 0
+}

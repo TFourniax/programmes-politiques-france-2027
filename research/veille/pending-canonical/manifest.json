@@ -1,7 +1,7 @@
 {
   "version": 1,
   "created_at": "2026-08-17T19:57:19.441897+00:00",
-  "updated_at": "2026-12-05T21:26:58.466222+00:00",
+  "updated_at": "2026-12-06T21:28:04.636525+00:00",
   "files": [
     {
       "path": "corpus/2027/auto/candidates/anasse-kazib/2026-08-28-38891602d9d9.md",
@@ -182,6 +182,11 @@
       "path": "corpus/2027/auto/candidates/anasse-kazib/2026-12-02-cf997893a828.md",
       "sha256": "8d9cfcc783890414b77b6eabdc7563f6be4bff78815bc377f486c26cfcca7bc2",
       "size": 2018
+    },
+    {
+      "path": "corpus/2027/auto/candidates/anasse-kazib/2026-12-06-df6fc9f3a06b.md",
+      "sha256": "7f5e62c83c79aa4a341561c06e8d2f23778e944f05dd815c1d37eb6a0ab07e7c",
+      "size": 2581
     },
     {
       "path": "corpus/2027/auto/candidates/antoine-mikolajczak/2026-11-07-124eb3c2b558.md",
@@ -1402,6 +1407,11 @@
       "path": "corpus/2027/auto/partys/la-france-insoumise/2026-11-26-bc61a94303dd.md",
       "sha256": "ab89b4172e23311e215c0e11228ae92126c71756dc18445b3a38cebcabfdd8ef",
       "size": 2112
+    },
+    {
+      "path": "corpus/2027/auto/partys/la-france-insoumise/2026-12-01-8c07ec791119.md",
+      "sha256": "d020dce1bec494bf6de0080f3cf73dfc1f1e763baa652f210b12664a707b3b0d",
+      "size": 3303
     },
     {
       "path": "corpus/2027/auto/partys/la-france-insoumise/2026-12-02-468ad0dfa374.md",
@@ -3180,8 +3190,8 @@
     },
     {
       "path": "proposals/auto/economie-finances/auto-anasse-kazib-economie-finances-98fed100363d.md",
-      "sha256": "8facd1e5a1580f636d4ec8cc03771bc4785d7e38aa81ba324d63cf6e98d9710e",
-      "size": 2642
+      "sha256": "a1fde4a13af44af5bf298a609912396ac36b964dfa2e650036f2871b1440824a",
+      "size": 2875
     },
     {
       "path": "proposals/auto/economie-finances/auto-anasse-kazib-economie-finances-a5e746dd25a5.md",
@@ -3519,6 +3529,11 @@
       "size": 1378
     },
     {
+      "path": "proposals/auto/europe-souverainete/auto-la-france-insoumise-europe-souverainete-ab7ea24a885e.md",
+      "sha256": "b04416285248e5e5884a4e47b86ac9f8a81ede313679bd3e0b7b8e38a9f96087",
+      "size": 1291
+    },
+    {
       "path": "proposals/auto/europe-souverainete/auto-la-france-insoumise-europe-souverainete-c5db8efec9c9.md",
       "sha256": "629ad2bc6cbaec41e17501889f84b47477e4d112b417c19892996822750df19e",
       "size": 1387
@@ -3527,6 +3542,11 @@
       "path": "proposals/auto/europe-souverainete/auto-la-france-insoumise-europe-souverainete-cdb727c9c1a6.md",
       "sha256": "63727fb6c4590e11944c51d977a05e9531a5541c5c5cff706c86f88db9e8e90f",
       "size": 1309
+    },
+    {
+      "path": "proposals/auto/europe-souverainete/auto-la-france-insoumise-europe-souverainete-d777f9d10e29.md",
+      "sha256": "ad2617d3925b71eae8e9950356497c8f56b3e3331f592d72ee53aa66aa83b21a",
+      "size": 1282
     },
     {
       "path": "proposals/auto/europe-souverainete/auto-la-france-insoumise-europe-souverainete-dee87e627073.md",
@@ -3627,6 +3647,11 @@
       "path": "proposals/auto/fiscalite-redistribution/auto-gabriel-attal-fiscalite-redistribution-a0726b013dd5.md",
       "sha256": "911d33992e146c3998aade9fbbd16aa1f02387869e5a4355c57ca9aea1499260",
       "size": 1477
+    },
+    {
+      "path": "proposals/auto/fiscalite-redistribution/auto-la-france-insoumise-fiscalite-redistribution-65d53a04127f.md",
+      "sha256": "51f6357fd1bbe06c492c9fbbea861cb838d6c36e704beb8146ae73bc4af2452f",
+      "size": 1278
     },
     {
       "path": "proposals/auto/fiscalite-redistribution/auto-la-france-insoumise-fiscalite-redistribution-66cc0cc9aada.md",
@@ -3894,9 +3919,19 @@
       "size": 1681
     },
     {
+      "path": "proposals/auto/institutions-democratie/auto-la-france-insoumise-institutions-democratie-60baf504d23e.md",
+      "sha256": "0cf3d6592f95c8d024fce9972d5fcb57ef44eeedbacf541cb178c51eee78771a",
+      "size": 1274
+    },
+    {
       "path": "proposals/auto/institutions-democratie/auto-la-france-insoumise-institutions-democratie-6c9aaa63d884.md",
       "sha256": "da1b10615348c3bce2d22e096499410f985734a04e0191fc1584ac6c9897b825",
       "size": 1994
+    },
+    {
+      "path": "proposals/auto/institutions-democratie/auto-la-france-insoumise-institutions-democratie-a9cd303630cd.md",
+      "sha256": "a45601dfb868b7275f437bc2d4fc9d5a2e0653ee6c45f2093b81ca882758dac5",
+      "size": 1223
     },
     {
       "path": "proposals/auto/institutions-democratie/auto-les-ecologistes-institutions-democratie-07f4bc74473a.md",
@@ -4070,13 +4105,13 @@
     },
     {
       "path": "proposals/auto/pouvoir-achat-travail/auto-anasse-kazib-pouvoir-achat-travail-81103508afc3.md",
-      "sha256": "cbe6cf7a7cac4f0308591c6cb83aee607f48f24b16edc2f98b15040399e62f31",
-      "size": 3281
+      "sha256": "f14342fd4bc41f7f409767c5a49ec8cb237530c31b101f4a0c06e240477e6fd1",
+      "size": 3516
     },
     {
       "path": "proposals/auto/pouvoir-achat-travail/auto-anasse-kazib-pouvoir-achat-travail-9dd581e1c937.md",
-      "sha256": "e676385c85da5907fa74550cba548ffa5a6bcc35e9b258248d8649b60e6e7175",
-      "size": 1830
+      "sha256": "7d90f4f2f5704ba1c1226c3b2520bb9f4d45513cf1d44b6f821449db35a0441c",
+      "size": 2065
     },
     {
       "path": "proposals/auto/pouvoir-achat-travail/auto-anasse-kazib-pouvoir-achat-travail-fac27a23b0ac.md",
@@ -4179,6 +4214,11 @@
       "size": 1562
     },
     {
+      "path": "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-1e14c5a26222.md",
+      "sha256": "3eda03c92a3928629999a272ff9cce029ab24c60a17c429e396e7bb0b00baf2f",
+      "size": 1269
+    },
+    {
       "path": "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-1f0477dd0554.md",
       "sha256": "e76431c765443006fa6d0d96040337134094c516eacb7df7aced023649be16ea",
       "size": 1473
@@ -4252,6 +4292,11 @@
       "path": "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-adfcb15ecfc2.md",
       "sha256": "f24d2b50e44f7ca55e3afe6ee904b1e6af2f3ed3bdbd71a1d0a9749cd510242d",
       "size": 1415
+    },
+    {
+      "path": "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-ae95319981e3.md",
+      "sha256": "23688c04e687388fc1bfa3683d549e2c5d0d916bcdcf9b1426e60937197c790a",
+      "size": 1290
     },
     {
       "path": "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-c2f5edf8cc1d.md",
@@ -4434,6 +4479,16 @@
       "size": 1891
     },
     {
+      "path": "proposals/auto/retraites/auto-la-france-insoumise-retraites-072a5c2fa1c0.md",
+      "sha256": "a1ea70a0ffb3bfb8e57b5cc8f8df2a5c551fcf8c3d0db5ff15f72088ad1acb79",
+      "size": 1337
+    },
+    {
+      "path": "proposals/auto/retraites/auto-la-france-insoumise-retraites-35aa617fdb0e.md",
+      "sha256": "a6caf49e639a632cd7c3dde7ed95e322bd6b7089701ca76c6c127b7a0d622ac7",
+      "size": 1211
+    },
+    {
       "path": "proposals/auto/retraites/auto-la-france-insoumise-retraites-c205463d0240.md",
       "sha256": "9c456dc116442edcdae59e68d1fc63efc10c60cec6f507a5cb7e7e5f67356786",
       "size": 1122
@@ -4457,6 +4512,11 @@
       "path": "proposals/auto/retraites/auto-revolution-permanente-retraites-13fa936216a8.md",
       "sha256": "825cfafde9624b084a9554642e6a0b66d0e01ce5e7516231e90b0ce6dcf95c72",
       "size": 1397
+    },
+    {
+      "path": "proposals/auto/securite-justice/auto-anasse-kazib-securite-justice-6a204dd28616.md",
+      "sha256": "ad5ea17fa7e24c5230e5ff953c939bcdcc479374a2017748789e79dfdb22e1b0",
+      "size": 1289
     },
     {
       "path": "proposals/auto/securite-justice/auto-bruno-retailleau-securite-justice-2d49955c8949.md",
@@ -4557,6 +4617,11 @@
       "path": "proposals/auto/securite-justice/auto-la-france-insoumise-securite-justice-0f1916bb5c0b.md",
       "sha256": "8ee85f60a3954aa5cecb31f1f68d25409883c728cb26f2bb9a95fa1cc4da94f2",
       "size": 1204
+    },
+    {
+      "path": "proposals/auto/securite-justice/auto-la-france-insoumise-securite-justice-136a98cca677.md",
+      "sha256": "b1674719eae7d2b31ff1c414bf11a9416cc814070ab2ab3e873593a91ebedb31",
+      "size": 1320
     },
     {
       "path": "proposals/auto/securite-justice/auto-la-france-insoumise-securite-justice-6b4110e6be4a.md",
