@@ -574,6 +574,13 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "25e3e7264320": {
+      "event_url": "https://melenchon2027.fr/programme/plans-investissement/restauration-nature/",
+      "owner": "La France insoumise",
+      "processed_at": "2026-12-08T19:40:10+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "263ac632aaca": {
       "event_url": "https://rassemblementnational.fr/",
       "owner": "Rassemblement national",
@@ -1790,6 +1797,13 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "76854fd9e6b3": {
+      "event_url": "https://melenchon2027.fr/programme/plans-investissement/textile/",
+      "owner": "La France insoumise",
+      "processed_at": "2026-12-08T19:40:10+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "77890f464e12": {
       "event_url": "https://rassemblementnational.fr/",
       "owner": "Rassemblement national",
@@ -2336,6 +2350,13 @@
       "event_url": "https://rassemblementnational.fr/",
       "owner": "Rassemblement national",
       "processed_at": "2026-09-20T12:31:37+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    "9c2eeb840314": {
+      "event_url": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
+      "owner": "La France insoumise",
+      "processed_at": "2026-12-08T19:40:10+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
@@ -2976,13 +2997,20 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-06T21:24:30+00:00",
+      "processed_at": "2026-12-08T19:40:11+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
       "event_url": "https://solutiondemocratique.fr/comparatif-candidats-programme-elections-presidentielles-france-2027/",
       "owner": "Solution démocratique",
       "processed_at": "2026-09-14T14:15:30+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    "cbb112852444": {
+      "event_url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
+      "owner": "La France insoumise",
+      "processed_at": "2026-12-08T19:40:10+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
@@ -3414,6 +3442,13 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "eadcc8becfeb": {
+      "event_url": "https://www.revolutionpermanente.fr/Une-nouvelle-candidature-revolutionnaire-pour-une-nouvelle-epoque",
+      "owner": "Anasse Kazib",
+      "processed_at": "2026-12-08T19:40:12+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "eb48576fd156": {
       "event_url": "https://rassemblementnational.fr/",
       "owner": "Rassemblement national",
@@ -3735,7 +3770,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2026-12-06T21:24:30+00:00",
+  "last_run_at": "2026-12-08T19:40:12+00:00",
   "last_updated_count": 0,
   "version": 1
 }

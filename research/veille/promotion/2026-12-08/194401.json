@@ -1,0 +1,36 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-08T19:44:01+00:00",
+  "historical_skipped": 0,
+  "partial": 3,
+  "processed": 3,
+  "promoted": 0,
+  "proposals_created": 0,
+  "results": [
+    {
+      "chunks_done": 2,
+      "chunks_remaining": 1,
+      "chunks_total": 3,
+      "sha256": "2255cfd8c7a6da5faa90afdca568e2895062c54c7371aaae9693d40641cb44a4",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/restauration-nature/"
+    },
+    {
+      "chunks_done": 2,
+      "chunks_remaining": 1,
+      "chunks_total": 3,
+      "sha256": "a8f9397efecbe804e61470360f31ac19cca626676b78a62ac1c6b365de81c02b",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/textile/"
+    },
+    {
+      "chunks_done": 2,
+      "chunks_remaining": 1,
+      "chunks_total": 3,
+      "sha256": "e5d998b7b9ffaede34d0b74f5939f40a6bfbe3db246ab1998096e4c5570b0c29",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/"
+    }
+  ],
+  "status_updates": 0
+}

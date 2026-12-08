@@ -3488,7 +3488,7 @@
   },
   "last_error_count": 0,
   "last_processed_count": 3,
-  "last_run_at": "2026-12-06T21:27:54+00:00",
+  "last_run_at": "2026-12-08T19:44:01+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -16954,6 +16954,155 @@
       "updated_at": "2026-10-02T14:03:23+00:00",
       "url": "https://rassemblementnational.fr/"
     },
+    "308862b66422e99ef268059d": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "viser une hausse de cette surface de 40 000 hectares",
+            "relevance": "direct",
+            "statement": "Viser une hausse de 40 000 hectares de la surface de lin cultivée en France.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition est explicitement présente dans le document source et correspond exactement à une entrée existante du canon.",
+            "related_proposal_id": "auto-la-france-insoumise-ecologie-energie-1f8d80900ba8",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous viserons 65 000 hectares de culture de chanvre en 2032",
+            "relevance": "direct",
+            "statement": "Nous viserons 65 000 hectares de culture de chanvre en 2032.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La source soutient explicitement que l'acteur vise 65 000 hectares de culture de chanvre en 2032.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous porterons ce montant à 60 millions d’euros par an",
+            "relevance": "direct",
+            "statement": "Nous porterons le montant consacré aux projets de production et à la recherche dans la filière lin et chanvre à 60 millions d'euros par an.",
+            "topic": "economie-finances"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La source indique clairement que le montant consacré à la recherche et production dans la filière lin et chanvre sera porté à 60 millions d'euros par an.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "créer une plateforme nationale du vêtement français",
+            "relevance": "direct",
+            "statement": "Nous créerons une plateforme nationale du vêtement français.",
+            "topic": "economie-finances"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "La source mentionne explicitement la proposition de créer une plateforme nationale du vêtement français.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous viserons 65 000 hectares de culture de chanvre en 2032",
+            "relevance": "direct",
+            "statement": "Nous viserons 65 000 hectares de culture de chanvre en 2032.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La source soutient explicitement que l'acteur vise 65 000 hectares de culture de chanvre en 2032.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous porterons ce montant à 60 millions d’euros par an",
+            "relevance": "direct",
+            "statement": "Nous porterons le montant consacré aux projets de production et à la recherche dans la filière lin et chanvre à 60 millions d'euros par an.",
+            "topic": "economie-finances"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La source indique clairement que le montant consacré à la recherche et production dans la filière lin et chanvre sera porté à 60 millions d'euros par an.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "créer une plateforme nationale du vêtement français",
+            "relevance": "direct",
+            "statement": "Nous créerons une plateforme nationale du vêtement français.",
+            "topic": "economie-finances"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "La source mentionne explicitement la proposition de créer une plateforme nationale du vêtement français.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "created_at": "2026-12-08T19:43:14+00:00",
+      "document_types": [
+        "thematic_platform",
+        "party_programme"
+      ],
+      "done": [
+        0,
+        1
+      ],
+      "published_candidates": [],
+      "sha256": "a8f9397efecbe804e61470360f31ac19cca626676b78a62ac1c6b365de81c02b",
+      "source_title": "Textile - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 3,
+      "updated_at": "2026-12-08T19:43:39+00:00",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/textile/"
+    },
     "30e41f0953c07b82d192fc29": {
       "canonical_confirmations": [
         {
@@ -18740,6 +18889,45 @@
       "total": 1,
       "updated_at": "2026-10-22T18:08:04+00:00",
       "url": "https://generationecologie.fr/publication/investiture-de-delphine-batho-a-lelection-presidentielle/"
+    },
+    "38b8d1f3db107bb041e63a6e": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "les-ecologistes",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Les Écologistes s’opposent formellement au programme EPR2",
+            "relevance": "party_platform",
+            "statement": "Les Écologistes s'opposent au programme EPR2.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La source confirme explicitement l'opposition des Écologistes au programme EPR2, ce qui est déjà présent dans le canon actuel sous l'identifiant auto-les-ecologistes-ecologie-energie-1c2975506b0e.",
+            "related_proposal_id": "auto-les-ecologistes-ecologie-energie-1c2975506b0e",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "created_at": "2026-12-08T19:44:03+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "84296ad9a5467ce4176796bd4b8aad16f8847ecc166237beec1a811f61523e27",
+      "source_title": "Nucléaire : Les Écologistes s’opposent formellement au programme EPR2 d'Emmanuel Macron.",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-08T19:44:24+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n46hvaa43s2m"
     },
     "38f9d010785f9ef6050d76fd": {
       "canonical_confirmations": [],
@@ -32043,6 +32231,26 @@
       "total": 1,
       "updated_at": "2026-08-29T08:03:56+00:00",
       "url": "https://www.unenouvelleenergie.fr/notre-programme/"
+    },
+    "6101ff2849fb18a9c29b07d1": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-08T19:44:02+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "5ac1fe06a351011fd9bb02bf00bb85174409c445b31311b959f3d805c85a7511",
+      "source_title": "🔴 Reportage sur la journée du 21 novembre : sur scène et dans les coulisses du grand meeting révolu",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-08T19:44:03+00:00",
+      "url": "https://www.youtube.com/shorts/oOxEr3F1_s4"
     },
     "611d4df462c3f4c888d6711d": {
       "canonical_confirmations": [],
@@ -49449,6 +49657,26 @@
       "updated_at": "2026-11-12T08:30:58+00:00",
       "url": "https://www.youtube.com/watch?v=Dq9OdySdumA"
     },
+    "a27a4e3cb817c8dcd2681b81": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-08T19:44:38+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "9f3de1ccd32aaf655fa9130583d009eee8326738c1f915449d96f7f3d31ad784",
+      "source_title": "🎄 L'austérité pour la fin d'année. En refusant de censurer le gouvernement sur le budget de la Sécurité sociale, le RN laisse passer un texte qui rogne sur nos protections, pèse s",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-08T19:44:44+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n46ddi2iuc2m"
+    },
     "a2bddb34357e54b66f00a3fd": {
       "canonical_confirmations": [
         {
@@ -56444,6 +56672,371 @@
       "total": 1,
       "updated_at": "2026-09-25T22:34:07+00:00",
       "url": "https://rassemblementnational.fr/"
+    },
+    "b115d7e40f9ac8b16aedabb7": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous planifierons la réduction progressive des doses d’engrais et de pesticides",
+            "relevance": "direct",
+            "statement": "La France insoumise planifiera la réduction progressive des doses d'engrais et de pesticides.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La source soutient explicitement l'affirmation selon laquelle La France insoumise planifiera la réduction progressive des doses d'engrais et de pesticides.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "nous fixerons un objectif 0 cadmium dans les engrais phosphatés en 2032.",
+            "relevance": "direct",
+            "statement": "La France insoumise fixera un objectif zéro cadmium dans les engrais phosphatés en 2032.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La source confirme explicitement que la force politique fixera un objectif 0 cadmium dans les engrais phosphatés en 2032.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "nous créerons un fonds national de dépollution",
+            "relevance": "direct",
+            "statement": "La France insoumise créera un fonds national de dépollution abondé par les pollueurs.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "La source confirme explicitement la création d'un fonds national de dépollution abondé par les pollueurs.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous lancerons un plan de dépollution dédié au cadmium et aux métaux lourds",
+            "relevance": "direct",
+            "statement": "Lancer un plan de dépollution dédié au cadmium et aux métaux lourds.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le plan de dépollution dédié au cadmium et aux métaux lourds est explicitement soutenu par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous créerons un fonds d’indemnisation spécifique assurant une réparation intégrale à toutes les victimes",
+            "relevance": "direct",
+            "statement": "Créer un fonds d'indemnisation spécifique assurant une réparation intégrale à toutes les victimes professionnelles ou environnementales.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La création d'un fonds d'indemnisation spécifique pour les victimes est explicitement soutenue.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "un moratoire sur les mégabassines sera décrété",
+            "relevance": "direct",
+            "statement": "Décréter un moratoire sur les mégabassines.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "Le moratoire sur les mégabassines est explicitement mentionné et soutenu.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Les coupes rases seront interdites, sauf impasse sanitaire avérée, ainsi que le dessouchage",
+            "relevance": "direct",
+            "statement": "Interdire les coupes rases sauf impasse sanitaire avérée ainsi que le dessouchage.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "Redondance exacte avec l'interdiction des coupes rases forestières sauf impasse sanitaire.",
+            "related_proposal_id": "auto-la-france-insoumise-ecologie-energie-0f044e533db4",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "25 % de la forêt française seront laissés en libre évolution",
+            "relevance": "direct",
+            "statement": "Laisser 25 % de la forêt française en libre évolution.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 4,
+            "reason": "L'objectif de laisser 25 % de la forêt française en libre évolution est explicitement soutenu.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "mettrons fin à sa privatisation et renforcerons la maîtrise publique du foncier forestier",
+            "relevance": "direct",
+            "statement": "Mettre fin à la privatisation de l'ONF et renforcer sa maîtrise publique.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 5,
+            "reason": "Mettre fin à la privatisation de l'ONF est explicitement mentionné.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "nous interdirons réellement les plastiques à usage unique",
+            "relevance": "direct",
+            "statement": "Interdire réellement les plastiques à usage unique.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 6,
+            "reason": "L'interdiction réelle des plastiques à usage unique est explicitement soutenue.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous planifierons la réduction progressive des doses d’engrais et de pesticides",
+            "relevance": "direct",
+            "statement": "La France insoumise planifiera la réduction progressive des doses d'engrais et de pesticides.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La source soutient explicitement l'affirmation selon laquelle La France insoumise planifiera la réduction progressive des doses d'engrais et de pesticides.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "nous fixerons un objectif 0 cadmium dans les engrais phosphatés en 2032.",
+            "relevance": "direct",
+            "statement": "La France insoumise fixera un objectif zéro cadmium dans les engrais phosphatés en 2032.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La source confirme explicitement que la force politique fixera un objectif 0 cadmium dans les engrais phosphatés en 2032.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "nous créerons un fonds national de dépollution",
+            "relevance": "direct",
+            "statement": "La France insoumise créera un fonds national de dépollution abondé par les pollueurs.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "La source confirme explicitement la création d'un fonds national de dépollution abondé par les pollueurs.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous lancerons un plan de dépollution dédié au cadmium et aux métaux lourds",
+            "relevance": "direct",
+            "statement": "Lancer un plan de dépollution dédié au cadmium et aux métaux lourds.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le plan de dépollution dédié au cadmium et aux métaux lourds est explicitement soutenu par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous créerons un fonds d’indemnisation spécifique assurant une réparation intégrale à toutes les victimes",
+            "relevance": "direct",
+            "statement": "Créer un fonds d'indemnisation spécifique assurant une réparation intégrale à toutes les victimes professionnelles ou environnementales.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La création d'un fonds d'indemnisation spécifique pour les victimes est explicitement soutenue.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "un moratoire sur les mégabassines sera décrété",
+            "relevance": "direct",
+            "statement": "Décréter un moratoire sur les mégabassines.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "Le moratoire sur les mégabassines est explicitement mentionné et soutenu.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "25 % de la forêt française seront laissés en libre évolution",
+            "relevance": "direct",
+            "statement": "Laisser 25 % de la forêt française en libre évolution.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 4,
+            "reason": "L'objectif de laisser 25 % de la forêt française en libre évolution est explicitement soutenu.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "mettrons fin à sa privatisation et renforcerons la maîtrise publique du foncier forestier",
+            "relevance": "direct",
+            "statement": "Mettre fin à la privatisation de l'ONF et renforcer sa maîtrise publique.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 5,
+            "reason": "Mettre fin à la privatisation de l'ONF est explicitement mentionné.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "nous interdirons réellement les plastiques à usage unique",
+            "relevance": "direct",
+            "statement": "Interdire réellement les plastiques à usage unique.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 6,
+            "reason": "L'interdiction réelle des plastiques à usage unique est explicitement soutenue.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "created_at": "2026-12-08T19:42:27+00:00",
+      "document_types": [
+        "thematic_platform",
+        "thematic_platform"
+      ],
+      "done": [
+        0,
+        1
+      ],
+      "published_candidates": [],
+      "sha256": "2255cfd8c7a6da5faa90afdca568e2895062c54c7371aaae9693d40641cb44a4",
+      "source_title": "Restauration de la nature - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 3,
+      "updated_at": "2026-12-08T19:43:13+00:00",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/restauration-nature/"
     },
     "b128933ee90eee371efcc11b": {
       "canonical_confirmations": [
@@ -65563,6 +66156,26 @@
       "updated_at": "2026-10-19T14:51:05+00:00",
       "url": "https://www.youtube.com/shorts/dD6llWHzPjY"
     },
+    "cffa583e9c9881b37a586afa": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-08T19:44:26+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "9d1739744cf946c82a0503501c9464516b8ca96c428d181340efc78b4ee8466f",
+      "source_title": "Nous rétablirons l'impôt sur la fortune, en ajoutant une composante climatique pour favoriser les investissements vertueux pour l'environnement.",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-08T19:44:37+00:00",
+      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n46fe4ddvk2q"
+    },
     "cffbc1ffdf213c59ea46ba4a": {
       "canonical_confirmations": [
         {
@@ -74503,6 +75116,173 @@
       "updated_at": "2026-11-24T11:10:49+00:00",
       "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/"
     },
+    "f1cbb4f213ac9a5bed7e77f0": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "20 millions de voitures électriques en circulation en 2040",
+            "relevance": "direct",
+            "statement": "L'objectif est d'atteindre 20 millions de véhicules électriques en circulation en 2040.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "L'objectif d'atteindre 20 millions de véhicules électriques en circulation en 2040 est explicitement mentionné dans le texte source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "10 000€ prix de départ à l’achat d’un véhicule électrique léger fabriqué en France",
+            "relevance": "direct",
+            "statement": "L'objectif est d'atteindre un prix de départ à l'achat de 10 000 euros pour un véhicule électrique léger fabriqué en France.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "L'objectif d'un prix de départ à l'achat de 10 000 euros pour un véhicule électrique léger fabriqué en France est explicitement mentionné dans la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "2 millions de véhicules électriques produits en France par an",
+            "relevance": "direct",
+            "statement": "L'objectif est de produire 2 millions de véhicules électriques par an en France.",
+            "topic": "economie-finances"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "L'objectif de produire 2 millions de véhicules électriques par an en France est explicitement soutenu par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "service public de la location abordable",
+            "relevance": "direct",
+            "statement": "Nous mettrons en place un service public de la location abordable pour les véhicules électriques.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition est explicitement soutenue par la source qui mentionne la mise en place d'un service public de la location abordable pour les véhicules électriques.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "20 millions de voitures électriques en circulation en 2040",
+            "relevance": "direct",
+            "statement": "L'objectif est d'atteindre 20 millions de véhicules électriques en circulation en 2040.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "L'objectif d'atteindre 20 millions de véhicules électriques en circulation en 2040 est explicitement mentionné dans le texte source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "10 000€ prix de départ à l’achat d’un véhicule électrique léger fabriqué en France",
+            "relevance": "direct",
+            "statement": "L'objectif est d'atteindre un prix de départ à l'achat de 10 000 euros pour un véhicule électrique léger fabriqué en France.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "L'objectif d'un prix de départ à l'achat de 10 000 euros pour un véhicule électrique léger fabriqué en France est explicitement mentionné dans la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "2 millions de véhicules électriques produits en France par an",
+            "relevance": "direct",
+            "statement": "L'objectif est de produire 2 millions de véhicules électriques par an en France.",
+            "topic": "economie-finances"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "L'objectif de produire 2 millions de véhicules électriques par an en France est explicitement soutenu par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "service public de la location abordable",
+            "relevance": "direct",
+            "statement": "Nous mettrons en place un service public de la location abordable pour les véhicules électriques.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition est explicitement soutenue par la source qui mentionne la mise en place d'un service public de la location abordable pour les véhicules électriques.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "created_at": "2026-12-08T19:43:40+00:00",
+      "document_types": [
+        "thematic_platform",
+        "policy_proposal"
+      ],
+      "done": [
+        0,
+        1
+      ],
+      "published_candidates": [],
+      "sha256": "e5d998b7b9ffaede34d0b74f5939f40a6bfbe3db246ab1998096e4c5570b0c29",
+      "source_title": "Automobile - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 3,
+      "updated_at": "2026-12-08T19:44:01+00:00",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/"
+    },
     "f220535f9833c1aa197f1761": {
       "canonical_confirmations": [],
       "claims": [],
@@ -79860,6 +80640,15 @@
       "status": "promoted",
       "url": "https://parti-equinoxe.fr/presidentielle-2027/"
     },
+    "25e3e7264320": {
+      "chunks_done": 2,
+      "chunks_total": 3,
+      "processed_at": "2026-12-08T19:43:13+00:00",
+      "reason": null,
+      "source_sha256": "2255cfd8c7a6da5faa90afdca568e2895062c54c7371aaae9693d40641cb44a4",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/restauration-nature/"
+    },
     "263ac632aaca": {
       "chunks_done": null,
       "chunks_total": null,
@@ -82511,6 +83300,15 @@
       "status": "promoted",
       "url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/"
     },
+    "76854fd9e6b3": {
+      "chunks_done": 2,
+      "chunks_total": 3,
+      "processed_at": "2026-12-08T19:43:39+00:00",
+      "reason": null,
+      "source_sha256": "a8f9397efecbe804e61470360f31ac19cca626676b78a62ac1c6b365de81c02b",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/textile/"
+    },
     "769996c0a1bf": {
       "chunks_done": null,
       "chunks_total": null,
@@ -83662,6 +84460,15 @@
       "source_sha256": "64c45da36a32d401ab74ddce449436ad1a478b2a03847264f2e5f2747d800938",
       "status": "promoted",
       "url": "https://attalpresident.fr/programme"
+    },
+    "9c2eeb840314": {
+      "chunks_done": 2,
+      "chunks_total": 3,
+      "processed_at": "2026-12-08T19:44:01+00:00",
+      "reason": null,
+      "source_sha256": "e5d998b7b9ffaede34d0b74f5939f40a6bfbe3db246ab1998096e4c5570b0c29",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/"
     },
     "9c6401125f7f": {
       "chunks_done": null,
