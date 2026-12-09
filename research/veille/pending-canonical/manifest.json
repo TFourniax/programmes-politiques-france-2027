@@ -1,7 +1,7 @@
 {
   "version": 1,
   "created_at": "2026-08-17T19:57:19.441897+00:00",
-  "updated_at": "2026-12-08T19:44:48.656840+00:00",
+  "updated_at": "2026-12-09T13:02:26.994313+00:00",
   "files": [
     {
       "path": "corpus/2027/auto/candidates/anasse-kazib/2026-08-28-38891602d9d9.md",
@@ -1434,6 +1434,21 @@
       "size": 2801
     },
     {
+      "path": "corpus/2027/auto/partys/la-france-insoumise/2026-12-08-308862b66422.md",
+      "sha256": "3e551628e22df8c9d62661a1a65442500a1502421a764230248df3de6ee5a73d",
+      "size": 3190
+    },
+    {
+      "path": "corpus/2027/auto/partys/la-france-insoumise/2026-12-08-b115d7e40f9a.md",
+      "sha256": "509cf408e1502f54913981df7d5af7ee44a6f0581465421936e18e0bdb3f4fc6",
+      "size": 4062
+    },
+    {
+      "path": "corpus/2027/auto/partys/la-france-insoumise/2026-12-08-f1cbb4f213ac.md",
+      "sha256": "4e6c4ca374f9465ef221852d491e6a41ee78a6c5166655476e3c64bbc84b1f21",
+      "size": 2664
+    },
+    {
       "path": "corpus/2027/auto/partys/les-ecologistes/2026-08-17-9c2f01b4f3fc.md",
       "sha256": "7428e5a97fe23cdf12e989ff8d3971e9ff7e57ab52e42db197319b471f78a620",
       "size": 1735
@@ -2594,6 +2609,11 @@
       "size": 1352
     },
     {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-0240526b0419.md",
+      "sha256": "15664e0a44ca1ed66db6a953ec892541a53453f716aee24a58189ea730f9697e",
+      "size": 1385
+    },
+    {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-02489898dd0e.md",
       "sha256": "e34b9ccb66193d11999e6e2c023b2f0be552087b8c3e7d7bad1d44837a5aa70a",
       "size": 1250
@@ -2609,9 +2629,14 @@
       "size": 1434
     },
     {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-092c227266e3.md",
+      "sha256": "adb2997cfcc55610c7cf8874affff70cd1b95cb3f0bec35914ebfd3baf80e899",
+      "size": 1202
+    },
+    {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-0f044e533db4.md",
-      "sha256": "1aee80d0d0b7a60a6f1ae8e288b1fcacf4d1d1713f2d504dcae3997c93a6b93d",
-      "size": 1358
+      "sha256": "027bc88066b7b8563c32b92bbd44d3112b504ad316dc611c6c587212bc8a97a7",
+      "size": 1820
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-1539683a082c.md",
@@ -2630,8 +2655,8 @@
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-1f8d80900ba8.md",
-      "sha256": "62a5c27f8c1088775e9351f95d9483e50d864b552c2883bfd296976642c98239",
-      "size": 1299
+      "sha256": "a073cf20a12b3774dfd6071b8724bff634090e2badef28a0d50c6428a4f129dd",
+      "size": 1694
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-20a664961d88.md",
@@ -2640,8 +2665,8 @@
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-20ba7ce6bb42.md",
-      "sha256": "07c0bec6a0b80a6b037698a5ec68aaaca3fdff1d91effabefe6ab93d52ae85ae",
-      "size": 1763
+      "sha256": "36ed9a7b2da9c4582609e7c341133038f034d84c0efaf8824e23b79cb76fcff5",
+      "size": 1965
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-20cd0350f61c.md",
@@ -2709,6 +2734,16 @@
       "size": 1239
     },
     {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-3d237c21c266.md",
+      "sha256": "0ebfe6541b2074492b6e5c90cebc122bd47ecd5820f5c2ef0b15dc5e07fa6fd9",
+      "size": 1331
+    },
+    {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-3eb1d8280028.md",
+      "sha256": "5e447ac4e01ff34ddf93539393170100d4f6329fb7360d2ce7d8ed1266cfd9db",
+      "size": 1341
+    },
+    {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-3f27917478be.md",
       "sha256": "5b87ca725da8e9788a0f704ab733df8116fb530987fe3f66778386182ceb6e6e",
       "size": 1693
@@ -2717,6 +2752,11 @@
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-3f722cd3f9ce.md",
       "sha256": "2579b0bb2b33b3124165b083f946c5d3aece7440a73f278dbcefa6cb6198b636",
       "size": 1251
+    },
+    {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-4269883c8923.md",
+      "sha256": "090e2e91bac27fafacd4da9697c4996d9fdec3a44cbfda8ecae2aa42ad4872d5",
+      "size": 1232
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-467b2901e192.md",
@@ -2744,9 +2784,19 @@
       "size": 1391
     },
     {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-4f4346b60bbb.md",
+      "sha256": "2766ff970f2784d83c7777ccf28cf7083001061194e0806310ab7b9702638c27",
+      "size": 1330
+    },
+    {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-5049046a19dc.md",
+      "sha256": "09451523ef6c27c4a2d4ed75f4fd1321c0e97a8eec3c192d10aad69a9639a16b",
+      "size": 1686
+    },
+    {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-57910498fbce.md",
-      "sha256": "854d6b85eeac3c8cb01a4c9b7d2cd4afa8b1b2ef89fa8e481eba5ef90d8ab8bd",
-      "size": 1231
+      "sha256": "bd2fa4d85c0bf43350895ad2fe5dc1fbcdcdfa951c960f1925b9d48cc404e91c",
+      "size": 1626
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-58205051dbd6.md",
@@ -2759,14 +2809,29 @@
       "size": 1380
     },
     {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-76cab864126c.md",
+      "sha256": "abf18275cd4657fc5e83df9db612c6d428f973ba20eb2ea37d1e00e4767ed15c",
+      "size": 1357
+    },
+    {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-7abfae420501.md",
       "sha256": "81f51db7e08a9989748ffc902f70af724f3e391714fd1bdcf4a9bfe7aca327f1",
       "size": 1297
     },
     {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-7ea9d74d0548.md",
+      "sha256": "c91ecbb2538d07cbb32b0d74df9c8909a5f5b1064527bc7e94a576d9b47620a9",
+      "size": 1398
+    },
+    {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-8085578a8ee2.md",
       "sha256": "109c10a23c6d6a7da79a6a45499f63e4f162331d41f52fb6d2986ef1ac3d7f6d",
       "size": 1430
+    },
+    {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-827f4c690310.md",
+      "sha256": "a4ab1927edfc338b9350442c2539cb536d48f55e15a09a30733581cde83fe001",
+      "size": 1362
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-844b99af1c5e.md",
@@ -2789,9 +2854,19 @@
       "size": 1329
     },
     {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-93c275411b29.md",
+      "sha256": "4c839a635cef95cf0b168e24a702fc149d9af7882763a113f7c5611fbc7aa0e9",
+      "size": 1309
+    },
+    {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-93cc35aa464c.md",
       "sha256": "226383066b458a73949df52259fac62bb0479d019197a56d96ff494b98201b71",
       "size": 1464
+    },
+    {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-940579604437.md",
+      "sha256": "31e406a87770382ef126383cf327878210650144c72ac8df1f4710816138f34c",
+      "size": 1249
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-958c873165cc.md",
@@ -2854,9 +2929,19 @@
       "size": 1507
     },
     {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-c974f632db5c.md",
+      "sha256": "91cedd123d4d1a213306ff8c139e38f41cfb4f9a262f0918e8fb6d9d4c1ab337",
+      "size": 1378
+    },
+    {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-cc311c1e2566.md",
       "sha256": "db323dd0c93ae4950f58c523df93893ea54d4d29a5075a122b8819b2cbc9321a",
       "size": 1383
+    },
+    {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-cc65a5264e05.md",
+      "sha256": "76d490151601a8cb5b38ae0f3ba7e9b341a69831da3a6b610d50ad937a248724",
+      "size": 1333
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-d0a90efca385.md",
@@ -2867,6 +2952,11 @@
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-d0cd2af76ffd.md",
       "sha256": "5ab0468adfa00f6c8ca8b7136f5a5b8edc127d7e7e476e9037ac6c77968a0926",
       "size": 1209
+    },
+    {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-d1078a13a2bd.md",
+      "sha256": "fa619a5852df2f9da6e90f72b439be4939ff27bb95aefec559415ab28f08af51",
+      "size": 1551
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-d284a3e7c1d4.md",
@@ -2904,6 +2994,11 @@
       "size": 1288
     },
     {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-e0ad7f1af3f5.md",
+      "sha256": "c8ebc2e09479412e1aea764de9b63275c210e7baec022948f3de218f2891fb4a",
+      "size": 1326
+    },
+    {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-e165e808d519.md",
       "sha256": "7ae42b2801aa9441dd0fa6fe16baa530708af384903cf40420eb1b00b8120680",
       "size": 1515
@@ -2912,6 +3007,11 @@
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-e30fecc6708a.md",
       "sha256": "c6efce4a83f237d1a24bb9aebcc90cba349c2b7c3fe77dcd0ec80e1a138955fb",
       "size": 1341
+    },
+    {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-e3bca3bf656b.md",
+      "sha256": "16a559a464eed1634ff8dd0d2535ca718e602faf6568bfa43f754189ee00daf0",
+      "size": 1382
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-e638134301de.md",
@@ -2962,6 +3062,11 @@
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-fa0790cd8752.md",
       "sha256": "5ba812ad8f70932c0d54cc77ad52e2b8c5871d85a988cd5644482e8746be2840",
       "size": 1328
+    },
+    {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-fa82804694e4.md",
+      "sha256": "65c59a88503c625a33c7bb582215c96cee7ae91c746aff808c9e981920e8b5d6",
+      "size": 1270
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-les-ecologistes-ecologie-energie-1219b8a35f2d.md",
@@ -3319,9 +3424,19 @@
       "size": 1304
     },
     {
+      "path": "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-19fbc6193b89.md",
+      "sha256": "59920ec9d0b0873f2d839f4b07c27b4578b5ac537ccf3d0da9eaec45640793b4",
+      "size": 1316
+    },
+    {
       "path": "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-2be5debabcec.md",
       "sha256": "e3b8bbbb439971edccb09882946d638a8155e8081736a54c0d9526a4f7925496",
       "size": 1540
+    },
+    {
+      "path": "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-3fb1c2cf43c2.md",
+      "sha256": "e226c3de37a2e0c58af6cb938a801379bb61f69885fa47a3bf38ff4d86b6fb5e",
+      "size": 1492
     },
     {
       "path": "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-7e04245170c2.md",
@@ -3332,6 +3447,11 @@
       "path": "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-844bfe2c018d.md",
       "sha256": "f6e0357c7265aee984f89c7f2a2947a149c46ccf7fe49c875945642662bb2ce9",
       "size": 1381
+    },
+    {
+      "path": "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-8ab5806145a3.md",
+      "sha256": "307935ea4d970df23dd898d049e14c61b5e9a836ec37252b60939e952bda4b20",
+      "size": 1247
     },
     {
       "path": "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-9a731a26e71c.md",
@@ -4284,6 +4404,16 @@
       "size": 1893
     },
     {
+      "path": "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-90afbe31a298.md",
+      "sha256": "c90a0ed31146a95578917a7ed7f3a5865b0d9caf5444deba44d297a2cce917c2",
+      "size": 1501
+    },
+    {
+      "path": "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-93feecc25444.md",
+      "sha256": "0d637c2d71d618be203e798e416e0d43631806b2d0bb19ad625477ba1a3e2718",
+      "size": 1380
+    },
+    {
       "path": "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-9bf999d1a456.md",
       "sha256": "b68c5c71db58b751bed0aefcfce1ecf2c9dcd9ee23888cc13b6c2ea16b3aa201",
       "size": 1291
@@ -5117,6 +5247,11 @@
       "path": "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-a547577bf1e6.md",
       "sha256": "5da77e5a0eb070b54f92d51cd308b7c2e8dc796328e6ec309c6748ae51578f71",
       "size": 1320
+    },
+    {
+      "path": "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-a575daf20dc3.md",
+      "sha256": "29cee5baffaee721980ff362c6818069f6ff42eecd7423a2cebde575fc27f6b0",
+      "size": 1318
     },
     {
       "path": "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-aaa59ec4fccc.md",

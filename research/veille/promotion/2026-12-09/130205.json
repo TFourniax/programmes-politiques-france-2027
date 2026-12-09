@@ -1,0 +1,77 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-09T13:02:05+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 3,
+  "proposals_created": 23,
+  "results": [
+    {
+      "chunks_total": 3,
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-08-b115d7e40f9a.md",
+      "proposals": [
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-c974f632db5c.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-76cab864126c.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-e0ad7f1af3f5.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-93c275411b29.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-d1078a13a2bd.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-092c227266e3.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-940579604437.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-4f4346b60bbb.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-4269883c8923.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-cc65a5264e05.md"
+      ],
+      "provenance_updates": [
+        "auto-la-france-insoumise-ecologie-energie-0f044e533db4",
+        "auto-la-france-insoumise-ecologie-energie-20ba7ce6bb42",
+        "auto-la-france-insoumise-ecologie-energie-5049046a19dc"
+      ],
+      "sha256": "2255cfd8c7a6da5faa90afdca568e2895062c54c7371aaae9693d40641cb44a4",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://melenchon2027.fr/programme/plans-investissement/restauration-nature/",
+      "verified_at": "2026-12-09T13:01:21+00:00"
+    },
+    {
+      "chunks_total": 3,
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-08-308862b66422.md",
+      "proposals": [
+        "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-3fb1c2cf43c2.md",
+        "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-8ab5806145a3.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-827f4c690310.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-e3bca3bf656b.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-fa82804694e4.md",
+        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-a575daf20dc3.md",
+        "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-93feecc25444.md"
+      ],
+      "provenance_updates": [
+        "auto-la-france-insoumise-ecologie-energie-1f8d80900ba8",
+        "auto-la-france-insoumise-ecologie-energie-57910498fbce"
+      ],
+      "sha256": "a8f9397efecbe804e61470360f31ac19cca626676b78a62ac1c6b365de81c02b",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://melenchon2027.fr/programme/plans-investissement/textile/",
+      "verified_at": "2026-12-09T13:01:47+00:00"
+    },
+    {
+      "chunks_total": 3,
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-08-f1cbb4f213ac.md",
+      "proposals": [
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-3d237c21c266.md",
+        "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-90afbe31a298.md",
+        "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-19fbc6193b89.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-3eb1d8280028.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-0240526b0419.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-7ea9d74d0548.md"
+      ],
+      "sha256": "e5d998b7b9ffaede34d0b74f5939f40a6bfbe3db246ab1998096e4c5570b0c29",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
+      "verified_at": "2026-12-09T13:01:55+00:00"
+    }
+  ],
+  "status_updates": 0
+}
