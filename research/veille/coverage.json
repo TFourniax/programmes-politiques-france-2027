@@ -6,18 +6,18 @@
     "actors": 68,
     "declared_or_active_candidates": 28,
     "topics": 12,
-    "current_proposals": 1680,
+    "current_proposals": 1683,
     "covered_actor_topic_cells": 181,
     "total_actor_topic_cells": 816,
     "actor_topic_coverage_ratio": 0.2218,
     "active_candidate_covered_cells": 88,
     "active_candidate_total_cells": 336,
     "active_candidate_topic_coverage_ratio": 0.2619,
-    "verified_proposals": 1648,
-    "multi_source_proposals": 161,
+    "verified_proposals": 1651,
+    "multi_source_proposals": 164,
     "latest_evidence_at": "2026-12-08",
     "certainty_counts": {
-      "explicit": 1650,
+      "explicit": 1653,
       "explicit_but_conditional": 3,
       "explicit_but_underspecified": 27
     }
@@ -995,7 +995,7 @@
       "type": "party",
       "status": null,
       "confidence": null,
-      "current_proposals": 340,
+      "current_proposals": 343,
       "covered_topics": [
         "ecologie-energie",
         "economie-finances",
@@ -1014,8 +1014,8 @@
         "numerique-ia"
       ],
       "latest_evidence_at": "2026-12-08",
-      "verified_proposals": 337,
-      "multi_source_proposals": 38
+      "verified_proposals": 340,
+      "multi_source_proposals": 41
     },
     {
       "id": "laurent-wauquiez",
@@ -2019,12 +2019,12 @@
     {
       "id": "ecologie-energie",
       "label": "Écologie & énergie",
-      "current_proposals": 303,
+      "current_proposals": 306,
       "actors_covered": 19,
       "actor_coverage_ratio": 0.2794,
       "latest_evidence_at": "2026-12-08",
-      "verified_proposals": 297,
-      "multi_source_proposals": 21
+      "verified_proposals": 300,
+      "multi_source_proposals": 22
     },
     {
       "id": "institutions-democratie",
@@ -2044,7 +2044,7 @@
       "actor_coverage_ratio": 0.2647,
       "latest_evidence_at": "2026-12-08",
       "verified_proposals": 318,
-      "multi_source_proposals": 19
+      "multi_source_proposals": 21
     },
     {
       "id": "securite-justice",

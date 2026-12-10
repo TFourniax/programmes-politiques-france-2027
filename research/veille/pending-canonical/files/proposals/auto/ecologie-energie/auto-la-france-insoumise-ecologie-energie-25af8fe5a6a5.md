@@ -5,7 +5,7 @@ entity_id: la-france-insoumise
 topic: ecologie-energie
 certainty: explicit
 proposal_status: current
-source_document_ids: [auto-la-france-insoumise-2026-10-10-06335d335bb8]
+source_document_ids: [auto-la-france-insoumise-2026-10-10-06335d335bb8, auto-la-france-insoumise-2026-12-08-a2aca629c905]
 source_url: https://melenchon2027.fr/programme/plans-investissement/btp-logement/
 source_tier: tier_1_primary_official
 first_documented_at: '2026-10-10'
@@ -14,6 +14,10 @@ verification_state: verified
 verification_method: primary_source_exact_quote_plus_independent_gemini_verifier_plus_chronology_guard
 evidence_sha256: 232dd48bd707a8042bcae7d80af36725aea2ac49016aaad51fc2e6148173b1ec
 generated_by: scripts/auto_promote.py
+source_urls: ['https://melenchon2027.fr/programme/plans-investissement/btp-logement/']
+evidence_sha256s: [232dd48bd707a8042bcae7d80af36725aea2ac49016aaad51fc2e6148173b1ec, f2e983f2e7dc229fecd99a649361f534f328e441794580d650ddf87ca7e72638]
+confirmation_count: 2
+last_confirmed_at: '2026-12-08'
 ---
 
 # Viser le remplacement de 400 000 chaudières au fioul par an pour les faire quasiment disparaître en 2032

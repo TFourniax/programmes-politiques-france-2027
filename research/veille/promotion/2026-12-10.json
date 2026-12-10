@@ -1,0 +1,42 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-10T04:22:43+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 1,
+  "proposals_created": 3,
+  "results": [
+    {
+      "sha256": "8b28d7d33c327812dd0d8eb31b819d4495ed69fb47d4fde3fbc73dc6bb63f3e5",
+      "status": "not_confirmed",
+      "url": "https://melenchon2027.fr/programme/plan-investissement-productif/"
+    },
+    {
+      "chunks_total": 2,
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-08-a2aca629c905.md",
+      "proposals": [
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-909322bc03c3.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-84a3df773cb8.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-c3bb566a632a.md"
+      ],
+      "provenance_updates": [
+        "auto-la-france-insoumise-ecologie-energie-25af8fe5a6a5",
+        "auto-la-france-insoumise-ecologie-energie-4b27247d2f02",
+        "auto-la-france-insoumise-services-publics-118e7984ccc1",
+        "auto-la-france-insoumise-services-publics-1635f012e6b3"
+      ],
+      "sha256": "f2e983f2e7dc229fecd99a649361f534f328e441794580d650ddf87ca7e72638",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
+      "verified_at": "2026-12-10T04:22:41+00:00"
+    },
+    {
+      "sha256": "578a45910faad2f0c26fd2f6de132c96a347511650a94c050af0e8d7ee7f4a99",
+      "status": "not_confirmed",
+      "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027"
+    }
+  ],
+  "status_updates": 0
+}
