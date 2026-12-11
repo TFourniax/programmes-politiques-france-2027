@@ -1,7 +1,7 @@
 {
   "version": 1,
   "created_at": "2026-08-17T19:57:19.441897+00:00",
-  "updated_at": "2026-12-10T04:22:55.894826+00:00",
+  "updated_at": "2026-12-11T00:28:06.589052+00:00",
   "files": [
     {
       "path": "corpus/2027/auto/candidates/anasse-kazib/2026-08-28-38891602d9d9.md",
@@ -674,6 +674,11 @@
       "size": 1607
     },
     {
+      "path": "corpus/2027/auto/candidates/fabien-roussel/2026-09-06-797778c40f60.md",
+      "sha256": "bcc7386fbcfff29eb819d740af383b29b768e1e74dbac1bfc74489a7e5852142",
+      "size": 1636
+    },
+    {
       "path": "corpus/2027/auto/candidates/francois-ruffin/2026-10-12-f23786115ab8.md",
       "sha256": "34d7d1d7f4b448c067a8ed81cd12d994697d3d4db86731781b5d5b4efea1d10c",
       "size": 2359
@@ -967,6 +972,11 @@
       "path": "corpus/2027/auto/candidates/gabriel-attal/2026-11-15-06b77161478b.md",
       "sha256": "b4d2e4db850bfdc1d9e9fcf584c1d8e26626ec266ff52d67bfacc25e5fdfd8a9",
       "size": 1858
+    },
+    {
+      "path": "corpus/2027/auto/candidates/gabriel-attal/2026-12-11-5f7e36d04515.md",
+      "sha256": "8428689c34db0a9e032c568e8d8cdd06d3b08437139e4308e0c00dea8b8a3230",
+      "size": 2224
     },
     {
       "path": "corpus/2027/auto/candidates/jean-luc-melenchon/2026-09-18-a1a666a8c110.md",
@@ -1777,6 +1787,11 @@
       "path": "corpus/2027/auto/partys/pcf/2026-11-20-e504b8519c5d.md",
       "sha256": "a6306dd265b337bc11b1d1a481f95ba3702c56793494ecd698fde6e8c4b9f645",
       "size": 1578
+    },
+    {
+      "path": "corpus/2027/auto/partys/pcf/2026-12-10-cdadd5151cfa.md",
+      "sha256": "f876206aaa352dd40490f41cf4c9fb5c8ea481b26215fe73917d5a543b7c183c",
+      "size": 1648
     },
     {
       "path": "corpus/2027/auto/partys/rassemblement-national/2026-08-25-102fb3404440.md",
@@ -3754,6 +3769,11 @@
       "size": 1934
     },
     {
+      "path": "proposals/auto/europe-souverainete/auto-pcf-europe-souverainete-2bbf2cfd61f7.md",
+      "sha256": "9927fa48988ca292503708a67d1fc933d57eae89271d2cbbc9bbe0053ca46740",
+      "size": 1388
+    },
+    {
       "path": "proposals/auto/europe-souverainete/auto-revolution-permanente-europe-souverainete-29d7d27c16a2.md",
       "sha256": "4d818004c543d772264dec321a5a0d4482bde2af8be8092799d9690179599cae",
       "size": 1444
@@ -4615,18 +4635,23 @@
     },
     {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-5213be62bb01.md",
-      "sha256": "fe09c652a49e88ebeed5b2f3a1409cbd6f37d56510d666ab296628cd2538f4f6",
-      "size": 2019
+      "sha256": "01ac533cc065b85827aa132fea4596d0c5ea576bfd68210102b3d54dc829a883",
+      "size": 2216
     },
     {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-57839af08199.md",
-      "sha256": "bca88437cab708e25c56905229128c2c0d8fdacd4e20eaec38f63420aa0d50ac",
-      "size": 2656
+      "sha256": "ad5a89db8194a8e258cb8725dc2774cbc6d90f2ace9273e8f74ab6bc89d15d37",
+      "size": 2857
     },
     {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-96c306f4d208.md",
-      "sha256": "7163deb501a364cab8de67291a9908ed16edb1f4f2f2548a9d61e66bfe3cbb52",
-      "size": 1891
+      "sha256": "7915ec0a8cd4ff19115b078db84021972856bbaf8d44e9cc86a335408398d45f",
+      "size": 2092
+    },
+    {
+      "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-e6d298040aef.md",
+      "sha256": "054856431e35b716b46ddd4c60e133e64f8492f93bc90d75937ff2c16430bdab",
+      "size": 1302
     },
     {
       "path": "proposals/auto/retraites/auto-la-france-insoumise-retraites-072a5c2fa1c0.md",

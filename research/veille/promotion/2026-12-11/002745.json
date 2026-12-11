@@ -1,0 +1,45 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-11T00:27:45+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 2,
+  "proposals_created": 1,
+  "results": [
+    {
+      "reason": "chronology_or_scope_guard",
+      "sha256": "1e85f4c05a712f85b15b45a955a28ca7401a9401650de019cc04c1f8a53e076e",
+      "status": "not_confirmed",
+      "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/fabien-roussel/2026-09-06-797778c40f60.md",
+      "proposals": [],
+      "sha256": "f1ce7fb2e6b4df96ab531e81470b61f628178c21ac44c923091a2439e0c83201",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
+      "verified_at": "2026-12-11T00:27:28+00:00"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-11-5f7e36d04515.md",
+      "proposals": [
+        "proposals/auto/retraites/auto-gabriel-attal-retraites-e6d298040aef.md"
+      ],
+      "provenance_updates": [
+        "auto-gabriel-attal-retraites-5213be62bb01",
+        "auto-gabriel-attal-retraites-57839af08199",
+        "auto-gabriel-attal-retraites-96c306f4d208"
+      ],
+      "sha256": "d1a34ba94fe18673a97d90de8e0c5d38b64145c8d91700f546e70b474675fe88",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://attalpresident.fr/programme/vies-meilleures/une-retraite-garantie-pour-tous",
+      "verified_at": "2026-12-11T00:27:44+00:00"
+    }
+  ],
+  "status_updates": 0
+}

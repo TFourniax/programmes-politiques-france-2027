@@ -1,0 +1,39 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-11T00:28:02+00:00",
+  "partial": 0,
+  "processed": 4,
+  "promoted": 1,
+  "proposals_created": 1,
+  "provenance_updates": 0,
+  "results": [
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/partys/pcf/2026-12-10-cdadd5151cfa.md",
+      "proposals": [
+        "proposals/auto/europe-souverainete/auto-pcf-europe-souverainete-2bbf2cfd61f7.md"
+      ],
+      "sha256": "5616b5be94620da7056162be642c0654d63fdb4ed1cfc440eafff18f15ff0e31",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://www.youtube.com/shorts/_9VZFkUGOyA",
+      "verified_at": "2026-12-11T00:27:50+00:00"
+    },
+    {
+      "sha256": "dbbcba8df3807b0374e9bb159d60aebe9b3a3687c3517fffb6db04b42c06ebe7",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=2tQ_B2vEv-U"
+    },
+    {
+      "sha256": "a3f01c6d8124f33c401af23230d183d6d83a7805d2c7fb925600187feb1e7cea",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=0tEpBDQcQ6M"
+    },
+    {
+      "sha256": "6bcff17476bf5eb37ca911ef09a8c90b0a6514ef818cef78a657e8f4bab3f045",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/thfdX3I32ZU"
+    }
+  ],
+  "status_updates": 0
+}

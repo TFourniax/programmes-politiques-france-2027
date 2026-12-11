@@ -6,18 +6,18 @@
     "actors": 68,
     "declared_or_active_candidates": 28,
     "topics": 12,
-    "current_proposals": 1683,
-    "covered_actor_topic_cells": 181,
+    "current_proposals": 1685,
+    "covered_actor_topic_cells": 182,
     "total_actor_topic_cells": 816,
-    "actor_topic_coverage_ratio": 0.2218,
+    "actor_topic_coverage_ratio": 0.223,
     "active_candidate_covered_cells": 88,
     "active_candidate_total_cells": 336,
     "active_candidate_topic_coverage_ratio": 0.2619,
-    "verified_proposals": 1651,
+    "verified_proposals": 1653,
     "multi_source_proposals": 164,
-    "latest_evidence_at": "2026-12-08",
+    "latest_evidence_at": "2026-12-11",
     "certainty_counts": {
-      "explicit": 1653,
+      "explicit": 1655,
       "explicit_but_conditional": 3,
       "explicit_but_underspecified": 27
     }
@@ -667,7 +667,7 @@
       "type": "candidate",
       "status": "declared_presidential",
       "confidence": "high",
-      "current_proposals": 49,
+      "current_proposals": 50,
       "covered_topics": [
         "ecologie-energie",
         "economie-finances",
@@ -685,8 +685,8 @@
         "defense-international",
         "numerique-ia"
       ],
-      "latest_evidence_at": "2026-11-15",
-      "verified_proposals": 49,
+      "latest_evidence_at": "2026-12-11",
+      "verified_proposals": 50,
       "multi_source_proposals": 17
     },
     {
@@ -1436,26 +1436,26 @@
       "type": "party",
       "status": null,
       "confidence": null,
-      "current_proposals": 12,
+      "current_proposals": 13,
       "covered_topics": [
         "ecologie-energie",
         "economie-finances",
+        "europe-souverainete",
         "fiscalite-redistribution",
         "pouvoir-achat-travail",
         "retraites",
         "services-publics"
       ],
-      "coverage_ratio": 0.5,
+      "coverage_ratio": 0.5833,
       "gaps": [
         "immigration-integration",
-        "europe-souverainete",
         "defense-international",
         "institutions-democratie",
         "securite-justice",
         "numerique-ia"
       ],
-      "latest_evidence_at": "2026-11-20",
-      "verified_proposals": 12,
+      "latest_evidence_at": "2026-12-10",
+      "verified_proposals": 13,
       "multi_source_proposals": 0
     },
     {
@@ -1969,11 +1969,11 @@
     {
       "id": "retraites",
       "label": "Retraites",
-      "current_proposals": 27,
+      "current_proposals": 28,
       "actors_covered": 14,
       "actor_coverage_ratio": 0.2059,
-      "latest_evidence_at": "2026-12-01",
-      "verified_proposals": 25,
+      "latest_evidence_at": "2026-12-11",
+      "verified_proposals": 26,
       "multi_source_proposals": 8
     },
     {
@@ -1999,11 +1999,11 @@
     {
       "id": "europe-souverainete",
       "label": "Europe & souveraineté",
-      "current_proposals": 134,
-      "actors_covered": 15,
-      "actor_coverage_ratio": 0.2206,
-      "latest_evidence_at": "2026-12-01",
-      "verified_proposals": 133,
+      "current_proposals": 135,
+      "actors_covered": 16,
+      "actor_coverage_ratio": 0.2353,
+      "latest_evidence_at": "2026-12-10",
+      "verified_proposals": 134,
       "multi_source_proposals": 5
     },
     {
@@ -3499,8 +3499,8 @@
       "name": "Gabriel Attal",
       "status": "declared_presidential",
       "coverage_ratio": 0.8333,
-      "current_proposals": 49,
-      "latest_evidence_at": "2026-11-15",
+      "current_proposals": 50,
+      "latest_evidence_at": "2026-12-11",
       "topics": [
         {
           "id": "pouvoir-achat-travail",
@@ -3515,9 +3515,9 @@
           "id": "retraites",
           "label": "Retraites",
           "covered": true,
-          "current_proposals": 3,
-          "latest_evidence_at": "2026-11-06",
-          "verified_proposals": 3,
+          "current_proposals": 4,
+          "latest_evidence_at": "2026-12-11",
+          "verified_proposals": 4,
           "multi_source_proposals": 3
         },
         {

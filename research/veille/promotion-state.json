@@ -680,6 +680,11 @@
       "source_url": "https://lesecologistes.fr/document/5ZhR2m5t2ZaGKqIdD1bJaD/vdef-programme-1.pdf",
       "verified_at": "2026-08-19T02:42:33+00:00"
     },
+    "2bbf2cfd61f7a6fd453a08a0b61a527a3e69331ee94c4db2b24399df068e4428": {
+      "proposal_id": "auto-pcf-europe-souverainete-2bbf2cfd61f7",
+      "source_url": "https://www.youtube.com/shorts/_9VZFkUGOyA",
+      "verified_at": "2026-12-11T00:27:50+00:00"
+    },
     "2bc067f9ab4bc5f6a4dd908b483bee45f68fc3707e67ecc06ef2a821c6540e95": {
       "proposal_id": "auto-la-france-insoumise-services-publics-2bc067f9ab4b",
       "source_url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2/",
@@ -3285,6 +3290,11 @@
       "source_url": "https://melenchon2027.fr/programme2025/livre/chapitre4/",
       "verified_at": "2026-08-13T03:40:11+00:00"
     },
+    "e6d298040aefbe687c5265dff09844dedda03cf91ceae8efadeed0a4f9ed1a64": {
+      "proposal_id": "auto-gabriel-attal-retraites-e6d298040aef",
+      "source_url": "https://attalpresident.fr/programme/vies-meilleures/une-retraite-garantie-pour-tous",
+      "verified_at": "2026-12-11T00:27:36+00:00"
+    },
     "e702a2ac65d35c4b341f3b8009cb064d0f5436440e1121985adc0cb422be58e0": {
       "proposal_id": "auto-la-france-insoumise-ecologie-energie-e702a2ac65d3",
       "source_url": "https://melenchon2027.fr/actualites/reponse-aux-mensonges-de-terra-nova-sur-notre-programme-energie/",
@@ -3618,7 +3628,7 @@
   },
   "last_error_count": 0,
   "last_processed_count": 3,
-  "last_run_at": "2026-12-10T04:22:43+00:00",
+  "last_run_at": "2026-12-11T00:27:45+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -5870,6 +5880,26 @@
       "total": 1,
       "updated_at": "2026-08-20T20:02:05+00:00",
       "url": "https://bsky.app/profile/lesecologistes.fr/post/3mtjmarb6ek2f"
+    },
+    "074610587ef04042c79063b0": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-11T00:27:55+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "dbbcba8df3807b0374e9bb159d60aebe9b3a3687c3517fffb6db04b42c06ebe7",
+      "source_title": "Adresse exceptionelle de Fabien Roussel aux croyants.",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-11T00:27:57+00:00",
+      "url": "https://www.youtube.com/watch?v=2tQ_B2vEv-U"
     },
     "0815d4ac3a4ed7e421e21b8d": {
       "canonical_confirmations": [
@@ -13576,6 +13606,57 @@
       "total": 1,
       "updated_at": "2026-11-20T21:22:46+00:00",
       "url": "https://melenchon2027.fr/programme/livre/"
+    },
+    "2342a91248449eea9c42d8fb": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "dans un système universel qui remplace l'empilement actuel",
+            "relevance": "direct",
+            "statement": "Mettre en place un système universel de retraite avec des mécanismes de décote et de surcote.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition d'un système universel avec décote et surcote est déjà présente dans le canon.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-5213be62bb01",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "created_at": "2026-12-11T00:27:12+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [
+        "2026-08-27"
+      ],
+      "sha256": "1e85f4c05a712f85b15b45a955a28ca7401a9401650de019cc04c1f8a53e076e",
+      "source_title": "Retraites : cotisation plutôt qu'âge légal | Gabriel Attal 2027",
+      "statuses": [
+        {
+          "status": {
+            "candidate_id": "gabriel-attal",
+            "effective_date": "2026-06-01",
+            "evidence_quote": "campagne pour l'élection présidentielle de 2027",
+            "explicit": true,
+            "new_status": "declared_presidential"
+          }
+        }
+      ],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-11T00:27:23+00:00",
+      "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation"
     },
     "234474be19d0c3af36562c81": {
       "canonical_confirmations": [],
@@ -26376,6 +26457,26 @@
       "updated_at": "2026-10-08T19:29:55+00:00",
       "url": "https://www.youtube.com/shorts/_OTSxMCS-Zk"
     },
+    "499b43219367e48876e54a92": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-11T00:28:00+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "6bcff17476bf5eb37ca911ef09a8c90b0a6514ef818cef78a657e8f4bab3f045",
+      "source_title": "Mise au point sur le programme de Lisnard par Manuel Bompard.",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-11T00:28:01+00:00",
+      "url": "https://www.youtube.com/shorts/thfdX3I32ZU"
+    },
     "499dfa154b6aa11f109d6133": {
       "canonical_confirmations": [],
       "claims": [],
@@ -31356,6 +31457,26 @@
       "updated_at": "2026-10-04T17:47:28+00:00",
       "url": "https://www.youtube.com/shorts/N8k5JWcOh4E"
     },
+    "5bf73517f4ad60260357d055": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-11T00:27:57+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "a3f01c6d8124f33c401af23230d183d6d83a7805d2c7fb925600187feb1e7cea",
+      "source_title": "Florian Philippot candidat en 2027 : son projet pour « LA PROTECTION DE L’ENFANCE » !",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-11T00:27:59+00:00",
+      "url": "https://www.youtube.com/watch?v=0tEpBDQcQ6M"
+    },
     "5c079e1b6a1943662b561a94": {
       "canonical_confirmations": [],
       "claims": [],
@@ -32163,6 +32284,121 @@
       "total": 1,
       "updated_at": "2026-09-17T17:45:59+00:00",
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3mvpx3br7m22f"
+    },
+    "5f7e36d04515900d8b3dba72": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Un plan d'épargne retraite de 1 000 euros ouvert par l'État",
+            "relevance": "direct",
+            "statement": "Ouvrir un plan d'épargne retraite de 1 000 euros par l'État pour chaque nouveau-né.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La mesure sur le plan d'épargne retraite de 1 000 euros pour chaque nouveau-né est explicitement soutenue et absente du canon actuel.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Supprimer l'âge légal de départ et ne garder que la durée de cotisation",
+            "relevance": "direct",
+            "statement": "Supprimer l'âge légal de départ à la retraite au profit de la durée de cotisation.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La suppression de l'âge légal au profit de la durée de cotisation est déjà présente dans le canon.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-57839af08199",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Une part de capitalisation dans le système de retraite",
+            "relevance": "direct",
+            "statement": "Intégrer une part de capitalisation dans le système de retraite pour financer l'innovation.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "L'intégration d'une part de capitalisation est déjà présente dans le canon.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-5213be62bb01",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Orienter la moitié de l'intéressement et de la participation vers des plans d'épargne retraite",
+            "relevance": "direct",
+            "statement": "Orienter la moitié de l'intéressement et de la participation vers des plans d'épargne retraite.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "L'orientation de la moitié de l'intéressement et de la participation vers les plans d'épargne retraite est déjà présente dans le canon.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-96c306f4d208",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Un plan d'épargne retraite de 1 000 euros ouvert par l'État",
+            "relevance": "direct",
+            "statement": "Ouvrir un plan d'épargne retraite de 1 000 euros par l'État pour chaque nouveau-né.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La mesure sur le plan d'épargne retraite de 1 000 euros pour chaque nouveau-né est explicitement soutenue et absente du canon actuel.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "completed_at": "2026-12-11T00:27:44+00:00",
+      "created_at": "2026-12-11T00:27:29+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-12-11"
+      ],
+      "sha256": "d1a34ba94fe18673a97d90de8e0c5d38b64145c8d91700f546e70b474675fe88",
+      "source_title": "Une retraite garantie pour tous | Gabriel Attal 2027",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-11T00:27:36+00:00",
+      "url": "https://attalpresident.fr/programme/vies-meilleures/une-retraite-garantie-pour-tous"
     },
     "5fb5aa996545701493da1852": {
       "canonical_confirmations": [],
@@ -39501,6 +39737,39 @@
       "total": 1,
       "updated_at": "2026-11-18T21:33:49+00:00",
       "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/"
+    },
+    "797778c40f604c637dbe245c": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "completed_at": "2026-12-11T00:27:28+00:00",
+      "created_at": "2026-12-11T00:27:26+00:00",
+      "document_types": [
+        "official_press_release"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-09-06"
+      ],
+      "sha256": "f1ce7fb2e6b4df96ab531e81470b61f628178c21ac44c923091a2439e0c83201",
+      "source_title": "Élection présidentielle : Fabien Roussel désigné candidat à 72% par les communistes — Site Internet du PCF",
+      "statuses": [
+        {
+          "status": {
+            "candidate_id": "fabien-roussel",
+            "effective_date": "2026-09-06",
+            "evidence_quote": "Fabien Roussel désigné candidat à 72% par les communistes",
+            "explicit": true,
+            "new_status": "party_designated"
+          }
+        }
+      ],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-11T00:27:28+00:00",
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes"
     },
     "79b6132f1c7e074dc33593a0": {
       "canonical_confirmations": [
@@ -66044,6 +66313,65 @@
       "updated_at": "2026-11-29T21:27:09+00:00",
       "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/"
     },
+    "cdadd5151cfab10985583be4": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "pcf",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Sortons de l’OTAN, que la France récupère sa souveraineté en matière de défense !",
+            "relevance": "party_platform",
+            "statement": "Le Parti communiste français propose que la France sorte de l'OTAN pour récupérer sa souveraineté en matière de défense.",
+            "topic": "europe-souverainete"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le parti communiste français propose explicitement de sortir de l'OTAN pour la souveraineté de la défense.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "pcf",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Sortons de l’OTAN, que la France récupère sa souveraineté en matière de défense !",
+            "relevance": "party_platform",
+            "statement": "Le Parti communiste français propose que la France sorte de l'OTAN pour récupérer sa souveraineté en matière de défense.",
+            "topic": "europe-souverainete"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le parti communiste français propose explicitement de sortir de l'OTAN pour la souveraineté de la défense.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "completed_at": "2026-12-11T00:27:50+00:00",
+      "created_at": "2026-12-11T00:27:45+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "5616b5be94620da7056162be642c0654d63fdb4ed1cfc440eafff18f15ff0e31",
+      "source_title": "Sortons de l’OTAN, que la France récupère sa souveraineté en matière de défense ! Fabien Roussel",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-11T00:27:50+00:00",
+      "url": "https://www.youtube.com/shorts/_9VZFkUGOyA"
+    },
     "cdd90ecd8a522be92434ec28": {
       "canonical_confirmations": [
         {
@@ -82451,6 +82779,15 @@
       "status": "not_confirmed",
       "url": "https://anasse2027.fr/"
     },
+    "3cd1f1c06e8c": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-11T00:27:24+00:00",
+      "reason": "chronology_or_scope_guard",
+      "source_sha256": "1e85f4c05a712f85b15b45a955a28ca7401a9401650de019cc04c1f8a53e076e",
+      "status": "not_confirmed",
+      "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation"
+    },
     "3cd7cda6848c": {
       "chunks_done": null,
       "chunks_total": 1,
@@ -84669,6 +85006,15 @@
       "source_sha256": "81a6bf2f91d9bf8c774618554b315a2b17086655b4da9157050b069cdd0db851",
       "status": "promoted",
       "url": "https://www.unenouvelleenergie.fr/notre-programme/"
+    },
+    "82fae8319989": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-11T00:27:28+00:00",
+      "reason": null,
+      "source_sha256": "f1ce7fb2e6b4df96ab531e81470b61f628178c21ac44c923091a2439e0c83201",
+      "status": "promoted",
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes"
     },
     "83329e15970d": {
       "chunks_done": null,
@@ -87854,6 +88200,15 @@
       "source_sha256": "9996d86efff8ca030f3a7263822e19e41b2af39c488fc9ec1eb26f9b606d100e",
       "status": "promoted",
       "url": "https://solutiondemocratique.fr/anasse-kazib-2027-analyse-de-son-programme-et-engagement-reel-pour-la-democratie/"
+    },
+    "e4195b3f4b9b": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-11T00:27:44+00:00",
+      "reason": null,
+      "source_sha256": "d1a34ba94fe18673a97d90de8e0c5d38b64145c8d91700f546e70b474675fe88",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/vies-meilleures/une-retraite-garantie-pour-tous"
     },
     "e459f2d601a9": {
       "chunks_done": null,

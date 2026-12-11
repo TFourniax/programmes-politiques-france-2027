@@ -1877,6 +1877,15 @@
       "status": "not_confirmed",
       "url": "https://www.youtube.com/shorts/tByg1tVQGC8"
     },
+    "5e163f73a933937767c1": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-11T00:27:54+00:00",
+      "provenance_updates": [],
+      "source_sha256": "5616b5be94620da7056162be642c0654d63fdb4ed1cfc440eafff18f15ff0e31",
+      "status": "promoted",
+      "url": "https://www.youtube.com/shorts/_9VZFkUGOyA"
+    },
     "5f1129692c934e76e0ec": {
       "chunks_done": null,
       "chunks_total": null,
@@ -3450,6 +3459,24 @@
       "status": "not_confirmed",
       "url": "https://www.youtube.com/shorts/csSIl_Bd-FU"
     },
+    "b22de5b65968c4976991": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-11T00:27:57+00:00",
+      "provenance_updates": [],
+      "source_sha256": "dbbcba8df3807b0374e9bb159d60aebe9b3a3687c3517fffb6db04b42c06ebe7",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=2tQ_B2vEv-U"
+    },
+    "b24206b2ba4d24a7bef6": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-11T00:28:01+00:00",
+      "provenance_updates": [],
+      "source_sha256": "6bcff17476bf5eb37ca911ef09a8c90b0a6514ef818cef78a657e8f4bab3f045",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/thfdX3I32ZU"
+    },
     "b251ef8b16826f708962": {
       "chunks_done": null,
       "chunks_total": null,
@@ -4728,6 +4755,15 @@
       "status": "not_confirmed",
       "url": "https://www.youtube.com/shorts/oighLkDU-wI"
     },
+    "eee43231175f73d3f925": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-11T00:27:59+00:00",
+      "provenance_updates": [],
+      "source_sha256": "a3f01c6d8124f33c401af23230d183d6d83a7805d2c7fb925600187feb1e7cea",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=0tEpBDQcQ6M"
+    },
     "ef1f642d3e090fcccb3d": {
       "chunks_done": null,
       "chunks_total": null,
@@ -5136,6 +5172,6 @@
   },
   "last_error_count": 0,
   "last_processed_count": 4,
-  "last_run_at": "2026-12-10T04:22:50+00:00",
+  "last_run_at": "2026-12-11T00:28:02+00:00",
   "version": 2
 }

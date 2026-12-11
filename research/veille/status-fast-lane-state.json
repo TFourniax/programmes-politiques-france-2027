@@ -956,6 +956,13 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "3cd1f1c06e8c": {
+      "event_url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-11T00:24:30+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "3cd7cda6848c": {
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne",
       "owner": "Gabriel Attal",
@@ -1360,6 +1367,13 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "5845afc6a3ee": {
+      "event_url": "https://attalpresident.fr/programme/publics/retraites",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-11T00:24:31+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "58bd449539f2": {
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne",
       "owner": "Gabriel Attal",
@@ -1664,6 +1678,14 @@
       "processed_at": "2026-10-06T07:41:04+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
+    },
+    "6ea9222239be": {
+      "candidate_id": "anasse-kazib",
+      "event_url": "https://www.revolutionpermanente.fr/",
+      "new_status": "declared_presidential",
+      "owner": "Révolution Permanente",
+      "processed_at": "2026-12-11T00:24:33+00:00",
+      "status": "already_current"
     },
     "6f56349b8199": {
       "event_url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/",
@@ -1973,6 +1995,15 @@
       "owner": "Gabriel Attal",
       "processed_at": "2026-10-14T06:15:41+00:00",
       "status": "already_current"
+    },
+    "82fae8319989": {
+      "candidate_id": "fabien-roussel",
+      "event_url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
+      "new_status": "declared_presidential",
+      "owner": "Fabien Roussel",
+      "processed_at": "2026-12-11T00:24:31+00:00",
+      "reason": "event_date_not_explicit_in_source",
+      "status": "date_unverified"
     },
     "83329e15970d": {
       "candidate_matches": [],
@@ -3020,7 +3051,7 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-10T04:19:37+00:00",
+      "processed_at": "2026-12-11T00:24:33+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
@@ -3390,6 +3421,13 @@
       "event_url": "https://rassemblementnational.fr/",
       "owner": "Rassemblement national",
       "processed_at": "2026-09-14T22:37:42+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    "e4195b3f4b9b": {
+      "event_url": "https://attalpresident.fr/programme/vies-meilleures/une-retraite-garantie-pour-tous",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-11T00:24:31+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
@@ -3800,7 +3838,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2026-12-10T04:19:37+00:00",
+  "last_run_at": "2026-12-11T00:24:33+00:00",
   "last_updated_count": 0,
   "version": 1
 }
