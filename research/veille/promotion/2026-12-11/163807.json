@@ -1,0 +1,31 @@
+{
+  "errors": [
+    {
+      "at": "2026-12-11T16:37:35+00:00",
+      "error": "RuntimeError: Gemini HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/textile/"
+    },
+    {
+      "at": "2026-12-11T16:38:07+00:00",
+      "error": "RuntimeError: Gemini HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
+      "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation"
+    }
+  ],
+  "generated_at": "2026-12-11T16:38:07+00:00",
+  "historical_skipped": 0,
+  "partial": 1,
+  "processed": 1,
+  "promoted": 0,
+  "proposals_created": 0,
+  "results": [
+    {
+      "chunks_done": 2,
+      "chunks_remaining": 1,
+      "chunks_total": 3,
+      "sha256": "85f36d9e7028da79516a4db89984e4c44106de6b79b80905183749d11a5625c3",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/"
+    }
+  ],
+  "status_updates": 0
+}

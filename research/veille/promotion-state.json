@@ -3626,9 +3626,9 @@
       "verified_at": "2026-08-13T08:51:16+00:00"
     }
   },
-  "last_error_count": 0,
-  "last_processed_count": 3,
-  "last_run_at": "2026-12-11T00:27:45+00:00",
+  "last_error_count": 2,
+  "last_processed_count": 1,
+  "last_run_at": "2026-12-11T16:38:07+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -9767,6 +9767,23 @@
       "updated_at": "2026-10-15T12:50:16+00:00",
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3mxvqglw7bc2x"
     },
+    "14feb59fc6c600f9e75f3314": {
+      "claims": [],
+      "created_at": "2026-12-11T16:37:56+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [],
+      "published_candidates": [
+        "2026-08-27"
+      ],
+      "sha256": "72f44336ebf251f5b5590fa051a51edb4b1b925345366706330b95dbdaac943f",
+      "source_title": "Retraites : durée de cotisation sans âge légal",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation"
+    },
     "153f6cdc001d6d3b42f0a508": {
       "canonical_confirmations": [
         {
@@ -13253,6 +13270,21 @@
       "total": 1,
       "updated_at": "2026-11-27T09:50:42+00:00",
       "url": "https://www.youtube.com/shorts/4rwaynMli2k"
+    },
+    "217ed0c6a8417574675f2a64": {
+      "claims": [],
+      "created_at": "2026-12-11T16:36:59+00:00",
+      "document_types": [
+        "policy_proposal"
+      ],
+      "done": [],
+      "published_candidates": [],
+      "sha256": "5722a71cc4c09fe28fd93d56d13767fb61cd4b4b00c3128f0a011025ebe37c7e",
+      "source_title": "Textile - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 3,
+      "url": "https://melenchon2027.fr/programme/plans-investissement/textile/"
     },
     "21a4a85c85022759cc513523": {
       "canonical_confirmations": [],
@@ -29540,6 +29572,26 @@
       "updated_at": "2026-12-05T21:26:16+00:00",
       "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/"
     },
+    "5390cc7893ecd01ada3073c8": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-11T16:38:08+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "1243ad5feee51dfa0c78ef9be96410071204609a97fddc4579a1848eedc48ae0",
+      "source_title": "À Rantigny, avec @davidcormand.bsky.social Cormand, nous sommes venu·es soutenir les habitant·es et élu·es mobilisé·es contre un data center de 192 MW sur plus de 22 hectares de te",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-11T16:38:09+00:00",
+      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n4fsb4npws2x"
+    },
     "53969cc6a5937b0f06024fb4": {
       "canonical_confirmations": [],
       "claims": [],
@@ -32146,6 +32198,45 @@
       "text_truncated": false,
       "total": 1,
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3msy3ilfs3q25"
+    },
+    "5ed9818ac76de092ff0ee88b": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "revolution-permanente",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "travailler 28 heures par semaine, sans baisse de salaire",
+            "relevance": "direct",
+            "statement": "R&#233;volution Permanente propose d&#39;instaurer la semaine de 28 heures sans baisse de salaire.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La mesure des 28 heures sans baisse de salaire est deja presente dans le canonique.",
+            "related_proposal_id": "auto-revolution-permanente-pouvoir-achat-travail-028f0b96e1e4",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "created_at": "2026-12-11T16:38:10+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "bb7372ccb50c5029f7d3aaa910b8cbe04726a5c9777dcfd660760bdeb6ef8d4f",
+      "source_title": "⏰ SEMAINE DE 28H : REJOINS LES COMITÉS DE CAMPAGNE ANASSE 2027 !",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-11T16:38:13+00:00",
+      "url": "https://www.youtube.com/shorts/-VSw_Ikk9_Y"
     },
     "5f19db2929c4f836ebfc72d1": {
       "canonical_confirmations": [
@@ -42021,6 +42112,263 @@
       "total": 1,
       "updated_at": "2026-08-12T14:41:17+00:00",
       "url": "https://www.unenouvelleenergie.fr/notre-programme/"
+    },
+    "84a02dfa4b7bde05db981e0a": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "politique de planification écologique et énergétique qui sera mise en place par le gouvernement insoumis",
+            "relevance": "party_platform",
+            "statement": "Mise en place d'une politique de planification écologique et énergétique par un gouvernement insoumis.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le claim sur la planification écologique et énergétique par un gouvernement insoumis est explicitement soutenu dans la source et présent dans le canon.",
+            "related_proposal_id": "auto-la-france-insoumise-ecologie-energie-01c008d2181d",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "le pôle public bancaire que nous organiserons occupera un rôle crucial",
+            "relevance": "party_platform",
+            "statement": "Organisation d'un pôle public bancaire pour déployer massivement des emprunts et garanties.",
+            "topic": "economie-finances"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "Le claim sur l'organisation d'un pôle public bancaire est explicitement soutenu par la source et absent du canon actuel.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "20 millions de véhicules particuliers électriques en circulation en 2040",
+            "relevance": "party_platform",
+            "statement": "Objectif de 20 millions de véhicules particuliers électriques en circulation en 2040.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "Le claim sur l'objectif de 20 millions de véhicules électriques en circulation en 2040 est explicitement soutenu dans la source et absent du canon.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "fixer un prix national de l’électricité, émancipé du marché européen libéralisé.",
+            "relevance": "direct",
+            "statement": "Fixer un prix national de l'electricite emancipe du marche europeen liberalise.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La source mentionne explicitement la fixation d'un prix national de l'électricité émancipé du marché européen libéralisé.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "nous mettrons en place un véritable service public de la location abordable",
+            "relevance": "direct",
+            "statement": "Mettre en place un service public de la location abordable pour les vehicules electriques.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La source mentionne explicitement la mise en place d'un véritable service public de la location abordable.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Un moratoire sur les fermetures de site sera mis en place.",
+            "relevance": "direct",
+            "statement": "Mettre en place un moratoire sur les fermetures de sites industriels.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "La source indique clairement qu'un moratoire sur les fermetures de site sera mis en place.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "en le dotant de 4 milliards d’euros pour sauver, moderniser et développer les PME",
+            "relevance": "direct",
+            "statement": "Creer un fonds dote de 4 milliards d'euros pour la sous-traitance automobile.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "La source précise qu'il faut renforcer le Fonds Avenir Automobile en le dotant de 4 milliards d'euros.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "le pôle public bancaire que nous organiserons occupera un rôle crucial",
+            "relevance": "party_platform",
+            "statement": "Organisation d'un pôle public bancaire pour déployer massivement des emprunts et garanties.",
+            "topic": "economie-finances"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "Le claim sur l'organisation d'un pôle public bancaire est explicitement soutenu par la source et absent du canon actuel.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "20 millions de véhicules particuliers électriques en circulation en 2040",
+            "relevance": "party_platform",
+            "statement": "Objectif de 20 millions de véhicules particuliers électriques en circulation en 2040.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "Le claim sur l'objectif de 20 millions de véhicules électriques en circulation en 2040 est explicitement soutenu dans la source et absent du canon.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "fixer un prix national de l’électricité, émancipé du marché européen libéralisé.",
+            "relevance": "direct",
+            "statement": "Fixer un prix national de l'electricite emancipe du marche europeen liberalise.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La source mentionne explicitement la fixation d'un prix national de l'électricité émancipé du marché européen libéralisé.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "nous mettrons en place un véritable service public de la location abordable",
+            "relevance": "direct",
+            "statement": "Mettre en place un service public de la location abordable pour les vehicules electriques.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La source mentionne explicitement la mise en place d'un véritable service public de la location abordable.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Un moratoire sur les fermetures de site sera mis en place.",
+            "relevance": "direct",
+            "statement": "Mettre en place un moratoire sur les fermetures de sites industriels.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "La source indique clairement qu'un moratoire sur les fermetures de site sera mis en place.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "en le dotant de 4 milliards d’euros pour sauver, moderniser et développer les PME",
+            "relevance": "direct",
+            "statement": "Creer un fonds dote de 4 milliards d'euros pour la sous-traitance automobile.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "La source précise qu'il faut renforcer le Fonds Avenir Automobile en le dotant de 4 milliards d'euros.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "created_at": "2026-12-11T16:37:36+00:00",
+      "document_types": [
+        "thematic_platform",
+        "policy_proposal"
+      ],
+      "done": [
+        0,
+        1
+      ],
+      "published_candidates": [],
+      "sha256": "85f36d9e7028da79516a4db89984e4c44106de6b79b80905183749d11a5625c3",
+      "source_title": "Automobile - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 3,
+      "updated_at": "2026-12-11T16:37:54+00:00",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/"
     },
     "85a2063d6a3116954b09b714": {
       "canonical_confirmations": [],
@@ -72331,6 +72679,26 @@
       "updated_at": "2026-09-16T12:47:28+00:00",
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3mvn53pjphk2i"
     },
+    "e365c08c63e7d970c6aec805": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-11T16:38:16+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "ef391ab566bae75e411fc49e7eb6fa509e0338fb3110ab8b777ed9fe2acafb5a",
+      "source_title": "Akli Mellouli : « La réindustrialisation ne peut pas être un simple slogan. »",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-11T16:38:17+00:00",
+      "url": "https://www.youtube.com/watch?v=ta6AjW--jGQ"
+    },
     "e43f27a31d1b702d407791a7": {
       "canonical_confirmations": [
         {
@@ -80465,6 +80833,26 @@
       "updated_at": "2026-08-22T19:48:35+00:00",
       "url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/"
     },
+    "ff5a2bccd624a9830bdc1c6a": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-11T16:38:17+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "a368ca1a192feea5553f388075fb22b3cab3c8a6cb8113d6046f1dd5c9e2b92c",
+      "source_title": "🎥 JOURNALISTES, VIDÉASTES, REJOIGNEZ LE COMITÉ MÉDIAS ANASSE 2027 À PARIS !",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-11T16:38:19+00:00",
+      "url": "https://www.youtube.com/shorts/p8e2ZyBDhTE"
+    },
     "ff7e7f432b6901f56bce7ea3": {
       "canonical_confirmations": [],
       "claims": [],
@@ -83803,6 +84191,14 @@
       "status": "promoted",
       "url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/"
     },
+    "5ab357f74539": {
+      "attempts": 1,
+      "error": "RuntimeError: Gemini HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
+      "next_retry_at": "2026-12-11T22:38:07+00:00",
+      "processed_at": "2026-12-11T16:38:07+00:00",
+      "status": "technical_error",
+      "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation"
+    },
     "5b1fbf325a07": {
       "chunks_done": null,
       "chunks_total": 1,
@@ -84791,6 +85187,15 @@
       "status": "not_confirmed",
       "url": "https://attalpresident.fr/actualites/annonce-de-candidature"
     },
+    "7c1550e8648e": {
+      "chunks_done": 2,
+      "chunks_total": 3,
+      "processed_at": "2026-12-11T16:37:54+00:00",
+      "reason": null,
+      "source_sha256": "85f36d9e7028da79516a4db89984e4c44106de6b79b80905183749d11a5625c3",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/"
+    },
     "7ce8d682dbee": {
       "chunks_done": null,
       "chunks_total": 1,
@@ -85519,6 +85924,14 @@
       "source_sha256": "f21a9330c5d2d1e040a522e9ac119b6b19637d25d493ea7fac1eb18ec55ea356",
       "status": "not_confirmed",
       "url": "https://www.generationecologie.fr/candidatures-aux-instances-de-generation-ecologie/"
+    },
+    "927e981461ec": {
+      "attempts": 1,
+      "error": "RuntimeError: Gemini HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
+      "next_retry_at": "2026-12-11T22:37:35+00:00",
+      "processed_at": "2026-12-11T16:37:35+00:00",
+      "status": "technical_error",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/textile/"
     },
     "92bd34d2b6b4": {
       "chunks_done": null,

@@ -386,6 +386,15 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "18bd14c97aa9": {
+      "candidate_id": "fabien-roussel",
+      "event_url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
+      "new_status": "declared_presidential",
+      "owner": "Fabien Roussel",
+      "processed_at": "2026-12-11T16:34:32+00:00",
+      "reason": "event_date_not_explicit_in_source",
+      "status": "date_unverified"
+    },
     "18cb69d24b6d": {
       "event_url": "https://www.unenouvelleenergie.fr/ma-candidature-a-la-presidentielle-decoule-de-mon-experience-de-maire/",
       "owner": "Nouvelle Énergie",
@@ -1402,6 +1411,13 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "5ab357f74539": {
+      "event_url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-11T16:34:31+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "5b2e7908e677": {
       "event_url": "https://rassemblementnational.fr/",
       "owner": "Rassemblement national",
@@ -1915,6 +1931,13 @@
       "processed_at": "2026-09-11T12:17:59+00:00",
       "status": "already_current"
     },
+    "7c1550e8648e": {
+      "event_url": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
+      "owner": "La France insoumise",
+      "processed_at": "2026-12-11T16:34:30+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "7e32315e2f2a": {
       "event_url": "https://www.revolutionpermanente.fr/Revalorisation-des-retraites-en-2027-Lecornu-veut-attaquer-les-pensions-des-1260EUR",
       "owner": "Anasse Kazib",
@@ -1980,6 +2003,14 @@
       "processed_at": "2026-11-17T09:20:35+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
+    },
+    "813196eb466e": {
+      "candidate_id": "anasse-kazib",
+      "event_url": "https://www.revolutionpermanente.fr/",
+      "new_status": "declared_presidential",
+      "owner": "Révolution Permanente",
+      "processed_at": "2026-12-11T16:34:33+00:00",
+      "status": "already_current"
     },
     "8292b79cf03b": {
       "event_url": "https://www.revolutionpermanente.fr/2000-personnes-pour-lancer-la-candidature-d-Anasse-Kazib-et-porter-une-voix-revolutionnaire-en-2027",
@@ -2227,6 +2258,13 @@
       "owner": "Gabriel Attal",
       "processed_at": "2026-09-08T21:58:43+00:00",
       "status": "already_current"
+    },
+    "927e981461ec": {
+      "event_url": "https://melenchon2027.fr/programme/plans-investissement/textile/",
+      "owner": "La France insoumise",
+      "processed_at": "2026-12-11T16:34:30+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
     },
     "92bd34d2b6b4": {
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne",
@@ -3051,7 +3089,7 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-11T00:24:33+00:00",
+      "processed_at": "2026-12-11T16:34:33+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
@@ -3475,6 +3513,13 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "e92feb061ded": {
+      "event_url": "https://attalpresident.fr/programme/publics/retraites",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-11T16:34:32+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "e944b1f8498d": {
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne",
       "owner": "Gabriel Attal",
@@ -3838,7 +3883,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2026-12-11T00:24:33+00:00",
+  "last_run_at": "2026-12-11T16:34:33+00:00",
   "last_updated_count": 0,
   "version": 1
 }
