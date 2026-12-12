@@ -80,10 +80,24 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "05b2c2ca88e3": {
+      "event_url": "https://attalpresident.fr/actualites/gabriel-attal-grande-primaire-rassembler-democrates-face-extremes",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-12T10:13:06+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "05e87b129a87": {
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne",
       "owner": "Gabriel Attal",
       "processed_at": "2026-09-20T12:31:37+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    "06d8d0d71abc": {
+      "event_url": "https://attalpresident.fr/actualites/gabriel-attal-primaire-grand-rassemblement-risque-second-tour-rn-lfi",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-12T10:13:05+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
@@ -1646,6 +1660,13 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "699f2699a9e9": {
+      "event_url": "https://attalpresident.fr/programme/mesures/conseil-discipline-primaire",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-12T10:13:03+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "69ee6fd57e7c": {
       "event_url": "https://republicains.fr/actualites/2026/04/21/candidat-a-la-presidentielle-jirai-jusquau-bout/",
       "owner": "Bruno Retailleau",
@@ -1659,6 +1680,14 @@
       "processed_at": "2026-09-18T12:19:18+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
+    },
+    "6b9c510dcb0f": {
+      "candidate_id": "anasse-kazib",
+      "event_url": "https://www.revolutionpermanente.fr/",
+      "new_status": "declared_presidential",
+      "owner": "Révolution Permanente",
+      "processed_at": "2026-12-12T10:13:04+00:00",
+      "status": "already_current"
     },
     "6c2f668ae238": {
       "event_url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/",
@@ -1799,6 +1828,14 @@
       "processed_at": "2026-09-10T06:06:13+00:00",
       "status": "already_current"
     },
+    "734966ba24fe": {
+      "candidate_matches": [],
+      "event_url": "https://lafranceinsoumise.fr/2026/12/11/onu-la-france-ne-doit-pas-soutenir-la-candidature-de-lana-nusseibeh/",
+      "owner": "Jean-Luc Mélenchon",
+      "processed_at": "2026-12-12T10:13:05+00:00",
+      "reason": "candidate_match_not_unique",
+      "status": "ambiguous"
+    },
     "742ef32f4c5b": {
       "event_url": "https://rassemblementnational.fr/",
       "owner": "Rassemblement national",
@@ -1906,6 +1943,13 @@
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne",
       "owner": "Gabriel Attal",
       "processed_at": "2026-10-10T07:18:02+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    "7a44132a22cb": {
+      "event_url": "https://melenchon2027.fr/programme/plan-investissement-productif/",
+      "owner": "La France insoumise",
+      "processed_at": "2026-12-12T10:13:02+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
@@ -2556,6 +2600,14 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "a38b36db467a": {
+      "candidate_id": "gabriel-attal",
+      "event_url": "https://attalpresident.fr/actualites/revalorisation-des-retraites-gabriel-attal-appelle-a-rompre-avec-la-gerontocratie-du-systeme-actuel",
+      "new_status": "declared_presidential",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-12T10:13:05+00:00",
+      "status": "already_current"
+    },
     "a468a78fab8b": {
       "candidate_matches": [],
       "event_url": "https://upr.fr/analyses/la-selection-de-macron-parmi-les-candidats-a-la-presidentielle-2027",
@@ -3012,6 +3064,13 @@
       "processed_at": "2026-09-10T17:09:17+00:00",
       "status": "already_current"
     },
+    "c5b6fd08e480": {
+      "event_url": "https://attalpresident.fr/programme/mesures/capitalisation-startups",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-12T10:13:03+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "c668f945cb00": {
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne",
       "owner": "Gabriel Attal",
@@ -3089,7 +3148,7 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-11T16:34:33+00:00",
+      "processed_at": "2026-12-12T10:13:04+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
@@ -3883,7 +3942,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2026-12-11T16:34:33+00:00",
+  "last_run_at": "2026-12-12T10:13:06+00:00",
   "last_updated_count": 0,
   "version": 1
 }

@@ -1,0 +1,74 @@
+{
+  "errors": [
+    {
+      "error": "ValueError: HTTP 404",
+      "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
+      "owner": "Équinoxe",
+      "processed_at": "2026-12-12T10:13:04+00:00"
+    }
+  ],
+  "generated_at": "2026-12-12T10:13:06+00:00",
+  "processed": 8,
+  "results": [
+    {
+      "event_url": "https://melenchon2027.fr/programme/plan-investissement-productif/",
+      "owner": "La France insoumise",
+      "processed_at": "2026-12-12T10:13:02+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    {
+      "event_url": "https://attalpresident.fr/programme/mesures/capitalisation-startups",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-12T10:13:03+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    {
+      "event_url": "https://attalpresident.fr/programme/mesures/conseil-discipline-primaire",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-12T10:13:03+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    {
+      "candidate_id": "anasse-kazib",
+      "event_url": "https://www.revolutionpermanente.fr/",
+      "new_status": "declared_presidential",
+      "owner": "Révolution Permanente",
+      "processed_at": "2026-12-12T10:13:04+00:00",
+      "status": "already_current"
+    },
+    {
+      "candidate_matches": [],
+      "event_url": "https://lafranceinsoumise.fr/2026/12/11/onu-la-france-ne-doit-pas-soutenir-la-candidature-de-lana-nusseibeh/",
+      "owner": "Jean-Luc Mélenchon",
+      "processed_at": "2026-12-12T10:13:05+00:00",
+      "reason": "candidate_match_not_unique",
+      "status": "ambiguous"
+    },
+    {
+      "candidate_id": "gabriel-attal",
+      "event_url": "https://attalpresident.fr/actualites/revalorisation-des-retraites-gabriel-attal-appelle-a-rompre-avec-la-gerontocratie-du-systeme-actuel",
+      "new_status": "declared_presidential",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-12T10:13:05+00:00",
+      "status": "already_current"
+    },
+    {
+      "event_url": "https://attalpresident.fr/actualites/gabriel-attal-primaire-grand-rassemblement-risque-second-tour-rn-lfi",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-12T10:13:05+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    {
+      "event_url": "https://attalpresident.fr/actualites/gabriel-attal-grande-primaire-rassembler-democrates-face-extremes",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-12T10:13:06+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    }
+  ],
+  "updated": 0
+}
