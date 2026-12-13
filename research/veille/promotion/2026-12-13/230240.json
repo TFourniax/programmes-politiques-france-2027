@@ -1,0 +1,47 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-13T23:02:40+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 3,
+  "proposals_created": 0,
+  "results": [
+    {
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-06-18-3ce4f99a8f2d.md",
+      "provenance_updates": [
+        "auto-gabriel-attal-retraites-5213be62bb01",
+        "auto-gabriel-attal-retraites-e6d298040aef"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "10944968e4d24522db3fd6f6f19cbe9069ab24f176566beaa7e91b661b37fa56",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/mesures/capitalisation-startups",
+      "verified_at": "2026-12-13T23:02:18+00:00"
+    },
+    {
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-06-01-f63a6783163d.md",
+      "provenance_updates": [
+        "auto-gabriel-attal-services-publics-e66e98f0b2cf"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "438477fbdbecf7f43f5b1c3ae656466d3051f49dc3535ff5c50f2e5069ec7bee",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/mesures/conseil-discipline-primaire",
+      "verified_at": "2026-12-13T23:02:26+00:00"
+    },
+    {
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-12-bb9e7d659417.md",
+      "provenance_updates": [
+        "auto-gabriel-attal-retraites-57839af08199",
+        "auto-gabriel-attal-retraites-96c306f4d208"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "216ea5657c153b55378b92aa054f13fe48b386ac7cfcc5ebfb028bf093d04937",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/publics/retraites",
+      "verified_at": "2026-12-13T23:02:39+00:00"
+    }
+  ],
+  "status_updates": 0
+}

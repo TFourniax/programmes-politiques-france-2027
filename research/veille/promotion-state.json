@@ -3713,7 +3713,7 @@
   },
   "last_error_count": 0,
   "last_processed_count": 3,
-  "last_run_at": "2026-12-13T05:22:36+00:00",
+  "last_run_at": "2026-12-13T23:02:40+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -22013,6 +22013,76 @@
       "total": 1,
       "updated_at": "2026-08-11T12:15:02+00:00",
       "url": "https://lafranceinsoumise.fr/2026/07/29/amfis-2026-les-premieres-annonces-sur-le-programme-des-universites-dete-de-la-france-insoumise/"
+    },
+    "3ce4f99a8f2d7eaaf44982e7": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "introduire un véritable pilier de capitalisation dans le système de retraite",
+            "relevance": "direct",
+            "statement": "Gabriel Attal veut introduire un véritable pilier de capitalisation dans le système de retraite.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le claim sur le pilier de capitalisation est explicitement présent dans la source et correspond au contenu canonique existant.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-5213be62bb01",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "À la naissance de chaque enfant, l’État ouvrira un plan d’épargne retraite de 1 000 euros.",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose l'ouverture d'un plan d'épargne retraite de 1 000 euros à la naissance de chaque enfant.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La mesure du plan d'épargne retraite de 1 000 euros à la naissance est explicitement soutenue par la source et présente dans le canon.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-e6d298040aef",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-13T23:02:18+00:00",
+      "created_at": "2026-12-13T23:02:09+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-06-18"
+      ],
+      "sha256": "10944968e4d24522db3fd6f6f19cbe9069ab24f176566beaa7e91b661b37fa56",
+      "source_title": "Retraite et capitalisation | Gabriel Attal 2027",
+      "statuses": [
+        {
+          "status": {
+            "candidate_id": "gabriel-attal",
+            "effective_date": "2026-06-18",
+            "evidence_quote": "campagne présidentielle",
+            "explicit": true,
+            "new_status": "declared_presidential"
+          }
+        }
+      ],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-13T23:02:13+00:00",
+      "url": "https://attalpresident.fr/programme/mesures/capitalisation-startups"
     },
     "3cf198668395eb11ebb1dd04": {
       "canonical_confirmations": [
@@ -40908,6 +40978,26 @@
       "updated_at": "2026-09-19T12:04:28+00:00",
       "url": "https://www.youtube.com/shorts/n-YsxWSjT6M"
     },
+    "7a1d6f8121c92625d96b8103": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-13T23:02:40+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "e5afb52dfccc9ee397676e159d3b5a5a636d0b28f16f745a2cab9c4da83bc94d",
+      "source_title": "Vous vous demandez pourquoi l’écologie ne fait pas partie des priorités des français ? Écoutez ça ⤵️",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-13T23:02:42+00:00",
+      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n4leo2hse22i"
+    },
     "7b19fa990a25c998f476a922": {
       "canonical_confirmations": [
         {
@@ -47679,6 +47769,26 @@
       "updated_at": "2026-11-06T10:58:34+00:00",
       "url": "https://www.youtube.com/watch?v=BLsxrM8AV_A"
     },
+    "952aa1863dd33962603fd59f": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-13T23:02:57+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "4add3ddb6424f65ba21e7126d14565c0a39475d617f417b2418d732d969671be",
+      "source_title": "Sur l’Ukraine, au 2nd tour de l’élection présidentielle, le choix à faire sera clair : d’un côté Marine Le Pen qui veut renier les aides, de l’autre Jean-Luc Mélenchon qui défend l",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-13T23:03:08+00:00",
+      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n4l27hvj2k2q"
+    },
     "954c80c8ef5c250390700cff": {
       "canonical_confirmations": [],
       "claims": [],
@@ -53077,6 +53187,26 @@
       "total": 1,
       "updated_at": "2026-11-24T01:06:35+00:00",
       "url": "https://www.youtube.com/shorts/XAIWhTY9VJY"
+    },
+    "a8dd5e925cc671410c489894": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-13T23:02:43+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "eb234fbe439ceae6015b0e92e6f343f2a448e98cae1a66dca7e6cfdcb7e12ae2",
+      "source_title": "L’usage de gaz lacrymogène sur des femmes, qu’elles soient manifestantes, passantes ou policières, sans étude scientifique sur l’effet de ces gaz sur leur santé reproductive est un",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-13T23:02:56+00:00",
+      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n4lbw62fec2o"
     },
     "a9298298b9fe87ac5bd8cf9f": {
       "canonical_confirmations": [],
@@ -61948,6 +62078,66 @@
       "updated_at": "2026-09-05T16:13:15+00:00",
       "url": "https://anasse2027.fr/programme"
     },
+    "bb9e7d65941731a75306852c": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "supprimer l'âge légal au profit de la durée de cotisation",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de supprimer l'âge légal de départ à la retraite au profit de la durée de cotisation.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition de supprimer l'âge légal au profit de la durée de cotisation est déjà présente dans le canon.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-57839af08199",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Flécher la moitié de l'intéressement vers l'épargne retraite",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de flécher la moitié de l'intéressement vers l'épargne retraite.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La proposition de flécher la moitié de l'intéressement vers l'épargne retraite est déjà présente dans le canon.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-96c306f4d208",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-13T23:02:39+00:00",
+      "created_at": "2026-12-13T23:02:26+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-12-12"
+      ],
+      "sha256": "216ea5657c153b55378b92aa054f13fe48b386ac7cfcc5ebfb028bf093d04937",
+      "source_title": "Nos mesures pour les retraités | Gabriel Attal 2027",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-13T23:02:34+00:00",
+      "url": "https://attalpresident.fr/programme/publics/retraites"
+    },
     "bbde63c51978f5bb3ed5580b": {
       "canonical_confirmations": [
         {
@@ -63973,6 +64163,36 @@
       "total": 1,
       "updated_at": "2026-10-09T07:34:35+00:00",
       "url": "https://rassemblementnational.fr/"
+    },
+    "c43da6c984e1c55b5f24570f": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-13T23:03:09+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "c642254af3036242bbc5a63a817de872f5ae0adc0dbba94f4dc37336241e0405",
+      "source_title": "Aujourd'hui, les Ecologistes ont décidé de rejoindre la coalition autour de la candidature de Jean-Luc Mélenchon. Je quitte la course à l'Élysée, pas le débat présidentiel.",
+      "statuses": [
+        {
+          "status": {
+            "candidate_id": "marine-tondelier",
+            "effective_date": null,
+            "evidence_quote": "Je quitte la course à l'Élysée, pas le débat présidentiel.",
+            "explicit": true,
+            "new_status": "withdrawn"
+          }
+        }
+      ],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-13T23:03:26+00:00",
+      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n4k7w2feb22h"
     },
     "c47b88d48cdf2993d147f7eb": {
       "canonical_confirmations": [
@@ -79283,6 +79503,48 @@
       "updated_at": "2026-10-15T17:53:27+00:00",
       "url": "https://rassemblementnational.fr/"
     },
+    "f63a6783163d25106e27325f": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Gabriel Attal propose de créer un conseil de discipline dès l'école primaire",
+            "relevance": "direct",
+            "statement": "Créer un conseil de discipline dès l'école primaire.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition de créer un conseil de discipline dès l'école primaire est déjà présente dans le canon sous l'ID auto-gabriel-attal-services-publics-e66e98f0b2cf.",
+            "related_proposal_id": "auto-gabriel-attal-services-publics-e66e98f0b2cf",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-13T23:02:26+00:00",
+      "created_at": "2026-12-13T23:02:19+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-06-01"
+      ],
+      "sha256": "438477fbdbecf7f43f5b1c3ae656466d3051f49dc3535ff5c50f2e5069ec7bee",
+      "source_title": "Conseil de discipline dès l'école primaire | Gabriel Attal 2027",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-13T23:02:23+00:00",
+      "url": "https://attalpresident.fr/programme/mesures/conseil-discipline-primaire"
+    },
     "f64ceb050fd88a9925036397": {
       "canonical_confirmations": [],
       "claims": [],
@@ -85475,6 +85737,15 @@
       "status": "not_confirmed",
       "url": "https://trajectoire2027.fr:443/equipe"
     },
+    "699f2699a9e9": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-13T23:02:26+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "438477fbdbecf7f43f5b1c3ae656466d3051f49dc3535ff5c50f2e5069ec7bee",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/mesures/conseil-discipline-primaire"
+    },
     "69ee6fd57e7c": {
       "chunks_done": null,
       "chunks_total": null,
@@ -86680,6 +86951,15 @@
       "source_sha256": "494ef263d4355130f2a03a16ddd9ea82e829f7ed40313834b871150a9fba55bd",
       "status": "promoted",
       "url": "https://solutiondemocratique.fr/presidentielle2027-annonce-candidature-clara-egger/"
+    },
+    "8e0518319e1b": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-13T23:02:39+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "216ea5657c153b55378b92aa054f13fe48b386ac7cfcc5ebfb028bf093d04937",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/publics/retraites"
     },
     "8e31fea5ce0c": {
       "chunks_done": null,
@@ -88483,6 +88763,15 @@
       "source_sha256": "b2c26cc44537bbb7c12ed7ae9b1e9df81b527491231fdf07c27de869b533b8d6",
       "status": "promoted",
       "url": "https://solutiondemocratique.fr/francois-ruffin-2027-programme/"
+    },
+    "c5b6fd08e480": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-13T23:02:18+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "10944968e4d24522db3fd6f6f19cbe9069ab24f176566beaa7e91b661b37fa56",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/mesures/capitalisation-startups"
     },
     "c5db3b02850c": {
       "chunks_done": null,

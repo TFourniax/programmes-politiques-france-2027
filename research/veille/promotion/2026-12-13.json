@@ -1,60 +1,46 @@
 {
   "errors": [],
-  "generated_at": "2026-12-13T05:22:36+00:00",
+  "generated_at": "2026-12-13T23:02:40+00:00",
   "historical_skipped": 0,
   "partial": 0,
   "processed": 3,
   "promoted": 3,
-  "proposals_created": 9,
+  "proposals_created": 0,
   "results": [
     {
-      "chunks_total": 3,
-      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-11-217ed0c6a841.md",
-      "proposals": [
-        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-2745311458b7.md",
-        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-5facaf71c2cd.md",
-        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-d55700d79dfc.md",
-        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-a6005f64a7d8.md",
-        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-2f3938a885eb.md",
-        "proposals/auto/economie-finances/auto-la-france-insoumise-economie-finances-baa024eaba52.md",
-        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-ac12099f1420.md"
-      ],
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-06-18-3ce4f99a8f2d.md",
       "provenance_updates": [
-        "auto-la-france-insoumise-ecologie-energie-1f8d80900ba8",
-        "auto-la-france-insoumise-ecologie-energie-b77c51d13f5d"
+        "auto-gabriel-attal-retraites-5213be62bb01",
+        "auto-gabriel-attal-retraites-e6d298040aef"
       ],
-      "sha256": "5722a71cc4c09fe28fd93d56d13767fb61cd4b4b00c3128f0a011025ebe37c7e",
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "10944968e4d24522db3fd6f6f19cbe9069ab24f176566beaa7e91b661b37fa56",
       "status": "promoted",
-      "status_updates": [],
-      "url": "https://melenchon2027.fr/programme/plans-investissement/textile/",
-      "verified_at": "2026-12-13T05:22:16+00:00"
+      "url": "https://attalpresident.fr/programme/mesures/capitalisation-startups",
+      "verified_at": "2026-12-13T23:02:18+00:00"
     },
     {
-      "chunks_total": 1,
-      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-02-31db4087e09a.md",
-      "proposals": [
-        "proposals/auto/services-publics/auto-gabriel-attal-services-publics-804220b29164.md"
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-06-01-f63a6783163d.md",
+      "provenance_updates": [
+        "auto-gabriel-attal-services-publics-e66e98f0b2cf"
       ],
-      "sha256": "11cb0e84e5ae9f1820cbf4b6255f3b459adb4c2a0e3c0fe94460724af80cd2fa",
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "438477fbdbecf7f43f5b1c3ae656466d3051f49dc3535ff5c50f2e5069ec7bee",
       "status": "promoted",
-      "status_updates": [],
-      "url": "https://attalpresident.fr/programme/mesures/plan-investissement-dix-ans-outre-mer",
-      "verified_at": "2026-12-13T05:22:23+00:00"
+      "url": "https://attalpresident.fr/programme/mesures/conseil-discipline-primaire",
+      "verified_at": "2026-12-13T23:02:26+00:00"
     },
     {
-      "chunks_total": 1,
-      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-08-27-c72959d3e62d.md",
-      "proposals": [
-        "proposals/auto/retraites/auto-gabriel-attal-retraites-e0e32a97965c.md"
-      ],
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-12-bb9e7d659417.md",
       "provenance_updates": [
-        "auto-gabriel-attal-retraites-57839af08199"
+        "auto-gabriel-attal-retraites-57839af08199",
+        "auto-gabriel-attal-retraites-96c306f4d208"
       ],
-      "sha256": "27dc3189f665d1cec2fb5328e78e27684bd1788715f56875f62478901b37e77c",
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "216ea5657c153b55378b92aa054f13fe48b386ac7cfcc5ebfb028bf093d04937",
       "status": "promoted",
-      "status_updates": [],
-      "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
-      "verified_at": "2026-12-13T05:22:36+00:00"
+      "url": "https://attalpresident.fr/programme/publics/retraites",
+      "verified_at": "2026-12-13T23:02:39+00:00"
     }
   ],
   "status_updates": 0

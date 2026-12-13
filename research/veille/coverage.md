@@ -11,7 +11,7 @@ Ce rapport est dérivé automatiquement du corpus courant. Il sert à piloter la
 - 1702 propositions atomiques courantes ;
 - 182 / 816 cases acteur × thème couvertes (22.3 %) ;
 - 88 / 336 cases candidat actif × thème couvertes (26.2 %) ;
-- 1670 propositions marquées vérifiées ; 168 appuyées par au moins deux documents de preuve.
+- 1670 propositions marquées vérifiées ; 169 appuyées par au moins deux documents de preuve.
 
 ## Priorités documentaires
 
@@ -36,7 +36,7 @@ Ce rapport est dérivé automatiquement du corpus courant. Il sert à piloter la
 - **Numérique & IA** (`numerique-ia`) — 5 acteur(s), 6 proposition(s), dernière preuve 2026-08-14.
 - **Défense & international** (`defense-international`) — 6 acteur(s), 7 proposition(s), dernière preuve 2026-08-14.
 - **Immigration & intégration** (`immigration-integration`) — 12 acteur(s), 72 proposition(s), dernière preuve 2026-11-26.
-- **Retraites** (`retraites`) — 14 acteur(s), 29 proposition(s), dernière preuve 2026-12-11.
+- **Retraites** (`retraites`) — 14 acteur(s), 29 proposition(s), dernière preuve 2026-12-12.
 - **Fiscalité & redistribution** (`fiscalite-redistribution`) — 15 acteur(s), 84 proposition(s), dernière preuve 2026-12-01.
 - **Sécurité & justice** (`securite-justice`) — 15 acteur(s), 165 proposition(s), dernière preuve 2026-12-06.
 - **Europe & souveraineté** (`europe-souverainete`) — 16 acteur(s), 135 proposition(s), dernière preuve 2026-12-10.
