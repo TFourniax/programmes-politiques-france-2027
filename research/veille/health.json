@@ -1,5 +1,5 @@
 {
-  "actionable_pending_work": 2,
+  "actionable_pending_work": 0,
   "alternate_official_feed_coverage_count": 0,
   "covered_official_source_warnings_last_run": 0,
   "deferred_sources_pending": 0,
@@ -8,37 +8,44 @@
   "gemini_quota_only": false,
   "gemini_unavailable_reason": null,
   "gemini_unavailable_since": null,
-  "generated_at": "2026-12-12T10:16:33+00:00",
-  "last_collection_success_at": "2026-12-12T10:12:57+00:00",
-  "last_direct_feed_run_at": "2026-12-12T10:12:59+00:00",
-  "last_gdelt_run_at": "2026-12-12T10:14:47+00:00",
-  "last_promotion_run_at": "2026-12-12T10:16:15+00:00",
-  "last_social_promotion_run_at": "2026-12-12T10:16:33+00:00",
-  "last_social_run_at": "2026-12-12T10:15:09+00:00",
-  "last_structured_primary_run_at": "2026-12-12T10:13:00+00:00",
-  "max_promotion_retry_attempts": 1,
+  "generated_at": "2026-12-13T05:22:48+00:00",
+  "last_collection_success_at": "2026-12-13T05:19:15+00:00",
+  "last_direct_feed_run_at": "2026-12-13T05:19:17+00:00",
+  "last_gdelt_run_at": "2026-12-13T05:21:17+00:00",
+  "last_promotion_run_at": "2026-12-13T05:22:36+00:00",
+  "last_social_promotion_run_at": "2026-12-13T05:22:48+00:00",
+  "last_social_run_at": "2026-12-13T05:21:45+00:00",
+  "last_structured_primary_run_at": "2026-12-13T05:19:18+00:00",
+  "max_promotion_retry_attempts": 0,
   "official_sitemap_coverage_count": 0,
   "official_source_warnings_last_run": 2,
-  "oldest_promotion_retry_age_hours": 17.641,
-  "partial_sources_pending": 1,
-  "pending_work": 2,
-  "persistent_official_source_failure_details": [],
-  "persistent_official_source_failures": 0,
-  "promotion_actionable_retries_pending": 1,
+  "oldest_promotion_retry_age_hours": 0.0,
+  "partial_sources_pending": 0,
+  "pending_work": 0,
+  "persistent_official_source_failure_details": [
+    {
+      "consecutive_failures": 4,
+      "first_failure_at": "2026-12-11T00:24:33+00:00",
+      "kind": "party_programme",
+      "last_failure_at": "2026-12-13T05:19:22+00:00",
+      "owner": "Parti communiste français",
+      "url": "https://www.pcf.fr/le_programme"
+    }
+  ],
+  "persistent_official_source_failures": 1,
+  "promotion_actionable_retries_pending": 0,
   "promotion_quota_retries_pending": 0,
   "promotion_retries_over_budget": 0,
   "promotion_retry_attempt_budget": 6,
   "promotion_retry_slo_hours": 48.0,
-  "promotion_technical_retries_pending": 1,
+  "promotion_technical_retries_pending": 0,
   "reasons": [
-    "1_technical_retry_pending"
+    "1_persistent_official_source_failure(s)"
   ],
-  "recovered_promotion_technical_failures": 0,
+  "recovered_promotion_technical_failures": 1,
   "status": "degraded",
   "structured_primary_coverage_count": 0,
   "uncovered_official_source_warnings_last_run": 1,
   "version": 7,
-  "warnings": [
-    "1_transient_uncovered_official_source_warning(s)"
-  ]
+  "warnings": []
 }
