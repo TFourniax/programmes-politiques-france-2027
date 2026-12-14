@@ -1,0 +1,32 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-14T15:54:36+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 1,
+  "proposals_created": 0,
+  "results": [
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/fabien-roussel/2026-09-06-fcde31ceec48.md",
+      "proposals": [],
+      "sha256": "b184879a596c2612c8dc30507318e7ab0fc7ba7354166e9e483f1d6c610300e9",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
+      "verified_at": "2026-12-14T15:54:17+00:00"
+    },
+    {
+      "sha256": "eba59c86dae6519550337240433c60eb43c0334fffcf89e997c5c01c401e9e44",
+      "status": "not_confirmed",
+      "url": "https://www.revolutionpermanente.fr/Un-budget-2027-contre-les-retraites-la-Secu-et-les-services-publics-billet-d-Anasse-Kazib"
+    },
+    {
+      "sha256": "faf6db56d6e0376dcb374752ae098e5f42970863acc5cc75886f7e4825856562",
+      "status": "not_confirmed",
+      "url": "https://www.revolutionpermanente.fr/"
+    }
+  ],
+  "status_updates": 0
+}
