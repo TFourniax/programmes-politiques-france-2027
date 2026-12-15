@@ -1,0 +1,32 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-15T14:49:22+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 1,
+  "proposals_created": 0,
+  "results": [
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/fabien-roussel/2026-09-06-58e560694e2c.md",
+      "proposals": [],
+      "sha256": "4d02b1803fb1c9209068bcc8aae4bc233d82319e82d501b5b34556f9c25e2801",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
+      "verified_at": "2026-12-15T14:49:05+00:00"
+    },
+    {
+      "sha256": "5b076609e037df8abea1214473270c1810d2a369786357c2bb3e0fa1cec92d7d",
+      "status": "not_confirmed",
+      "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027"
+    },
+    {
+      "sha256": "934265b893ff9debdefc2aa00b73c44e70b71afd9cce085301fc4a20692f4d4f",
+      "status": "not_confirmed",
+      "url": "https://www.revolutionpermanente.fr/"
+    }
+  ],
+  "status_updates": 0
+}

@@ -6,18 +6,18 @@
     "actors": 68,
     "declared_or_active_candidates": 28,
     "topics": 12,
-    "current_proposals": 1702,
+    "current_proposals": 1703,
     "covered_actor_topic_cells": 182,
     "total_actor_topic_cells": 816,
     "actor_topic_coverage_ratio": 0.223,
     "active_candidate_covered_cells": 88,
     "active_candidate_total_cells": 336,
     "active_candidate_topic_coverage_ratio": 0.2619,
-    "verified_proposals": 1670,
+    "verified_proposals": 1671,
     "multi_source_proposals": 169,
-    "latest_evidence_at": "2026-12-12",
+    "latest_evidence_at": "2026-12-14",
     "certainty_counts": {
-      "explicit": 1672,
+      "explicit": 1673,
       "explicit_but_conditional": 3,
       "explicit_but_underspecified": 27
     }
@@ -1436,7 +1436,7 @@
       "type": "party",
       "status": null,
       "confidence": null,
-      "current_proposals": 13,
+      "current_proposals": 14,
       "covered_topics": [
         "ecologie-energie",
         "economie-finances",
@@ -1454,8 +1454,8 @@
         "securite-justice",
         "numerique-ia"
       ],
-      "latest_evidence_at": "2026-12-10",
-      "verified_proposals": 13,
+      "latest_evidence_at": "2026-12-14",
+      "verified_proposals": 14,
       "multi_source_proposals": 0
     },
     {
@@ -2019,11 +2019,11 @@
     {
       "id": "ecologie-energie",
       "label": "Écologie & énergie",
-      "current_proposals": 317,
+      "current_proposals": 318,
       "actors_covered": 19,
       "actor_coverage_ratio": 0.2794,
-      "latest_evidence_at": "2026-12-11",
-      "verified_proposals": 311,
+      "latest_evidence_at": "2026-12-14",
+      "verified_proposals": 312,
       "multi_source_proposals": 26
     },
     {

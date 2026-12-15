@@ -47,6 +47,15 @@
       "status": "not_confirmed",
       "url": "https://www.youtube.com/shorts/-GAf9URr70Y"
     },
+    "0250cd86d2eb38231caf": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-15T14:49:24+00:00",
+      "provenance_updates": [],
+      "source_sha256": "56f85c7301223778b554e29ac47bad8c9a3787dc1ede08001c7b98f4c20bd424",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=MIYEBVjc7a0"
+    },
     "046e760149f872fee99d": {
       "chunks_done": null,
       "chunks_total": null,
@@ -2147,6 +2156,15 @@
       "status": "not_confirmed",
       "url": "https://www.youtube.com/shorts/FMwgtPoGyls"
     },
+    "68c00fccc9e358089bf9": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-15T14:50:00+00:00",
+      "provenance_updates": [],
+      "source_sha256": "201b8e0246b6f6e28d7fef713cf8faa52f6cefb4154dd869ef7528380cb0661f",
+      "status": "promoted",
+      "url": "https://www.youtube.com/watch?v=TMXcEqkXsLY"
+    },
     "69b07cd2999a1c3106cc": {
       "chunks_done": null,
       "chunks_total": null,
@@ -2563,6 +2581,15 @@
       "status": "promoted",
       "url": "https://www.youtube.com/watch?v=1AlcbLvqoZ0"
     },
+    "812c1e950d565fa6dc17": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-15T14:49:33+00:00",
+      "provenance_updates": [],
+      "source_sha256": "c84c6d93f64aceaa5fe0717abfbc97375cd5c73424979a924f1c7ef45c8590ad",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/1qHnAUmmznU"
+    },
     "818b2a43a50092a702d9": {
       "chunks_done": null,
       "chunks_total": null,
@@ -2679,6 +2706,15 @@
       "source_sha256": "21fd88f9bccb6ed8d5f08525bdf31cad1ec51d40ac48522b6e4e403fc81ec82d",
       "status": "not_confirmed",
       "url": "https://www.youtube.com/shorts/z8WnlyJcnxI"
+    },
+    "8772a7777a52e838223c": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-15T14:49:42+00:00",
+      "provenance_updates": [],
+      "source_sha256": "373d32ed91cfae4e39711fa1006945a22945f8bd6d48ae245b438d83bc09b73b",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=tW31ciV_QDQ"
     },
     "87aa36614f49481b3e8e": {
       "chunks_done": null,
@@ -5352,6 +5388,6 @@
   },
   "last_error_count": 0,
   "last_processed_count": 4,
-  "last_run_at": "2026-12-14T15:54:45+00:00",
+  "last_run_at": "2026-12-15T14:50:00+00:00",
   "version": 2
 }

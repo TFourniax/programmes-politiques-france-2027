@@ -1930,6 +1930,11 @@
       "source_url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1/",
       "verified_at": "2026-12-01T04:04:09+00:00"
     },
+    "847b305195c845a93b10e0070cd39433a732b1c4f63f7125c6bf195268f842d2": {
+      "proposal_id": "auto-pcf-ecologie-energie-847b305195c8",
+      "source_url": "https://www.youtube.com/watch?v=TMXcEqkXsLY",
+      "verified_at": "2026-12-15T14:49:56+00:00"
+    },
     "84a3df773cb8204c33e17078ca4399a4d2e030a6a48e2f27c309c89ffc50a5ad": {
       "proposal_id": "auto-la-france-insoumise-ecologie-energie-84a3df773cb8",
       "source_url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
@@ -3713,7 +3718,7 @@
   },
   "last_error_count": 0,
   "last_processed_count": 3,
-  "last_run_at": "2026-12-14T15:54:36+00:00",
+  "last_run_at": "2026-12-15T14:49:21+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -4659,6 +4664,26 @@
       "total": 1,
       "updated_at": "2026-10-21T06:11:53+00:00",
       "url": "https://attalpresident.fr/programme/dette-ecologique"
+    },
+    "0495b67609abf50eb2c7f12f": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-15T14:49:25+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "c84c6d93f64aceaa5fe0717abfbc97375cd5c73424979a924f1c7ef45c8590ad",
+      "source_title": "🔴 MALGRÉ LA RÉPRÉSSION, UN LYCÉEN APPELLE À SE MOBILISER LE 19/12 !",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-15T14:49:33+00:00",
+      "url": "https://www.youtube.com/shorts/1qHnAUmmznU"
     },
     "049ef2342af4f07d32e93984": {
       "canonical_confirmations": [
@@ -11000,6 +11025,65 @@
       "updated_at": "2026-08-19T08:04:32+00:00",
       "url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/"
     },
+    "18b487e4becc3058cef7395b": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "pcf",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Sortir des énergies fossiles",
+            "relevance": "direct",
+            "statement": "Le Parti communiste français propose de sortir des énergies fossiles.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le plan climat Empreinte 2050 mentionne explicitement la sortie des énergies fossiles, ce qui constitue une proposition nouvelle par rapport au canon actuel.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "pcf",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Sortir des énergies fossiles",
+            "relevance": "direct",
+            "statement": "Le Parti communiste français propose de sortir des énergies fossiles.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le plan climat Empreinte 2050 mentionne explicitement la sortie des énergies fossiles, ce qui constitue une proposition nouvelle par rapport au canon actuel.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "completed_at": "2026-12-15T14:49:56+00:00",
+      "created_at": "2026-12-15T14:49:43+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "201b8e0246b6f6e28d7fef713cf8faa52f6cefb4154dd869ef7528380cb0661f",
+      "source_title": "Sortir des énergies fossiles et adapter la France",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-15T14:49:56+00:00",
+      "url": "https://www.youtube.com/watch?v=TMXcEqkXsLY"
+    },
     "18c2d57653e754a7d9086334": {
       "canonical_confirmations": [],
       "claims": [],
@@ -12966,6 +13050,26 @@
       "total": 2,
       "updated_at": "2026-11-24T11:11:16+00:00",
       "url": "https://www.revolutionpermanente.fr/2000-personnes-pour-lancer-la-candidature-d-Anasse-Kazib-et-porter-une-voix-revolutionnaire-en-2027"
+    },
+    "1ff8413e843e661b87523955": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-15T14:49:22+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "56f85c7301223778b554e29ac47bad8c9a3787dc1ede08001c7b98f4c20bd424",
+      "source_title": "1 000 LYCEENS EXCLUS définitivement ?! Face à la répression, organisons la RIPOSTE !",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-15T14:49:24+00:00",
+      "url": "https://www.youtube.com/watch?v=MIYEBVjc7a0"
     },
     "1ff84f2433f12df1b8960526": {
       "canonical_confirmations": [],
@@ -31422,6 +31526,39 @@
       "total": 1,
       "updated_at": "2026-09-16T17:46:10+00:00",
       "url": "https://www.youtube.com/watch?v=NeAAEPTCyZk"
+    },
+    "58e560694e2c1ffc1daa51b3": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "completed_at": "2026-12-15T14:49:05+00:00",
+      "created_at": "2026-12-15T14:48:59+00:00",
+      "document_types": [
+        "official_press_release"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-09-06"
+      ],
+      "sha256": "4d02b1803fb1c9209068bcc8aae4bc233d82319e82d501b5b34556f9c25e2801",
+      "source_title": "Élection présidentielle : Fabien Roussel désigné candidat à 72% par les communistes — Site Internet du PCF",
+      "statuses": [
+        {
+          "status": {
+            "candidate_id": "fabien-roussel",
+            "effective_date": "2026-09-06",
+            "evidence_quote": "le PCF propose donc la candidature de Fabien Roussel à l’élection présidentielle de 2027",
+            "explicit": true,
+            "new_status": "party_designated"
+          }
+        }
+      ],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-15T14:49:05+00:00",
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes"
     },
     "58e899227284ad5a62602b0f": {
       "canonical_confirmations": [],
@@ -53272,6 +53409,26 @@
       "updated_at": "2026-11-24T01:06:35+00:00",
       "url": "https://www.youtube.com/shorts/XAIWhTY9VJY"
     },
+    "a8bb848a0fde46b0b2a7a742": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-15T14:49:20+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "934265b893ff9debdefc2aa00b73c44e70b71afd9cce085301fc4a20692f4d4f",
+      "source_title": "Revolution Permanente",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-15T14:49:21+00:00",
+      "url": "https://www.revolutionpermanente.fr/"
+    },
     "a8dd5e925cc671410c489894": {
       "canonical_confirmations": [],
       "claims": [],
@@ -70795,6 +70952,26 @@
       "updated_at": "2026-11-23T09:18:46+00:00",
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3n2tazfgxsk2b"
     },
+    "d8c0ccaec9a76c7f6fb0689e": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-15T14:49:05+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "5b076609e037df8abea1214473270c1810d2a369786357c2bb3e0fa1cec92d7d",
+      "source_title": "Anasse Kazib 2027",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-15T14:49:19+00:00",
+      "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027"
+    },
     "d8e8138cb36860ff4e563063": {
       "canonical_confirmations": [],
       "claims": [],
@@ -81614,6 +81791,26 @@
       "updated_at": "2026-11-19T21:45:44+00:00",
       "url": "https://www.youtube.com/watch?v=N4J8GfLbOKs"
     },
+    "fd599d70ade3d35657129dce": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-15T14:49:34+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "373d32ed91cfae4e39711fa1006945a22945f8bd6d48ae245b438d83bc09b73b",
+      "source_title": "Comment piéger un opposant: l'affaire Juan Branco",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-15T14:49:42+00:00",
+      "url": "https://www.youtube.com/watch?v=tW31ciV_QDQ"
+    },
     "fd72d61ef6df75da090d2e65": {
       "canonical_confirmations": [],
       "claims": [],
@@ -82507,6 +82704,15 @@
       "source_sha256": "38bc4e7cfa05caee7f2058672780228263e7acac89d105f73c982f52f1f05ed2",
       "status": "promoted",
       "url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne"
+    },
+    "05ac9cabc0af": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-15T14:49:05+00:00",
+      "reason": null,
+      "source_sha256": "4d02b1803fb1c9209068bcc8aae4bc233d82319e82d501b5b34556f9c25e2801",
+      "status": "promoted",
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes"
     },
     "05befecc9e86": {
       "chunks_done": null,
@@ -84855,6 +85061,15 @@
       "status": "promoted",
       "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027"
     },
+    "4659e7c2d021": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-15T14:49:21+00:00",
+      "reason": null,
+      "source_sha256": "934265b893ff9debdefc2aa00b73c44e70b71afd9cce085301fc4a20692f4d4f",
+      "status": "not_confirmed",
+      "url": "https://www.revolutionpermanente.fr/"
+    },
     "46642bd7be7f": {
       "chunks_done": null,
       "chunks_total": null,
@@ -85679,6 +85894,15 @@
       "source_sha256": "99519f0c8652e83d04b960c2407d227c92970f18f37b7644a68708130fff099a",
       "status": "promoted",
       "url": "https://www.revolutionpermanente.fr/Une-candidature-ouvriere-et-revolutionnaire-en-2027-pour-quoi-faire-Assemblee-ouverte-de-RP-avec"
+    },
+    "6211b2d9bbbf": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-15T14:49:19+00:00",
+      "reason": null,
+      "source_sha256": "5b076609e037df8abea1214473270c1810d2a369786357c2bb3e0fa1cec92d7d",
+      "status": "not_confirmed",
+      "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027"
     },
     "623d765b41fb": {
       "chunks_done": null,

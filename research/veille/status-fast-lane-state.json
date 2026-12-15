@@ -80,6 +80,15 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "05ac9cabc0af": {
+      "candidate_id": "fabien-roussel",
+      "event_url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
+      "new_status": "declared_presidential",
+      "owner": "Fabien Roussel",
+      "processed_at": "2026-12-15T14:46:13+00:00",
+      "reason": "event_date_not_explicit_in_source",
+      "status": "date_unverified"
+    },
     "05b2c2ca88e3": {
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-grande-primaire-rassembler-democrates-face-extremes",
       "owner": "Gabriel Attal",
@@ -271,6 +280,13 @@
       "event_url": "https://rassemblementnational.fr/",
       "owner": "Rassemblement national",
       "processed_at": "2026-09-09T12:26:51+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    "1220f1cd100b": {
+      "event_url": "https://www.revolutionpermanente.fr/Le-Mans-Un-premier-comite-de-campagne-reussi-pour-la-candidature-d-Anasse-Kazib",
+      "owner": "Anasse Kazib",
+      "processed_at": "2026-12-15T14:46:15+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
@@ -1187,6 +1203,14 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "4659e7c2d021": {
+      "candidate_id": "anasse-kazib",
+      "event_url": "https://www.revolutionpermanente.fr/",
+      "new_status": "declared_presidential",
+      "owner": "Révolution Permanente",
+      "processed_at": "2026-12-15T14:46:15+00:00",
+      "status": "already_current"
+    },
     "46642bd7be7f": {
       "event_url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/",
       "owner": "La France insoumise",
@@ -1566,6 +1590,13 @@
       "event_url": "https://www.revolutionpermanente.fr/Une-candidature-ouvriere-et-revolutionnaire-en-2027-pour-quoi-faire-Assemblee-ouverte-de-RP-avec",
       "owner": "Anasse Kazib",
       "processed_at": "2026-10-06T07:41:01+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    "6211b2d9bbbf": {
+      "event_url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027",
+      "owner": "Anasse Kazib",
+      "processed_at": "2026-12-15T14:46:13+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
@@ -3211,7 +3242,7 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-14T15:51:40+00:00",
+      "processed_at": "2026-12-15T14:46:15+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
@@ -4005,7 +4036,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2026-12-14T15:51:41+00:00",
+  "last_run_at": "2026-12-15T14:46:15+00:00",
   "last_updated_count": 0,
   "version": 1
 }

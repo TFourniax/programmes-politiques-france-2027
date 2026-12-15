@@ -1,0 +1,39 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-15T14:50:01+00:00",
+  "partial": 0,
+  "processed": 4,
+  "promoted": 1,
+  "proposals_created": 1,
+  "provenance_updates": 0,
+  "results": [
+    {
+      "sha256": "56f85c7301223778b554e29ac47bad8c9a3787dc1ede08001c7b98f4c20bd424",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=MIYEBVjc7a0"
+    },
+    {
+      "sha256": "c84c6d93f64aceaa5fe0717abfbc97375cd5c73424979a924f1c7ef45c8590ad",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/1qHnAUmmznU"
+    },
+    {
+      "sha256": "373d32ed91cfae4e39711fa1006945a22945f8bd6d48ae245b438d83bc09b73b",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=tW31ciV_QDQ"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/partys/pcf/2026-12-14-18b487e4becc.md",
+      "proposals": [
+        "proposals/auto/ecologie-energie/auto-pcf-ecologie-energie-847b305195c8.md"
+      ],
+      "sha256": "201b8e0246b6f6e28d7fef713cf8faa52f6cefb4154dd869ef7528380cb0661f",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://www.youtube.com/watch?v=TMXcEqkXsLY",
+      "verified_at": "2026-12-15T14:49:56+00:00"
+    }
+  ],
+  "status_updates": 0
+}
