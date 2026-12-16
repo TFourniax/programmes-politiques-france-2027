@@ -1269,6 +1269,15 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "48526186778b": {
+      "candidate_id": "fabien-roussel",
+      "event_url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
+      "new_status": "declared_presidential",
+      "owner": "Fabien Roussel",
+      "processed_at": "2026-12-16T21:52:55+00:00",
+      "reason": "event_date_not_explicit_in_source",
+      "status": "date_unverified"
+    },
     "486d8b787be5": {
       "event_url": "https://rassemblementnational.fr/",
       "owner": "Rassemblement national",
@@ -3251,7 +3260,7 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-16T09:00:44+00:00",
+      "processed_at": "2026-12-16T21:52:56+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
@@ -4045,7 +4054,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2026-12-16T09:00:44+00:00",
+  "last_run_at": "2026-12-16T21:52:56+00:00",
   "last_updated_count": 0,
   "version": 1
 }

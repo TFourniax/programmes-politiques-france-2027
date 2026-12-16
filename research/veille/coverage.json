@@ -6,18 +6,18 @@
     "actors": 68,
     "declared_or_active_candidates": 28,
     "topics": 12,
-    "current_proposals": 1703,
+    "current_proposals": 1704,
     "covered_actor_topic_cells": 182,
     "total_actor_topic_cells": 816,
     "actor_topic_coverage_ratio": 0.223,
     "active_candidate_covered_cells": 88,
     "active_candidate_total_cells": 336,
     "active_candidate_topic_coverage_ratio": 0.2619,
-    "verified_proposals": 1671,
+    "verified_proposals": 1672,
     "multi_source_proposals": 169,
     "latest_evidence_at": "2026-12-14",
     "certainty_counts": {
-      "explicit": 1673,
+      "explicit": 1674,
       "explicit_but_conditional": 3,
       "explicit_but_underspecified": 27
     }
@@ -667,7 +667,7 @@
       "type": "candidate",
       "status": "declared_presidential",
       "confidence": "high",
-      "current_proposals": 52,
+      "current_proposals": 53,
       "covered_topics": [
         "ecologie-energie",
         "economie-finances",
@@ -686,7 +686,7 @@
         "numerique-ia"
       ],
       "latest_evidence_at": "2026-12-12",
-      "verified_proposals": 52,
+      "verified_proposals": 53,
       "multi_source_proposals": 18
     },
     {
@@ -1959,11 +1959,11 @@
     {
       "id": "pouvoir-achat-travail",
       "label": "Pouvoir d’achat & travail",
-      "current_proposals": 119,
+      "current_proposals": 120,
       "actors_covered": 23,
       "actor_coverage_ratio": 0.3382,
       "latest_evidence_at": "2026-12-11",
-      "verified_proposals": 113,
+      "verified_proposals": 114,
       "multi_source_proposals": 20
     },
     {
@@ -3499,16 +3499,16 @@
       "name": "Gabriel Attal",
       "status": "declared_presidential",
       "coverage_ratio": 0.8333,
-      "current_proposals": 52,
+      "current_proposals": 53,
       "latest_evidence_at": "2026-12-12",
       "topics": [
         {
           "id": "pouvoir-achat-travail",
           "label": "Pouvoir d’achat & travail",
           "covered": true,
-          "current_proposals": 6,
-          "latest_evidence_at": "2026-11-15",
-          "verified_proposals": 6,
+          "current_proposals": 7,
+          "latest_evidence_at": "2026-12-09",
+          "verified_proposals": 7,
           "multi_source_proposals": 1
         },
         {

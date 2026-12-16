@@ -1,31 +1,38 @@
 {
   "errors": [],
-  "generated_at": "2026-12-16T09:04:07+00:00",
+  "generated_at": "2026-12-16T21:55:46+00:00",
   "historical_skipped": 0,
   "partial": 0,
   "processed": 3,
-  "promoted": 1,
-  "proposals_created": 0,
+  "promoted": 2,
+  "proposals_created": 1,
   "results": [
     {
       "chunks_total": 1,
-      "document": "corpus/2027/auto/candidates/fabien-roussel/2026-09-06-8643a8d429b9.md",
+      "document": "corpus/2027/auto/candidates/fabien-roussel/2026-09-06-de91bb872712.md",
       "proposals": [],
-      "sha256": "ce2c26bb7e123010174680a205bb4be7749edd4ef055f8b9b2e4fdefbb7a47ee",
+      "sha256": "24de9de94507dd3695f275b2a69d2e1cec173d5a2244978ad84604a33c01c759",
       "status": "promoted",
       "status_updates": [],
       "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
-      "verified_at": "2026-12-16T09:04:03+00:00"
+      "verified_at": "2026-12-16T21:55:32+00:00"
     },
     {
-      "sha256": "131d712cb26814a4951b13a9a6f7a110ea5ccde582c0b77e22180968983334d3",
-      "status": "not_confirmed",
-      "url": "https://lafranceinsoumise.fr/2026/12/11/onu-la-france-ne-doit-pas-soutenir-la-candidature-de-lana-nusseibeh/"
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-09-f9c707695867.md",
+      "proposals": [
+        "proposals/auto/pouvoir-achat-travail/auto-gabriel-attal-pouvoir-achat-travail-bb5a966d67c2.md"
+      ],
+      "sha256": "79ad275e78f5783f66b12ca8082ed136350bd9c0b9de829afe37abcba3383f32",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://attalpresident.fr/actualites/revalorisation-des-retraites-gabriel-attal-appelle-a-rompre-avec-la-gerontocratie-du-systeme-actuel",
+      "verified_at": "2026-12-16T21:55:42+00:00"
     },
     {
-      "sha256": "11cf3a7ae177d83bd44d41fde726e82c0e266ee89345b315ceb3984b14437b4b",
+      "sha256": "62abe01de635ae7ddb6435dcacdb0bb4a4e4720f9d2d10b122240c423f631e02",
       "status": "not_confirmed",
-      "url": "https://www.revolutionpermanente.fr/Le-Mans-Un-premier-comite-de-campagne-reussi-pour-la-candidature-d-Anasse-Kazib"
+      "url": "https://www.revolutionpermanente.fr/Une-nouvelle-candidature-revolutionnaire-pour-une-nouvelle-epoque"
     }
   ],
   "status_updates": 0
