@@ -3718,7 +3718,7 @@
   },
   "last_error_count": 0,
   "last_processed_count": 3,
-  "last_run_at": "2026-12-15T14:49:21+00:00",
+  "last_run_at": "2026-12-16T09:04:07+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -13051,6 +13051,28 @@
       "updated_at": "2026-11-24T11:11:16+00:00",
       "url": "https://www.revolutionpermanente.fr/2000-personnes-pour-lancer-la-candidature-d-Anasse-Kazib-et-porter-une-voix-revolutionnaire-en-2027"
     },
+    "1f88e5cec8d18b1419e78077": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-16T09:04:04+00:00",
+      "document_types": [
+        "official_press_release"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [
+        "2026-12-11"
+      ],
+      "sha256": "131d712cb26814a4951b13a9a6f7a110ea5ccde582c0b77e22180968983334d3",
+      "source_title": "ONU : LA FRANCE NE DOIT PAS SOUTENIR LA CANDIDATURE DE LANA NUSSEIBEH - La France insoumise",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-16T09:04:05+00:00",
+      "url": "https://lafranceinsoumise.fr/2026/12/11/onu-la-france-ne-doit-pas-soutenir-la-candidature-de-lana-nusseibeh/"
+    },
     "1ff8413e843e661b87523955": {
       "canonical_confirmations": [],
       "claims": [],
@@ -13937,6 +13959,28 @@
       "total": 1,
       "updated_at": "2026-09-18T17:13:32+00:00",
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3mvs6d3fj3k23"
+    },
+    "21bebb32f76e484960a93f47": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-16T09:04:12+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [
+        "2026-12-15"
+      ],
+      "sha256": "7eb109dd6327a7401aeca8b49dd5999e991732107a08fff8bd60ff97ea01d34d",
+      "source_title": "Premier meeting de Marine Tondelier pour la coalition autour de Jean-Luc Mélenchon et LFI à Lille !",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-16T09:04:13+00:00",
+      "url": "https://www.youtube.com/watch?v=6teD9uCh18o"
     },
     "221a9ba0e542a0010f35d282": {
       "canonical_confirmations": [],
@@ -37147,6 +37191,26 @@
       "updated_at": "2026-09-10T17:13:21+00:00",
       "url": "https://bsky.app/profile/lesecologistes.fr/post/3mv6c5s72hc2t"
     },
+    "6bf79134f7b37372143ff76a": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-16T09:04:05+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "11cf3a7ae177d83bd44d41fde726e82c0e266ee89345b315ceb3984b14437b4b",
+      "source_title": "Le Mans. Un premier comité de campagne réussi pour la candidature d'Anasse Kazib",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-16T09:04:07+00:00",
+      "url": "https://www.revolutionpermanente.fr/Le-Mans-Un-premier-comite-de-campagne-reussi-pour-la-candidature-d-Anasse-Kazib"
+    },
     "6c2a6bf7c4d0e2d0ceb99e48": {
       "canonical_confirmations": [],
       "claims": [],
@@ -43594,6 +43658,39 @@
       "updated_at": "2026-09-22T12:46:34+00:00",
       "url": "https://www.youtube.com/watch?v=CJN4LAYKscs"
     },
+    "8643a8d429b9e5060871b5bd": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "completed_at": "2026-12-16T09:04:03+00:00",
+      "created_at": "2026-12-16T09:04:00+00:00",
+      "document_types": [
+        "official_press_release"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-09-06"
+      ],
+      "sha256": "ce2c26bb7e123010174680a205bb4be7749edd4ef055f8b9b2e4fdefbb7a47ee",
+      "source_title": "Élection présidentielle : Fabien Roussel désigné candidat à 72% par les communistes — Site Internet du PCF",
+      "statuses": [
+        {
+          "status": {
+            "candidate_id": "fabien-roussel",
+            "effective_date": "2026-09-06",
+            "evidence_quote": "le PCF propose donc la candidature de Fabien Roussel à l’élection présidentielle de 2027.",
+            "explicit": true,
+            "new_status": "party_designated"
+          }
+        }
+      ],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-16T09:04:03+00:00",
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes"
+    },
     "865fdab3765a3399e5cb1d04": {
       "canonical_confirmations": [
         {
@@ -45972,6 +46069,26 @@
       "updated_at": "2026-10-10T13:57:41+00:00",
       "url": "https://rassemblementnational.fr/"
     },
+    "8e013402f4a0284fd31a2411": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-16T09:04:08+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "d07ba046edef39102e9bfafaef8c700b26b8e338958096ebea492c101f10f491",
+      "source_title": "🔴 Elsa sur BFM : Les Médias bourgeois BOYCOTTENT Anasse Kazib !",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-16T09:04:09+00:00",
+      "url": "https://www.youtube.com/shorts/WdEpMwwwdus"
+    },
     "8e70191493e9c792d16f1d27": {
       "canonical_confirmations": [
         {
@@ -46370,6 +46487,26 @@
       "total": 1,
       "updated_at": "2026-12-12T10:15:36+00:00",
       "url": "https://melenchon2027.fr/programme/plan-investissement-productif/"
+    },
+    "8fc6949cc48f553c074e3577": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-16T09:04:10+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "f376d500b8cdf9674f40f05721142ad49ceabdb529e9e0d594d46f994ee45512",
+      "source_title": "Premier meeting en soutien à Jean-Luc Mélenchon ce soir à Lille 🐢🌻 Pour la première fois depuis 15 ans, on peut avoir un candidat de gauche au deuxième tour de la présidentielle !",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-16T09:04:11+00:00",
+      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n4qcyi2a722d"
     },
     "903c31606d8dd5db34267748": {
       "canonical_confirmations": [
@@ -47462,6 +47599,26 @@
       "total": 1,
       "updated_at": "2026-10-25T06:20:50+00:00",
       "url": "https://www.revolutionpermanente.fr/Revolution-Permanente-a-la-Fete-de-l-Humanite-decouvrez-le-programme"
+    },
+    "93f6e846387e0c194f86c0f4": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-16T09:04:13+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "fbde93ece4f5de5734c30c7fd55cbeb42618914b344064b90a270508dfdf13e6",
+      "source_title": "Histoire d'un Kompromat: Retour sur l'affaire Branco",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-16T09:04:15+00:00",
+      "url": "https://www.youtube.com/watch?v=sODbI_L4_UQ"
     },
     "94494adf9ac8a02011171183": {
       "canonical_confirmations": [],
@@ -83101,6 +83258,15 @@
       "status": "not_confirmed",
       "url": "https://melenchon2027.fr/programme/plan-investissement-productif/"
     },
+    "1220f1cd100b": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-16T09:04:07+00:00",
+      "reason": null,
+      "source_sha256": "11cf3a7ae177d83bd44d41fde726e82c0e266ee89345b315ceb3984b14437b4b",
+      "status": "not_confirmed",
+      "url": "https://www.revolutionpermanente.fr/Le-Mans-Un-premier-comite-de-campagne-reussi-pour-la-candidature-d-Anasse-Kazib"
+    },
     "123a7bb22db6": {
       "chunks_done": null,
       "chunks_total": null,
@@ -84475,6 +84641,15 @@
       "source_sha256": "0d8a65a8dc74d4f3b80db285ed2a18b91b378305bd81ab393f4f26637b9e888d",
       "status": "promoted",
       "url": "https://attalpresident.fr/programme"
+    },
+    "377d066662db": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-16T09:04:03+00:00",
+      "reason": null,
+      "source_sha256": "ce2c26bb7e123010174680a205bb4be7749edd4ef055f8b9b2e4fdefbb7a47ee",
+      "status": "promoted",
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes"
     },
     "378bcb8ba411": {
       "chunks_done": null,
@@ -86405,6 +86580,15 @@
       "source_sha256": "76be9748f8a49d1893af69aef8eb66571fafa2044d3d19efbd0b90158530d119",
       "status": "not_confirmed",
       "url": "https://www.unenouvelleenergie.fr/questions/david-lisnard-est-il-candidat-a-la-presidentielle-2027/"
+    },
+    "734966ba24fe": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-16T09:04:05+00:00",
+      "reason": null,
+      "source_sha256": "131d712cb26814a4951b13a9a6f7a110ea5ccde582c0b77e22180968983334d3",
+      "status": "not_confirmed",
+      "url": "https://lafranceinsoumise.fr/2026/12/11/onu-la-france-ne-doit-pas-soutenir-la-candidature-de-lana-nusseibeh/"
     },
     "737feb9de61d": {
       "chunks_done": null,

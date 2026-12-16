@@ -1,0 +1,32 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-16T09:04:07+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 1,
+  "proposals_created": 0,
+  "results": [
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/fabien-roussel/2026-09-06-8643a8d429b9.md",
+      "proposals": [],
+      "sha256": "ce2c26bb7e123010174680a205bb4be7749edd4ef055f8b9b2e4fdefbb7a47ee",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
+      "verified_at": "2026-12-16T09:04:03+00:00"
+    },
+    {
+      "sha256": "131d712cb26814a4951b13a9a6f7a110ea5ccde582c0b77e22180968983334d3",
+      "status": "not_confirmed",
+      "url": "https://lafranceinsoumise.fr/2026/12/11/onu-la-france-ne-doit-pas-soutenir-la-candidature-de-lana-nusseibeh/"
+    },
+    {
+      "sha256": "11cf3a7ae177d83bd44d41fde726e82c0e266ee89345b315ceb3984b14437b4b",
+      "status": "not_confirmed",
+      "url": "https://www.revolutionpermanente.fr/Le-Mans-Un-premier-comite-de-campagne-reussi-pour-la-candidature-d-Anasse-Kazib"
+    }
+  ],
+  "status_updates": 0
+}
