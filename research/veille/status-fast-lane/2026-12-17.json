@@ -4,53 +4,16 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-17T18:33:57+00:00"
+      "processed_at": "2026-12-17T23:02:40+00:00"
     }
   ],
-  "generated_at": "2026-12-17T18:33:58+00:00",
-  "processed": 6,
+  "generated_at": "2026-12-17T23:02:41+00:00",
+  "processed": 1,
   "results": [
-    {
-      "event_url": "https://melenchon2027.fr/programme/livre/",
-      "owner": "La France insoumise",
-      "processed_at": "2026-12-17T18:33:54+00:00",
-      "reason": "no_deterministic_transition",
-      "status": "not_applicable"
-    },
-    {
-      "event_url": "https://melenchon2027.fr/programme/livre",
-      "owner": "La France insoumise",
-      "processed_at": "2026-12-17T18:33:54+00:00",
-      "reason": "no_deterministic_transition",
-      "status": "not_applicable"
-    },
-    {
-      "event_url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
-      "owner": "La France insoumise",
-      "processed_at": "2026-12-17T18:33:55+00:00",
-      "reason": "no_deterministic_transition",
-      "status": "not_applicable"
-    },
-    {
-      "candidate_id": "fabien-roussel",
-      "event_url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
-      "new_status": "declared_presidential",
-      "owner": "Fabien Roussel",
-      "processed_at": "2026-12-17T18:33:55+00:00",
-      "reason": "event_date_not_explicit_in_source",
-      "status": "date_unverified"
-    },
-    {
-      "event_url": "https://www.generationecologie.fr/2026/11/03/delphine-batho-candidate-de-lecologie-a-lelection-presidentielle-de-2027/",
-      "owner": "Génération Écologie",
-      "processed_at": "2026-12-17T18:33:56+00:00",
-      "reason": "no_deterministic_transition",
-      "status": "not_applicable"
-    },
     {
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-primaire-poursuit-campagne",
       "owner": "Gabriel Attal",
-      "processed_at": "2026-12-17T18:33:58+00:00",
+      "processed_at": "2026-12-17T23:02:41+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     }

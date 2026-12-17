@@ -110,6 +110,11 @@
       "source_url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
       "verified_at": "2026-12-06T21:27:36+00:00"
     },
+    "07738c23b2b0391d332e2cd19ce03a31061ed44a46a3e7d6d95864218e085584": {
+      "proposal_id": "auto-gabriel-attal-ecologie-energie-07738c23b2b0",
+      "source_url": "https://attalpresident.fr/actualites/gabriel-attal-primaire-poursuit-campagne",
+      "verified_at": "2026-12-17T23:06:56+00:00"
+    },
     "07f4bc74473a6bc9bf0b3fb1b14a5142d0814bd1c278a444e73a64ad039b6b3e": {
       "proposal_id": "auto-les-ecologistes-institutions-democratie-07f4bc74473a",
       "source_url": "https://lesecologistes.fr/document/5ZhR2m5t2ZaGKqIdD1bJaD/vdef-programme-1.pdf",
@@ -1909,6 +1914,11 @@
       "proposal_id": "auto-bruno-retailleau-securite-justice-82f2073a175c",
       "source_url": "https://republicains.fr/actualites/2026/05/31/ma-candidature-ira-jusquau-bout/",
       "verified_at": "2026-09-17T22:21:36+00:00"
+    },
+    "82f531f0250a56b86e5260d570f34fd0979a3189b7bb1e20744d70532b7a2630": {
+      "proposal_id": "auto-equinoxe-services-publics-82f531f0250a",
+      "source_url": "https://parti-equinoxe.fr/programme-2027/",
+      "verified_at": "2026-12-17T23:07:10+00:00"
     },
     "8303825218fa5277f962d6a5e1470ed01865f8730be60a206357bf5cc5cab479": {
       "proposal_id": "auto-nouvelle-energie-institutions-democratie-8303825218fa",
@@ -3741,9 +3751,9 @@
       "verified_at": "2026-08-13T08:51:16+00:00"
     }
   },
-  "last_error_count": 0,
-  "last_processed_count": 3,
-  "last_run_at": "2026-12-17T18:37:45+00:00",
+  "last_error_count": 1,
+  "last_processed_count": 2,
+  "last_run_at": "2026-12-17T23:07:22+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -8890,6 +8900,115 @@
       "updated_at": "2026-11-14T23:08:47+00:00",
       "url": "https://www.youtube.com/watch?v=CXX3N6Lfa2Y"
     },
+    "0fd646226c75a996960a7e02": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Gabriel Attal propose de supprimer la CSG sur les revenus d’activité",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de supprimer la CSG sur les revenus d'activité jusqu'à 270 euros par mois.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition de supprimer la CSG sur les revenus d'activité est déjà présente dans le canon.",
+            "related_proposal_id": "auto-gabriel-attal-pouvoir-achat-travail-bb5a966d67c2",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "réunir les meilleurs ingénieurs européens pour développer la fusion nucléaire",
+            "relevance": "direct",
+            "statement": "Gabriel Attal veut réunir les meilleurs ingénieurs européens pour développer la fusion nucléaire.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La proposition sur la fusion nucléaire est explicitement soutenue dans la source et n'est pas dans le canon.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "réunir les meilleurs ingénieurs européens pour développer la fusion nucléaire",
+            "relevance": "direct",
+            "statement": "Gabriel Attal veut réunir les meilleurs ingénieurs européens pour développer la fusion nucléaire.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La proposition sur la fusion nucléaire est explicitement soutenue dans la source et n'est pas dans le canon.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "completed_at": "2026-12-17T23:07:00+00:00",
+      "created_at": "2026-12-17T23:06:49+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-12-15"
+      ],
+      "sha256": "0c5fa008d0f3b410d0382f308f090adf2fcf2ec699920c3a5688c977de1cfc2d",
+      "source_title": "Primaire : Gabriel Attal maintient sa candidature",
+      "statuses": [
+        {
+          "status": {
+            "candidate_id": "gabriel-attal",
+            "effective_date": "2026-12-15",
+            "evidence_quote": "Gabriel Attal maintient sa candidature",
+            "explicit": true,
+            "new_status": "declared_presidential"
+          }
+        }
+      ],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T23:06:56+00:00",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-primaire-poursuit-campagne"
+    },
+    "0fed57a35025cd3485210f1d": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-17T23:07:25+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "b04057190060b65b55fb8438561babbc2b5f66e8f43a8ff111a3435a2abdaea6",
+      "source_title": "Et déjà 1000 adhésions de plus ! 💚 Depuis l’annonce de l’accord avec La France insoumise autour de la candidature de Jean-Luc Mélenchon, plus de 1000 personnes ont rejoint Les Éco",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T23:07:26+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4ru3mezwc2j"
+    },
     "102129a17ae11eb233532264": {
       "canonical_confirmations": [],
       "claims": [],
@@ -13097,6 +13216,26 @@
       "total": 1,
       "updated_at": "2026-12-16T09:04:05+00:00",
       "url": "https://lafranceinsoumise.fr/2026/12/11/onu-la-france-ne-doit-pas-soutenir-la-candidature-de-lana-nusseibeh/"
+    },
+    "1fed14b2904d49240112682e": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-17T23:07:23+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "0408f3169ca6c2b768b8c686f811852eab6c186373b6a9da694ebd99a3d68c3c",
+      "source_title": "« Nos impôts ne peuvent pas servir à la destruction d'un peuple entier. » 🔴 En Indonésie, une mine de nickel d'Eramet menace la survie des Hongana Manyawa. L'État en est le premie",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T23:07:24+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4rurxwzbk2q"
     },
     "1ff8413e843e661b87523955": {
       "canonical_confirmations": [],
@@ -36688,6 +36827,26 @@
       "total": 1,
       "updated_at": "2026-11-06T10:30:55+00:00",
       "url": "https://melenchon2027.fr/programme/livre/"
+    },
+    "68d94fb0543b7a5f6d3aabfc": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-17T23:07:27+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "95aaf1e9b18b892efc62df70e0d2476cdb54bd285175c76a6d940675a5866c4c",
+      "source_title": "« Vous tournez le dos à tous ces Français·es, tous ces maires et ces agriculteurs qui se sont engagés dans la transition énergétique ! ». 🔴 Plus de 200 000 contrats photovoltaïque",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T23:07:28+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4rnqxxk322q"
     },
     "690b4f1430037d5885833860": {
       "canonical_confirmations": [],
@@ -67201,6 +67360,191 @@
       "updated_at": "2026-11-12T08:30:53+00:00",
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3n22u4s23zr2g"
     },
+    "c8dffef316341e34975a5649": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "equinoxe",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "députés élus à la proportionnelle, un Sénat tiré au sort parmi les élus locaux",
+            "relevance": "direct",
+            "statement": "Mettre en place des députés élus à la proportionnelle et un Sénat tiré au sort parmi les élus locaux.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition concernant les députés à la proportionnelle et le Sénat tiré au sort est explicitement présente dans le canon.",
+            "related_proposal_id": "auto-equinoxe-institutions-democratie-9b6cc8950f26",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "equinoxe",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "350 pays de France dessinés en commun",
+            "relevance": "direct",
+            "statement": "Créer 350 pays de France dessinés en commun pour remplacer les départements et les intercommunalités.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La création de 350 pays de France remplaçant départements et intercommunalités est déjà présente.",
+            "related_proposal_id": "auto-equinoxe-institutions-democratie-11e750b0f297",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "equinoxe",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "limité dans le temps, à deux mandats pour une même fonction",
+            "relevance": "direct",
+            "statement": "Limiter l'exercice des mandats électifs à deux mandats pour une même fonction, sauf pour les maires des petites communes.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "La limitation des mandats électifs à deux mandats sauf maires des petites communes est présente dans le canon.",
+            "related_proposal_id": "auto-equinoxe-institutions-democratie-de8e41f8910c",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "equinoxe",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "inéligibilité définitive, dans le respect des garanties constitutionnelles applicables",
+            "relevance": "direct",
+            "statement": "Sanctionner les atteintes graves à la probité commises par les élus par une inéligibilité définitive.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "L'inéligibilité définitive pour atteinte grave à la probité est présente dans le canon.",
+            "related_proposal_id": "auto-equinoxe-institutions-democratie-60dd4a6545cd",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "equinoxe",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "une Chambre citoyenne de 150 personnes tirées au sort, avec un droit de veto",
+            "relevance": "direct",
+            "statement": "Mettre en place une Chambre citoyenne pour l'écologie dotée d'un droit de veto sur les lois contraires.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 4,
+            "reason": "La Chambre citoyenne pour l'écologie avec droit de veto est confirmée par le canon.",
+            "related_proposal_id": "auto-equinoxe-ecologie-energie-6752e0b08a61",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "equinoxe",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "une taxe carbone dont 80 % reviennent chaque mois aux ménages",
+            "relevance": "direct",
+            "statement": "Instaurer une taxe carbone dont 80 % des bénéfices sont redistribués aux ménages sous forme de revenu carbone mensuel.",
+            "topic": "fiscalite-redistribution"
+          },
+          "verdict": {
+            "index": 5,
+            "reason": "La taxe carbone avec 80 pour cent redistribués aux ménages est présente dans le canon.",
+            "related_proposal_id": "auto-equinoxe-fiscalite-redistribution-cb901a2355d2",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "equinoxe",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "un Défenseur de la santé",
+            "relevance": "direct",
+            "statement": "Nommer un Défenseur de la santé pour assurer la prise en compte des enjeux de santé globale.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 6,
+            "reason": "La nomination d'un Défenseur de la santé est explicitement soutenue dans la source sans équivalent exact dans le canon.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "equinoxe",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Une taxe « santé » est mise en place sur les produits gras, salés, sucrés",
+            "relevance": "direct",
+            "statement": "Mettre en place une taxe santé sur les produits gras, salés, sucrés, alcoolisés et ultra-transformés.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 7,
+            "reason": "La taxe santé sur les produits gras, salés, sucrés, alcoolisés et ultra-transformés est déjà présente dans le canon.",
+            "related_proposal_id": "auto-equinoxe-services-publics-01b6b4e114bd",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "equinoxe",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "un Défenseur de la santé",
+            "relevance": "direct",
+            "statement": "Nommer un Défenseur de la santé pour assurer la prise en compte des enjeux de santé globale.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 6,
+            "reason": "La nomination d'un Défenseur de la santé est explicitement soutenue dans la source sans équivalent exact dans le canon.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "completed_at": "2026-12-17T23:07:21+00:00",
+      "created_at": "2026-12-17T23:07:02+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "aa14654bfae34b6a6e7baeb41b57dfc0f32bc66bf0d199daa9b2d54fa265068b",
+      "source_title": "Parti Équinoxe - Programme 2027",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T23:07:10+00:00",
+      "url": "https://parti-equinoxe.fr/programme-2027/"
+    },
     "c8e599d2d1218ade82af9fd6": {
       "canonical_confirmations": [],
       "claims": [],
@@ -73673,6 +74017,26 @@
       "total": 1,
       "updated_at": "2026-11-15T08:02:13+00:00",
       "url": "https://www.youtube.com/watch?v=AfcDzJ02Mac"
+    },
+    "de86310d3618eae3a594aa2a": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-17T23:07:22+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "a8c9f2eb10642688e028d67b297c1c383f1486f5c4b8229a86373e6ec7410a5c",
+      "source_title": "Juan Branco et le psychiatre | Comment un démenti devient un aveu",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T23:07:23+00:00",
+      "url": "https://www.youtube.com/shorts/wMbwNSzL628"
     },
     "de91bb872712a4145ea952f2": {
       "canonical_confirmations": [],
@@ -88582,6 +88946,15 @@
       "status": "not_confirmed",
       "url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne"
     },
+    "95cecdd1e19b": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-17T23:07:21+00:00",
+      "reason": null,
+      "source_sha256": "aa14654bfae34b6a6e7baeb41b57dfc0f32bc66bf0d199daa9b2d54fa265068b",
+      "status": "promoted",
+      "url": "https://parti-equinoxe.fr/programme-2027/"
+    },
     "96914bf9b4d4": {
       "chunks_done": null,
       "chunks_total": null,
@@ -89047,6 +89420,14 @@
       "source_sha256": "79ad275e78f5783f66b12ca8082ed136350bd9c0b9de829afe37abcba3383f32",
       "status": "promoted",
       "url": "https://attalpresident.fr/actualites/revalorisation-des-retraites-gabriel-attal-appelle-a-rompre-avec-la-gerontocratie-du-systeme-actuel"
+    },
+    "a45c60d38f06": {
+      "attempts": 1,
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.generationecologie.fr', port=443): Max retries exceeded with url: /2026/11/03/delphine-batho-candidate-de-lecologie-a-lelection-presidentielle-de-2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.generationecologie.fr', port=443) at 0x7fa3c00eab70>, 'Connection to www.generationecologie.fr timed out. (connect timeout=30)'))",
+      "next_retry_at": "2026-12-18T05:06:48+00:00",
+      "processed_at": "2026-12-17T23:06:48+00:00",
+      "status": "technical_error",
+      "url": "https://www.generationecologie.fr/2026/11/03/delphine-batho-candidate-de-lecologie-a-lelection-presidentielle-de-2027/"
     },
     "a468a78fab8b": {
       "chunks_done": null,
@@ -89916,6 +90297,15 @@
       "source_sha256": "c9c2e5a23bd2b9e70a20ded250fdb4cce89b4024bddaa8a1bf479f1c2fc6e2aa",
       "status": "not_confirmed",
       "url": "https://attalpresident.fr/actualites/annonce-de-candidature"
+    },
+    "bc4fed697f64": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-17T23:07:00+00:00",
+      "reason": null,
+      "source_sha256": "0c5fa008d0f3b410d0382f308f090adf2fcf2ec699920c3a5688c977de1cfc2d",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-primaire-poursuit-campagne"
     },
     "bcc0af58a7a6": {
       "chunks_done": null,

@@ -6,18 +6,18 @@
     "actors": 68,
     "declared_or_active_candidates": 28,
     "topics": 12,
-    "current_proposals": 1708,
+    "current_proposals": 1710,
     "covered_actor_topic_cells": 182,
     "total_actor_topic_cells": 816,
     "actor_topic_coverage_ratio": 0.223,
     "active_candidate_covered_cells": 88,
     "active_candidate_total_cells": 336,
     "active_candidate_topic_coverage_ratio": 0.2619,
-    "verified_proposals": 1676,
-    "multi_source_proposals": 169,
+    "verified_proposals": 1678,
+    "multi_source_proposals": 170,
     "latest_evidence_at": "2026-12-17",
     "certainty_counts": {
-      "explicit": 1678,
+      "explicit": 1680,
       "explicit_but_conditional": 3,
       "explicit_but_underspecified": 27
     }
@@ -667,7 +667,7 @@
       "type": "candidate",
       "status": "declared_presidential",
       "confidence": "high",
-      "current_proposals": 54,
+      "current_proposals": 55,
       "covered_topics": [
         "ecologie-energie",
         "economie-finances",
@@ -685,9 +685,9 @@
         "defense-international",
         "numerique-ia"
       ],
-      "latest_evidence_at": "2026-12-12",
-      "verified_proposals": 54,
-      "multi_source_proposals": 18
+      "latest_evidence_at": "2026-12-15",
+      "verified_proposals": 55,
+      "multi_source_proposals": 19
     },
     {
       "id": "generation-ecologie",
@@ -1905,7 +1905,7 @@
       "type": "party",
       "status": null,
       "confidence": null,
-      "current_proposals": 39,
+      "current_proposals": 40,
       "covered_topics": [
         "ecologie-energie",
         "economie-finances",
@@ -1923,8 +1923,8 @@
         "defense-international",
         "numerique-ia"
       ],
-      "latest_evidence_at": "2026-11-29",
-      "verified_proposals": 37,
+      "latest_evidence_at": "2026-12-17",
+      "verified_proposals": 38,
       "multi_source_proposals": 12
     },
     {
@@ -1962,9 +1962,9 @@
       "current_proposals": 120,
       "actors_covered": 23,
       "actor_coverage_ratio": 0.3382,
-      "latest_evidence_at": "2026-12-11",
+      "latest_evidence_at": "2026-12-15",
       "verified_proposals": 114,
-      "multi_source_proposals": 20
+      "multi_source_proposals": 21
     },
     {
       "id": "retraites",
@@ -1982,7 +1982,7 @@
       "current_proposals": 84,
       "actors_covered": 15,
       "actor_coverage_ratio": 0.2206,
-      "latest_evidence_at": "2026-12-01",
+      "latest_evidence_at": "2026-12-17",
       "verified_proposals": 82,
       "multi_source_proposals": 4
     },
@@ -2019,11 +2019,11 @@
     {
       "id": "ecologie-energie",
       "label": "Écologie & énergie",
-      "current_proposals": 320,
+      "current_proposals": 321,
       "actors_covered": 19,
       "actor_coverage_ratio": 0.2794,
       "latest_evidence_at": "2026-12-17",
-      "verified_proposals": 314,
+      "verified_proposals": 315,
       "multi_source_proposals": 26
     },
     {
@@ -2039,11 +2039,11 @@
     {
       "id": "services-publics",
       "label": "Services publics",
-      "current_proposals": 324,
+      "current_proposals": 325,
       "actors_covered": 18,
       "actor_coverage_ratio": 0.2647,
       "latest_evidence_at": "2026-12-17",
-      "verified_proposals": 321,
+      "verified_proposals": 322,
       "multi_source_proposals": 21
     },
     {
@@ -3499,17 +3499,17 @@
       "name": "Gabriel Attal",
       "status": "declared_presidential",
       "coverage_ratio": 0.8333,
-      "current_proposals": 54,
-      "latest_evidence_at": "2026-12-12",
+      "current_proposals": 55,
+      "latest_evidence_at": "2026-12-15",
       "topics": [
         {
           "id": "pouvoir-achat-travail",
           "label": "Pouvoir d’achat & travail",
           "covered": true,
           "current_proposals": 7,
-          "latest_evidence_at": "2026-12-09",
+          "latest_evidence_at": "2026-12-15",
           "verified_proposals": 7,
-          "multi_source_proposals": 1
+          "multi_source_proposals": 2
         },
         {
           "id": "retraites",
@@ -3560,9 +3560,9 @@
           "id": "ecologie-energie",
           "label": "Écologie & énergie",
           "covered": true,
-          "current_proposals": 6,
-          "latest_evidence_at": "2026-11-11",
-          "verified_proposals": 6,
+          "current_proposals": 7,
+          "latest_evidence_at": "2026-12-15",
+          "verified_proposals": 7,
           "multi_source_proposals": 2
         },
         {

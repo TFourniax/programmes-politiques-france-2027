@@ -1,7 +1,7 @@
 {
   "version": 1,
   "created_at": "2026-08-17T19:57:19.441897+00:00",
-  "updated_at": "2026-12-17T18:38:24.073595+00:00",
+  "updated_at": "2026-12-17T23:07:32.314818+00:00",
   "files": [
     {
       "path": "corpus/2027/auto/candidates/anasse-kazib/2026-08-28-38891602d9d9.md",
@@ -1039,6 +1039,11 @@
       "size": 1826
     },
     {
+      "path": "corpus/2027/auto/candidates/gabriel-attal/2026-12-15-0fd646226c75.md",
+      "sha256": "52f6810996a057d52692f1664de53104fe211105024bb1b31d36d46735c71729",
+      "size": 2036
+    },
+    {
       "path": "corpus/2027/auto/candidates/jean-luc-melenchon/2026-09-18-a1a666a8c110.md",
       "sha256": "99f12b6306b3eb9f82656ab72619f2e05a9b7b4048172fc10120f2b1a06bc179",
       "size": 1790
@@ -1207,6 +1212,11 @@
       "path": "corpus/2027/auto/partys/equinoxe/2026-11-29-1358f2bfcdbb.md",
       "sha256": "96634ba265f81d5b404aa75ae60601bbae2a41b196c63d9585b3a3185c81e925",
       "size": 1607
+    },
+    {
+      "path": "corpus/2027/auto/partys/equinoxe/2026-12-17-c8dffef31634.md",
+      "sha256": "3b5697393bbf71bbebc891d42327e253a8af7a998c82cf540418b949f1778502",
+      "size": 3074
     },
     {
       "path": "corpus/2027/auto/partys/generation-ecologie/2026-06-07-3b6080336dbf.md",
@@ -2645,8 +2655,8 @@
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-equinoxe-ecologie-energie-6752e0b08a61.md",
-      "sha256": "b784b633496d72a88106433d16253fc0bb2d29765f3a194079e802bf602b51c7",
-      "size": 1828
+      "sha256": "d1fdc7a7329fe317d0e7db13e446dd64f20407b2081a5177710dc19806589905",
+      "size": 1935
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-equinoxe-ecologie-energie-72a60779ed53.md",
@@ -2667,6 +2677,11 @@
       "path": "proposals/auto/ecologie-energie/auto-francois-ruffin-ecologie-energie-523fbb17b32f.md",
       "sha256": "e32873ecea50ed76663e06a254958f3c004e2859ce78cde05674882fb045af00",
       "size": 1334
+    },
+    {
+      "path": "proposals/auto/ecologie-energie/auto-gabriel-attal-ecologie-energie-07738c23b2b0.md",
+      "sha256": "c80157a0f6de2100ed11b66350f8046b76f34dfc61079e9fbddc5e151587f2ed",
+      "size": 1379
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-gabriel-attal-ecologie-energie-0f8fda1fede5.md",
@@ -3965,8 +3980,8 @@
     },
     {
       "path": "proposals/auto/fiscalite-redistribution/auto-equinoxe-fiscalite-redistribution-cb901a2355d2.md",
-      "sha256": "f5e9323ba295ea8370197dbffbbc64f17295e4a07370fff48589ec4eba950330",
-      "size": 1869
+      "sha256": "3c69b3b74a6341662fe366a4dab531b399485407a96c3c085105764c932a8234",
+      "size": 1976
     },
     {
       "path": "proposals/auto/fiscalite-redistribution/auto-francois-ruffin-fiscalite-redistribution-22ab529d6fef.md",
@@ -4175,8 +4190,8 @@
     },
     {
       "path": "proposals/auto/institutions-democratie/auto-equinoxe-institutions-democratie-11e750b0f297.md",
-      "sha256": "47421d070ace0477c282e793c8ef3959536eed586d7a3967e0bb0d97f3aaafa2",
-      "size": 2047
+      "sha256": "2cc2c263500e42247c540d9df683aeb2375e18c32c21e0555cb4ac2826f40f23",
+      "size": 2154
     },
     {
       "path": "proposals/auto/institutions-democratie/auto-equinoxe-institutions-democratie-36e224e79bef.md",
@@ -4190,13 +4205,13 @@
     },
     {
       "path": "proposals/auto/institutions-democratie/auto-equinoxe-institutions-democratie-60dd4a6545cd.md",
-      "sha256": "3555107034d0ad2224968a383f17edf1b19a0c37239501b5429d7aacb5102dd2",
-      "size": 1862
+      "sha256": "39171b8c66a538f93d0cfffb81202e666a997f4a75bb4fd9fdbf2b2b131738f4",
+      "size": 1969
     },
     {
       "path": "proposals/auto/institutions-democratie/auto-equinoxe-institutions-democratie-9b6cc8950f26.md",
-      "sha256": "4adfc096c1f2354e0588dabeaf37d8d02b7fbd562b5b20a57196cf432610c3a6",
-      "size": 2276
+      "sha256": "02f308d58c0b77ee8574441ad5ee7a1bbf6bd62c12e25518a626f5ede2f20d1d",
+      "size": 2381
     },
     {
       "path": "proposals/auto/institutions-democratie/auto-equinoxe-institutions-democratie-a4b3b16cd5dc.md",
@@ -4205,8 +4220,8 @@
     },
     {
       "path": "proposals/auto/institutions-democratie/auto-equinoxe-institutions-democratie-de8e41f8910c.md",
-      "sha256": "c1ae900fdf28d2d001ae904d881d49ac6278f256ac0c7699a5ec07b7d8dda83a",
-      "size": 2169
+      "sha256": "aeb8b91c2d7f76ecf805dcd99931b480ff873cebdb668446fd4a49e2a3fda012",
+      "size": 2274
     },
     {
       "path": "proposals/auto/institutions-democratie/auto-francois-ruffin-institutions-democratie-378f84b6ec43.md",
@@ -4520,8 +4535,8 @@
     },
     {
       "path": "proposals/auto/pouvoir-achat-travail/auto-gabriel-attal-pouvoir-achat-travail-bb5a966d67c2.md",
-      "sha256": "c707a99e6a57873569a5b4a027470828439b7ac6c299a6948ae3a07b76694e13",
-      "size": 1432
+      "sha256": "1c9fb50894fb0757e465b0eb90e357aeb568df2e9961cb34c71e664336d7e326",
+      "size": 1918
     },
     {
       "path": "proposals/auto/pouvoir-achat-travail/auto-gabriel-attal-pouvoir-achat-travail-ddd2b999eb59.md",
@@ -5145,8 +5160,8 @@
     },
     {
       "path": "proposals/auto/services-publics/auto-equinoxe-services-publics-01b6b4e114bd.md",
-      "sha256": "dd4eb17e9c89718710d0ba7a0694238aedc54466e6ea70707edb6309f095b825",
-      "size": 1776
+      "sha256": "4144039748facdd87aeebd6c1fe4c6f0409bfbf4d2f37def717790a1b363d927",
+      "size": 1883
     },
     {
       "path": "proposals/auto/services-publics/auto-equinoxe-services-publics-0e54e84c7343.md",
@@ -5172,6 +5187,11 @@
       "path": "proposals/auto/services-publics/auto-equinoxe-services-publics-79f9511b2106.md",
       "sha256": "1286dec29dc561e0e9d23637c0f2d9e64a64bef6f80c2438e74be2048c924d3d",
       "size": 1395
+    },
+    {
+      "path": "proposals/auto/services-publics/auto-equinoxe-services-publics-82f531f0250a.md",
+      "sha256": "e3b532e0361b029763fdb3ed9fcd364918f13ef35f090ffa935105f92a671a93",
+      "size": 1246
     },
     {
       "path": "proposals/auto/services-publics/auto-equinoxe-services-publics-98a29435a0c9.md",

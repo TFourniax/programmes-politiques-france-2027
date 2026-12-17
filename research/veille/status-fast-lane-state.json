@@ -3064,6 +3064,13 @@
       "processed_at": "2026-09-12T05:57:00+00:00",
       "status": "already_current"
     },
+    "bc4fed697f64": {
+      "event_url": "https://attalpresident.fr/actualites/gabriel-attal-primaire-poursuit-campagne",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-17T23:02:41+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "bcc0af58a7a6": {
       "event_url": "https://www.dupontaignan.fr/actualite/philippe-murer-apporte-son-soutien-a-la-candidature-presidentielle-de-nicolas-dupont-aignan/",
       "owner": "Nicolas Dupont-Aignan",
@@ -3288,7 +3295,7 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-17T18:33:57+00:00",
+      "processed_at": "2026-12-17T23:02:40+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
@@ -4105,7 +4112,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2026-12-17T18:33:58+00:00",
+  "last_run_at": "2026-12-17T23:02:41+00:00",
   "last_updated_count": 0,
   "version": 1
 }

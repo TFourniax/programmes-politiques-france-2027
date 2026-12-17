@@ -1,53 +1,53 @@
 {
-  "errors": [],
-  "generated_at": "2026-12-17T18:37:45+00:00",
+  "errors": [
+    {
+      "at": "2026-12-17T23:06:48+00:00",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.generationecologie.fr', port=443): Max retries exceeded with url: /2026/11/03/delphine-batho-candidate-de-lecologie-a-lelection-presidentielle-de-2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.generationecologie.fr', port=443) at 0x7fa3c00eab70>, 'Connection to www.generationecologie.fr timed out. (connect timeout=30)'))",
+      "url": "https://www.generationecologie.fr/2026/11/03/delphine-batho-candidate-de-lecologie-a-lelection-presidentielle-de-2027/"
+    }
+  ],
+  "generated_at": "2026-12-17T23:07:22+00:00",
   "historical_skipped": 0,
   "partial": 0,
-  "processed": 3,
-  "promoted": 3,
-  "proposals_created": 3,
+  "processed": 2,
+  "promoted": 2,
+  "proposals_created": 2,
   "results": [
     {
-      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-17-61df494a6932.md",
-      "provenance_updates": [
-        "auto-jean-luc-melenchon-institutions-democratie-8e09285dec35",
-        "auto-la-france-insoumise-ecologie-energie-02d999500b95"
-      ],
-      "reason": "canonical_duplicate_evidence",
-      "sha256": "c34dc0c9e787323a093208a1249eb1b02c9d0efe73d03b7375814dbdfeb5e01a",
-      "status": "promoted",
-      "url": "https://melenchon2027.fr/programme/livre/",
-      "verified_at": "2026-12-17T18:36:43+00:00"
-    },
-    {
-      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-17-5addbc2c924c.md",
-      "provenance_updates": [
-        "auto-jean-luc-melenchon-institutions-democratie-8e09285dec35"
-      ],
-      "reason": "canonical_duplicate_evidence",
-      "sha256": "c34dc0c9e787323a093208a1249eb1b02c9d0efe73d03b7375814dbdfeb5e01a",
-      "status": "promoted",
-      "url": "https://melenchon2027.fr/programme/livre",
-      "verified_at": "2026-12-17T18:37:02+00:00"
-    },
-    {
-      "chunks_total": 2,
-      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-17-3942fef38099.md",
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-15-0fd646226c75.md",
       "proposals": [
-        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-747683739f15.md",
-        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-044b80c7b6ea.md",
-        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-a6da38f5de0a.md"
+        "proposals/auto/ecologie-energie/auto-gabriel-attal-ecologie-energie-07738c23b2b0.md"
       ],
       "provenance_updates": [
-        "auto-la-france-insoumise-ecologie-energie-25af8fe5a6a5",
-        "auto-la-france-insoumise-services-publics-118e7984ccc1",
-        "auto-la-france-insoumise-services-publics-1635f012e6b3"
+        "auto-gabriel-attal-pouvoir-achat-travail-bb5a966d67c2"
       ],
-      "sha256": "20e0ccc96f5654c61c4df0ebc4e66b965001d716ecfe45ce0b58d8e1622036a5",
+      "sha256": "0c5fa008d0f3b410d0382f308f090adf2fcf2ec699920c3a5688c977de1cfc2d",
       "status": "promoted",
       "status_updates": [],
-      "url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
-      "verified_at": "2026-12-17T18:37:45+00:00"
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-primaire-poursuit-campagne",
+      "verified_at": "2026-12-17T23:07:00+00:00"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/partys/equinoxe/2026-12-17-c8dffef31634.md",
+      "proposals": [
+        "proposals/auto/services-publics/auto-equinoxe-services-publics-82f531f0250a.md"
+      ],
+      "provenance_updates": [
+        "auto-equinoxe-ecologie-energie-6752e0b08a61",
+        "auto-equinoxe-fiscalite-redistribution-cb901a2355d2",
+        "auto-equinoxe-institutions-democratie-11e750b0f297",
+        "auto-equinoxe-institutions-democratie-60dd4a6545cd",
+        "auto-equinoxe-institutions-democratie-9b6cc8950f26",
+        "auto-equinoxe-institutions-democratie-de8e41f8910c",
+        "auto-equinoxe-services-publics-01b6b4e114bd"
+      ],
+      "sha256": "aa14654bfae34b6a6e7baeb41b57dfc0f32bc66bf0d199daa9b2d54fa265068b",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://parti-equinoxe.fr/programme-2027/",
+      "verified_at": "2026-12-17T23:07:21+00:00"
     }
   ],
   "status_updates": 0
