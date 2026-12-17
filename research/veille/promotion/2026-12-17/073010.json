@@ -1,0 +1,45 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-17T07:30:10+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 2,
+  "proposals_created": 1,
+  "results": [
+    {
+      "sha256": "dd5f6e562777d9aa5f187639ade141fb9aac95c836ff3b9408700a39a4b0e623",
+      "status": "not_confirmed",
+      "url": "https://www.revolutionpermanente.fr/Anasse-2027-RP-lance-un-comite-medias-pour-faire-entendre-une-candidature-ouvriere-et"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-10-29-2cee98d408e7.md",
+      "proposals": [
+        "proposals/auto/europe-souverainete/auto-gabriel-attal-europe-souverainete-e4ffce491703.md"
+      ],
+      "provenance_updates": [
+        "auto-gabriel-attal-institutions-democratie-a3303519a302"
+      ],
+      "sha256": "4ac98b6a793df22f443a3fd80c1120a9eac7f333e75680c64055509711f0c67a",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-primaire-grand-rassemblement-risque-second-tour-rn-lfi",
+      "verified_at": "2026-12-17T07:29:58+00:00"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-10-28-5c611c88262f.md",
+      "proposals": [],
+      "provenance_updates": [
+        "auto-gabriel-attal-institutions-democratie-a3303519a302"
+      ],
+      "sha256": "3b3c1555e779b1881d0d4333288960675fc4116daa2e13f9e1550f3626402c8c",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-grande-primaire-rassembler-democrates-face-extremes",
+      "verified_at": "2026-12-17T07:30:10+00:00"
+    }
+  ],
+  "status_updates": 0
+}

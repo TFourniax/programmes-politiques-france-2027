@@ -3335,6 +3335,11 @@
       "source_url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
       "verified_at": "2026-11-28T09:04:09+00:00"
     },
+    "e4ffce491703aef68d32952fda26fc0b56d44a7dbb16ae3f2a897483a73b0b1e": {
+      "proposal_id": "auto-gabriel-attal-europe-souverainete-e4ffce491703",
+      "source_url": "https://attalpresident.fr/actualites/gabriel-attal-primaire-grand-rassemblement-risque-second-tour-rn-lfi",
+      "verified_at": "2026-12-17T07:29:52+00:00"
+    },
     "e52c904b9ac08dc93ac6db88e0f6828712ac8e04cb4a86a9db08ae0f99d1eaa7": {
       "proposal_id": "auto-la-france-insoumise-securite-justice-e52c904b9ac0",
       "source_url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
@@ -3723,7 +3728,7 @@
   },
   "last_error_count": 0,
   "last_processed_count": 3,
-  "last_run_at": "2026-12-16T21:55:46+00:00",
+  "last_run_at": "2026-12-17T07:30:10+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -17222,6 +17227,85 @@
       "updated_at": "2026-12-01T04:04:09+00:00",
       "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1/"
     },
+    "2cee98d408e758fbe44b9d8c": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Gabriel Attal appelle à une primaire pour construire un grand rassemblement",
+            "relevance": "direct",
+            "statement": "Gabriel Attal appelle à l'organisation d'une primaire pour construire un grand rassemblement.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le claim sur la primaire est déjà présent dans le canonique.",
+            "related_proposal_id": "auto-gabriel-attal-institutions-democratie-a3303519a302",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "son projet d’États-Unis d’Europe",
+            "relevance": "direct",
+            "statement": "Gabriel Attal défend un projet d'États-Unis d'Europe.",
+            "topic": "europe-souverainete"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "Le projet d'États-Unis d'Europe est explicitement mentionné dans le texte source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "son projet d’États-Unis d’Europe",
+            "relevance": "direct",
+            "statement": "Gabriel Attal défend un projet d'États-Unis d'Europe.",
+            "topic": "europe-souverainete"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "Le projet d'États-Unis d'Europe est explicitement mentionné dans le texte source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "completed_at": "2026-12-17T07:29:58+00:00",
+      "created_at": "2026-12-17T07:29:40+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-10-29"
+      ],
+      "sha256": "4ac98b6a793df22f443a3fd80c1120a9eac7f333e75680c64055509711f0c67a",
+      "source_title": "Gabriel Attal appelle à une primaire pour rassembler",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T07:29:52+00:00",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-primaire-grand-rassemblement-risque-second-tour-rn-lfi"
+    },
     "2d1d23664286544ce81fa577": {
       "canonical_confirmations": [
         {
@@ -28007,6 +28091,26 @@
       "updated_at": "2026-08-19T02:45:29+00:00",
       "url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/"
     },
+    "4bdda8d3acd84a93f90ba334": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-17T07:30:19+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "2a4267c098a56188201b7bdedab32edea872db04f479e2470959e4a4c9614e0a",
+      "source_title": "Juan Branco, six ans de kompromat",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T07:30:21+00:00",
+      "url": "https://www.youtube.com/watch?v=KGTk_xK8-iI"
+    },
     "4be0d2d8900c677f7772e44c": {
       "canonical_confirmations": [
         {
@@ -32628,6 +32732,58 @@
       "updated_at": "2026-12-01T04:03:56+00:00",
       "url": "https://melenchon2027.fr/programme/livre"
     },
+    "5c611c88262fc866666446c3": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Gabriel Attal appelle à une grande primaire pour rassembler les démocrates face aux extrêmes",
+            "relevance": "direct",
+            "statement": "Gabriel Attal appelle à l'organisation d'une grande primaire ouverte pour rassembler les démocrates face aux extrêmes.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le claim sur la primaire ouverte est déjà présent dans le canonique et explicitement soutenu par la source.",
+            "related_proposal_id": "auto-gabriel-attal-institutions-democratie-a3303519a302",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-17T07:30:10+00:00",
+      "created_at": "2026-12-17T07:29:59+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-10-28"
+      ],
+      "sha256": "3b3c1555e779b1881d0d4333288960675fc4116daa2e13f9e1550f3626402c8c",
+      "source_title": "Gabriel Attal appelle à une grande primaire sur TF1",
+      "statuses": [
+        {
+          "status": {
+            "candidate_id": "gabriel-attal",
+            "effective_date": "2026-10-28",
+            "evidence_quote": "Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027.",
+            "explicit": true,
+            "new_status": "declared_presidential"
+          }
+        }
+      ],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T07:30:05+00:00",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-grande-primaire-rassembler-democrates-face-extremes"
+    },
     "5c757605a9c3d828f126a19a": {
       "canonical_confirmations": [
         {
@@ -32875,6 +33031,26 @@
       "total": 1,
       "updated_at": "2026-10-06T23:12:28+00:00",
       "url": "https://rassemblementnational.fr/"
+    },
+    "5ce76d05097fd4dad601e39e": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-17T07:30:14+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "8b24feecbb713f169d858de94993f420bca322f0ff93fc72ad9b0bfdba0df201",
+      "source_title": "🎥 JOURNALISTES, VIDÉASTES, REJOIGNEZ LE COMITÉ MÉDIAS ANASSE 2027 à Paris et en distanciel !",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T07:30:19+00:00",
+      "url": "https://www.youtube.com/shorts/IT-nM_kY7dE"
     },
     "5d2bb34099432380e7ff86eb": {
       "canonical_confirmations": [
@@ -48938,6 +49114,26 @@
       "updated_at": "2026-09-10T06:08:34+00:00",
       "url": "https://npa-revolutionnaires.org/articles/dans-sud-ouest-presidentielle-2027-le-npa-revolutionnaires-annonce-presenter-une-candidature-avec-selma-labib-conductrice-de-bus-de-30-ans"
     },
+    "989c1a6b1626323183954c29": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-17T07:29:38+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "dd5f6e562777d9aa5f187639ade141fb9aac95c836ff3b9408700a39a4b0e623",
+      "source_title": "Anasse 2027 : RP lance un comité médias pour faire entendre une candidature ouvrière et révolutionnaire",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T07:29:39+00:00",
+      "url": "https://www.revolutionpermanente.fr/Anasse-2027-RP-lance-un-comite-medias-pour-faire-entendre-une-candidature-ouvriere-et"
+    },
     "9928d460b937be002f1f6982": {
       "canonical_confirmations": [
         {
@@ -53177,6 +53373,26 @@
       "total": 1,
       "updated_at": "2026-08-15T02:36:16+00:00",
       "url": "https://www.youtube.com/watch?v=_h4KueBVAsw"
+    },
+    "a67cadb83fad3f780c7b1e98": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-17T07:30:11+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "9236e2e9e382e9d922075276e6b9efe3530ae20a4d00ddd4fd0ac34e8410f183",
+      "source_title": "« Ce ne sont pas les normes climatiques qui ferment nos usines, mais les donneurs d'ordre qui délocalisent et étranglent les sous-traitants. » 🏭⚡ Bosch à Moulins, Stellantis à Poi",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T07:30:12+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4sedqqys22o"
     },
     "a6fbf8b07cdf6cd592cf7af1": {
       "canonical_confirmations": [],
@@ -60503,6 +60719,26 @@
       "total": 1,
       "updated_at": "2026-08-15T07:55:30+00:00",
       "url": "https://solutiondemocratique.fr/clementine-autain-programme-presidentielle2027/"
+    },
+    "b2f4b5944eca02e262656a29": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-17T07:30:12+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "3b11181b7dd87db74710750c50102dea7555dec39fb18320797000cd9dbe07e2",
+      "source_title": "🔴 🇮🇳 Inde : des milliers de travailleurs dans les rues de New Delhi contre les lois travail de Mo",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T07:30:14+00:00",
+      "url": "https://www.youtube.com/shorts/PWZuvA2UVq8"
     },
     "b2fcd6801c6774a9665c3e0a": {
       "canonical_confirmations": [
@@ -83050,6 +83286,15 @@
       "status": "promoted",
       "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes"
     },
+    "05b2c2ca88e3": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-17T07:30:10+00:00",
+      "reason": null,
+      "source_sha256": "3b3c1555e779b1881d0d4333288960675fc4116daa2e13f9e1550f3626402c8c",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-grande-primaire-rassembler-democrates-face-extremes"
+    },
     "05befecc9e86": {
       "chunks_done": null,
       "chunks_total": 1,
@@ -83103,6 +83348,15 @@
       "source_sha256": "486b47eff7ec0abbbe0074ab42ab9cde59a45de5c46603d5b89705fd5335f389",
       "status": "not_confirmed",
       "url": "https://npa-revolutionnaires.org/articles/communique-presidentielle-2027-selma-labib-une-candidature-ouvriere-et-revolutionnaire-soutenue-par-gael-quirante"
+    },
+    "06d8d0d71abc": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-17T07:29:58+00:00",
+      "reason": null,
+      "source_sha256": "4ac98b6a793df22f443a3fd80c1120a9eac7f333e75680c64055509711f0c67a",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-primaire-grand-rassemblement-risque-second-tour-rn-lfi"
     },
     "06ed12260c13": {
       "chunks_done": null,
@@ -88647,6 +88901,15 @@
       "source_sha256": "328e074716e8db5bcef241d76f4b54a3e7898ec6197db7d3c16004b82c51ed2b",
       "status": "promoted",
       "url": "https://rassemblementnational.fr/"
+    },
+    "ac40017f7dc9": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-17T07:29:39+00:00",
+      "reason": null,
+      "source_sha256": "dd5f6e562777d9aa5f187639ade141fb9aac95c836ff3b9408700a39a4b0e623",
+      "status": "not_confirmed",
+      "url": "https://www.revolutionpermanente.fr/Anasse-2027-RP-lance-un-comite-medias-pour-faire-entendre-une-candidature-ouvriere-et"
     },
     "ac7c166af846": {
       "chunks_done": null,

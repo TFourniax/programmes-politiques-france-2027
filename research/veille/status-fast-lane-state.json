@@ -2799,6 +2799,13 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "ac40017f7dc9": {
+      "event_url": "https://www.revolutionpermanente.fr/Anasse-2027-RP-lance-un-comite-medias-pour-faire-entendre-une-candidature-ouvriere-et",
+      "owner": "Anasse Kazib",
+      "processed_at": "2026-12-17T07:27:03+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "ad44b4735c99": {
       "candidate_id": "gabriel-attal",
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-sur-rtl-je-suis-candidat-pour-gagner-cette-election-presidentielle",
@@ -3260,7 +3267,7 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-16T21:52:56+00:00",
+      "processed_at": "2026-12-17T07:27:06+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
@@ -4054,7 +4061,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2026-12-16T21:52:56+00:00",
+  "last_run_at": "2026-12-17T07:27:06+00:00",
   "last_updated_count": 0,
   "version": 1
 }
