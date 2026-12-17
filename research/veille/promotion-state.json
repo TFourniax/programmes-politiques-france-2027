@@ -60,6 +60,11 @@
       "source_url": "https://www.youtube.com/watch?v=CJN4LAYKscs",
       "verified_at": "2026-09-22T12:46:34+00:00"
     },
+    "044b80c7b6ea689e5e599d62d3eba91901fbee54f82028bbe18fca502f5d1d42": {
+      "proposal_id": "auto-la-france-insoumise-ecologie-energie-044b80c7b6ea",
+      "source_url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
+      "verified_at": "2026-12-17T18:37:29+00:00"
+    },
     "044cfd6c090b54c4c5f419f9b25583079b993663f75b2f3c75b8bd674be4e8ac": {
       "proposal_id": "auto-la-france-insoumise-fiscalite-redistribution-044cfd6c090b",
       "source_url": "https://melenchon2027.fr/programme2025/livre/chapitre6/",
@@ -1710,6 +1715,11 @@
       "source_url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2/",
       "verified_at": "2026-11-15T08:01:53+00:00"
     },
+    "747683739f152250b6e37d89a801de4f8c00b52cd6fea384220bc3cfff46155c": {
+      "proposal_id": "auto-la-france-insoumise-ecologie-energie-747683739f15",
+      "source_url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
+      "verified_at": "2026-12-17T18:37:29+00:00"
+    },
     "74cfbc8d3054d3219b7e634171e8636d480f4e5613fa1c2b31f0522f1ad96aaf": {
       "proposal_id": "auto-la-france-insoumise-services-publics-74cfbc8d3054",
       "source_url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
@@ -2459,6 +2469,11 @@
       "proposal_id": "auto-les-ecologistes-services-publics-a61e7bbd006d",
       "source_url": "https://lesecologistes.fr/document/5ZhR2m5t2ZaGKqIdD1bJaD/vdef-programme-1.pdf",
       "verified_at": "2026-08-19T02:42:33+00:00"
+    },
+    "a6da38f5de0aae5de178619d90e5613bfcae7e3d60a5a71d7130e6daea121f12": {
+      "proposal_id": "auto-la-france-insoumise-services-publics-a6da38f5de0a",
+      "source_url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
+      "verified_at": "2026-12-17T18:37:29+00:00"
     },
     "a6f0b69e61cb27b6b5586b4c2c4dd29a45058620a37951b38546bbc62e6223aa": {
       "proposal_id": "auto-la-france-insoumise-ecologie-energie-a6f0b69e61cb",
@@ -3728,7 +3743,7 @@
   },
   "last_error_count": 0,
   "last_processed_count": 3,
-  "last_run_at": "2026-12-17T07:30:10+00:00",
+  "last_run_at": "2026-12-17T18:37:45+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -20705,6 +20720,193 @@
       "updated_at": "2026-12-02T04:46:07+00:00",
       "url": "https://bsky.app/profile/lesecologistes.fr/post/3n3mnqcfpi22o"
     },
+    "3942fef380998da66bbef25a": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Atteindre 400 000 nouveaux logements abordables par an dans les 5 prochaines années, dont 200 000 logements publics",
+            "relevance": "direct",
+            "statement": "Atteindre 400 000 nouveaux logements abordables par an, dont 200 000 logements publics.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition est explicitement présente dans le programme 2027 et correspond au claim canonique existant.",
+            "related_proposal_id": "auto-la-france-insoumise-services-publics-118e7984ccc1",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Refaire l’isolation d’au moins 700 000 logements par an pour éradiquer les passoires et bouilloires thermiques",
+            "relevance": "direct",
+            "statement": "Rénover l'isolation d'au moins 700 000 logements par an pour éradiquer les passoires thermiques.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La proposition est explicitement présente dans le programme 2027 et correspond au claim canonique existant.",
+            "related_proposal_id": "auto-la-france-insoumise-services-publics-1635f012e6b3",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "plan d’urgence pour préparer l’été",
+            "relevance": "direct",
+            "statement": "Mettre en place un plan d'urgence pour préparer l'été et protéger la population face aux canicules.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Explicitement présent dans le texte source pour la France insoumise concernant le plan d'urgence canicule.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "remplacement de 400 000 chaudières au fioul par an",
+            "relevance": "direct",
+            "statement": "Viser le remplacement de 400 000 chaudières au fioul par an pour les faire disparaître en 2032.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "Présent dans le canonical avec la même formulation sur le remplacement des chaudières au fioul.",
+            "related_proposal_id": "auto-la-france-insoumise-ecologie-energie-25af8fe5a6a5",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "objectif d’augmentation de 75 % par an",
+            "relevance": "direct",
+            "statement": "Structurer une filière du réemploi en fixant un objectif d'augmentation de 75 % par an des déchets réemployés.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "Explicitement soutenu par la source pour structurer la filière du réemploi avec l'objectif de 75 % par an.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "formation de 250 000 salarié·es d’ici 2030",
+            "relevance": "direct",
+            "statement": "Former 250 000 salariés d'ici 2030 dans les filières de la rénovation et construction bas-carbone.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "Explicitement soutenu par la source pour la formation de 250 000 salariés d'ici 2030.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "plan d’urgence pour préparer l’été",
+            "relevance": "direct",
+            "statement": "Mettre en place un plan d'urgence pour préparer l'été et protéger la population face aux canicules.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Explicitement présent dans le texte source pour la France insoumise concernant le plan d'urgence canicule.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "objectif d’augmentation de 75 % par an",
+            "relevance": "direct",
+            "statement": "Structurer une filière du réemploi en fixant un objectif d'augmentation de 75 % par an des déchets réemployés.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "Explicitement soutenu par la source pour structurer la filière du réemploi avec l'objectif de 75 % par an.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "formation de 250 000 salarié·es d’ici 2030",
+            "relevance": "direct",
+            "statement": "Former 250 000 salariés d'ici 2030 dans les filières de la rénovation et construction bas-carbone.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "Explicitement soutenu par la source pour la formation de 250 000 salariés d'ici 2030.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "completed_at": "2026-12-17T18:37:45+00:00",
+      "created_at": "2026-12-17T18:37:03+00:00",
+      "document_types": [
+        "thematic_platform",
+        "party_platform"
+      ],
+      "done": [
+        0,
+        1
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "20e0ccc96f5654c61c4df0ebc4e66b965001d716ecfe45ce0b58d8e1622036a5",
+      "source_title": "BTP et logement - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 2,
+      "updated_at": "2026-12-17T18:37:29+00:00",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/"
+    },
     "39b6239aaaefc59c63a8ff96": {
       "canonical_confirmations": [],
       "claims": [],
@@ -25823,6 +26025,26 @@
       "updated_at": "2026-11-06T10:31:03+00:00",
       "url": "https://solutiondemocratique.fr/comparatif-candidats-programme-elections-presidentielles-france-2027/"
     },
+    "426e70c7a9d19b0abebe5d98": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-17T18:37:46+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "cba0ab8249bd18d3a09c2a8f2e0bb674abcee954e2253403eb5d986b7fa07d27",
+      "source_title": "Sécurité, présidentielle, pouvoir d’achat - Fabien Roussel, réunion publique à Échirolles.",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T18:37:46+00:00",
+      "url": "https://www.youtube.com/watch?v=58f7FHn6Ifk"
+    },
     "4283b4ac8a3cfb779d257c4c": {
       "canonical_confirmations": [],
       "claims": [],
@@ -29178,6 +29400,26 @@
       "updated_at": "2026-08-14T14:36:31+00:00",
       "url": "https://solutiondemocratique.fr/lydie-massard-programme-presidentielle2027/"
     },
+    "4fbaaf12519e8c248101086b": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-17T18:37:47+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "de73a1c21b048a6df34625f3f44eea2a5793425ad9d3ce7e4578a13b8b6ca888",
+      "source_title": "🤍 Aux immigré·es qui l'ont bâtie, Paris reconnaissante. Pour la première fois de son histoire, Paris rendra officiellement hommage, chaque 1er janvier, aux travailleuses et travai",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T18:38:03+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4v2zaylsk27"
+    },
     "5046a1f8bc2db9ef260a58aa": {
       "canonical_confirmations": [
         {
@@ -31905,6 +32147,46 @@
       "updated_at": "2026-11-18T21:34:21+00:00",
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3n2mfnm4w5227"
     },
+    "5addbc2c924ccaf5a92ce388": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "jean-luc-melenchon",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Fonder la 6 e République",
+            "relevance": "direct",
+            "statement": "Fonder la sixième République.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La source mentionne explicitement la Partie 5 - Fonder la 6e République pour Jean-Luc Mélenchon dans le cadre de 2027, ce qui confirme l'élément et constitue un doublon exact de l'entrée canonique existante.",
+            "related_proposal_id": "auto-jean-luc-melenchon-institutions-democratie-8e09285dec35",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-17T18:37:02+00:00",
+      "created_at": "2026-12-17T18:36:44+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "c34dc0c9e787323a093208a1249eb1b02c9d0efe73d03b7375814dbdfeb5e01a",
+      "source_title": "L’Avenir en commun – Table des matières - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T18:36:57+00:00",
+      "url": "https://melenchon2027.fr/programme/livre"
+    },
     "5b077e814ea4a69f93f91098": {
       "canonical_confirmations": [],
       "claims": [],
@@ -34171,6 +34453,64 @@
       "total": 1,
       "updated_at": "2026-11-11T20:20:04+00:00",
       "url": "https://parti-equinoxe.fr/le-programme-dequinoxe-pour-lelection-presidentielle/"
+    },
+    "61df494a6932bc12eba5749f": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "jean-luc-melenchon",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Fonder la 6 e République",
+            "relevance": "direct",
+            "statement": "Fonder la sixième République.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition de fonder la 6e République par Jean-Luc Mélenchon est explicitement présente dans le canon.",
+            "related_proposal_id": "auto-jean-luc-melenchon-institutions-democratie-8e09285dec35",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Planification écologique",
+            "relevance": "direct",
+            "statement": "Mettre en oeuvre une planification écologique.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La planification écologique par La France insoumise est déjà présente dans le canon.",
+            "related_proposal_id": "auto-la-france-insoumise-ecologie-energie-02d999500b95",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-17T18:36:43+00:00",
+      "created_at": "2026-12-17T18:36:29+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "c34dc0c9e787323a093208a1249eb1b02c9d0efe73d03b7375814dbdfeb5e01a",
+      "source_title": "L’Avenir en commun – Table des matières - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T18:36:36+00:00",
+      "url": "https://melenchon2027.fr/programme/livre/"
     },
     "62245e965baefed56a0813fc": {
       "canonical_confirmations": [],
@@ -43335,6 +43675,26 @@
       "total": 1,
       "updated_at": "2026-08-12T14:41:17+00:00",
       "url": "https://www.unenouvelleenergie.fr/notre-programme/"
+    },
+    "847d15c0d52317d12ea8a2b5": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-17T18:38:13+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "9d4dfb685ceb1e3299e2ecedab733275f8a594cfaed55498375e56c621280a71",
+      "source_title": "Gen Zi, l'émission des Jeunes insoumis·es. 🚀🔥✨",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T18:38:18+00:00",
+      "url": "https://www.youtube.com/watch?v=YEYxrbxC_t0"
     },
     "84a02dfa4b7bde05db981e0a": {
       "canonical_confirmations": [
@@ -83075,6 +83435,26 @@
       "updated_at": "2026-10-11T18:15:45+00:00",
       "url": "https://rassemblementnational.fr/"
     },
+    "ffc32b5e4f2409d19785beba": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-17T18:38:04+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "3ec3c4db01ff3786bb5ecb001cc78a3cdafe37dfeec888855cf2e815ed28b971",
+      "source_title": "Enfin. Le devoir conjugal, c'est fini. 💜 Votée à l'unanimité à l'Assemblée le 9 décembre, puis définitivement adoptée par le Sénat aujourd'hui, la loi portée par notre députée @m",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-17T18:38:12+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4uyh3ddgs2n"
+    },
     "ffd36af0056b4daba0bd43e0": {
       "canonical_confirmations": [],
       "claims": [],
@@ -86270,6 +86650,15 @@
       "status": "promoted",
       "url": "https://www.unenouvelleenergie.fr/notre-programme/"
     },
+    "58bfe2b3bfb9": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-17T18:37:02+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "c34dc0c9e787323a093208a1249eb1b02c9d0efe73d03b7375814dbdfeb5e01a",
+      "status": "promoted",
+      "url": "https://melenchon2027.fr/programme/livre"
+    },
     "596255cef999": {
       "chunks_done": null,
       "chunks_total": null,
@@ -87076,6 +87465,15 @@
       "source_sha256": "1eb28a14537fd7186cd6df902ba6b6b140cc6de4de1701724f76346ce9ed36b2",
       "status": "promoted",
       "url": "https://www.unenouvelleenergie.fr/notre-programme/"
+    },
+    "74b6073b0d5a": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-17T18:36:43+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "c34dc0c9e787323a093208a1249eb1b02c9d0efe73d03b7375814dbdfeb5e01a",
+      "status": "promoted",
+      "url": "https://melenchon2027.fr/programme/livre/"
     },
     "751a370a1964": {
       "chunks_done": null,
@@ -91215,6 +91613,15 @@
       "source_sha256": "fd0e28339e6e06cb8baa01a1cd613f4cad99445ee591cd42d316afee1d852ffe",
       "status": "promoted",
       "url": "https://www.karimbouamrane2027.org/"
+    },
+    "efadebc6c3c1": {
+      "chunks_done": null,
+      "chunks_total": 2,
+      "processed_at": "2026-12-17T18:37:45+00:00",
+      "reason": null,
+      "source_sha256": "20e0ccc96f5654c61c4df0ebc4e66b965001d716ecfe45ce0b58d8e1622036a5",
+      "status": "promoted",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/"
     },
     "efb53d6787d5": {
       "chunks_done": null,

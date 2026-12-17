@@ -5,7 +5,8 @@ entity_id: la-france-insoumise
 topic: ecologie-energie
 certainty: explicit
 proposal_status: current
-source_document_ids: [auto-la-france-insoumise-2026-08-12-f8c38512cd37, auto-la-france-insoumise-2026-11-07-df71c3fe8fe2]
+source_document_ids: [auto-la-france-insoumise-2026-08-12-f8c38512cd37, auto-la-france-insoumise-2026-11-07-df71c3fe8fe2,
+  auto-la-france-insoumise-2026-12-17-61df494a6932]
 source_url: https://melenchon2027.fr/programme2025/livre/chapitre12/
 source_tier: tier_1_primary_official
 first_documented_at: '2026-08-12'
@@ -14,10 +15,12 @@ verification_state: verified
 verification_method: primary_source_exact_quote_plus_independent_gemini_verifier_plus_chronology_guard
 evidence_sha256: 1aea4513cc9198ae10837e430212603417fb948d407e9ac3ded9b9e4cad513bb
 generated_by: scripts/auto_promote.py
-source_urls: ['https://melenchon2027.fr/programme2025/livre/chapitre12/', 'https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1/']
-evidence_sha256s: [1aea4513cc9198ae10837e430212603417fb948d407e9ac3ded9b9e4cad513bb, 2d2b46314c330414deb985d6b9774f1a7bd90098d655efdc7043be0775e5bba6]
-confirmation_count: 2
-last_confirmed_at: '2026-11-07'
+source_urls: ['https://melenchon2027.fr/programme2025/livre/chapitre12/', 'https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1/',
+  'https://melenchon2027.fr/programme/livre/']
+evidence_sha256s: [1aea4513cc9198ae10837e430212603417fb948d407e9ac3ded9b9e4cad513bb, 2d2b46314c330414deb985d6b9774f1a7bd90098d655efdc7043be0775e5bba6,
+  c34dc0c9e787323a093208a1249eb1b02c9d0efe73d03b7375814dbdfeb5e01a]
+confirmation_count: 3
+last_confirmed_at: '2026-12-17'
 ---
 
 # Créer un Conseil à la planification écologique

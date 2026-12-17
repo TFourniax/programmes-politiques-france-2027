@@ -1462,6 +1462,13 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "58bfe2b3bfb9": {
+      "event_url": "https://melenchon2027.fr/programme/livre",
+      "owner": "La France insoumise",
+      "processed_at": "2026-12-17T18:33:54+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "596255cef999": {
       "event_url": "https://rassemblementnational.fr/",
       "owner": "Rassemblement national",
@@ -1930,6 +1937,13 @@
       "event_url": "https://rassemblementnational.fr/",
       "owner": "Rassemblement national",
       "processed_at": "2026-10-09T07:31:52+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    "74b6073b0d5a": {
+      "event_url": "https://melenchon2027.fr/programme/livre/",
+      "owner": "La France insoumise",
+      "processed_at": "2026-12-17T18:33:54+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
@@ -2713,6 +2727,13 @@
       "processed_at": "2026-12-12T10:13:05+00:00",
       "status": "already_current"
     },
+    "a45c60d38f06": {
+      "event_url": "https://www.generationecologie.fr/2026/11/03/delphine-batho-candidate-de-lecologie-a-lelection-presidentielle-de-2027/",
+      "owner": "Génération Écologie",
+      "processed_at": "2026-12-17T18:33:56+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "a468a78fab8b": {
       "candidate_matches": [],
       "event_url": "https://upr.fr/analyses/la-selection-de-macron-parmi-les-candidats-a-la-presidentielle-2027",
@@ -3267,7 +3288,7 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-17T07:27:06+00:00",
+      "processed_at": "2026-12-17T18:33:57+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
@@ -3307,6 +3328,15 @@
       "processed_at": "2026-09-08T12:14:40+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
+    },
+    "cd4431c7b8a6": {
+      "candidate_id": "fabien-roussel",
+      "event_url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
+      "new_status": "declared_presidential",
+      "owner": "Fabien Roussel",
+      "processed_at": "2026-12-17T18:33:55+00:00",
+      "reason": "event_date_not_explicit_in_source",
+      "status": "date_unverified"
     },
     "cd634071607c": {
       "event_url": "https://rassemblementnational.fr/",
@@ -3804,6 +3834,13 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "efadebc6c3c1": {
+      "event_url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
+      "owner": "La France insoumise",
+      "processed_at": "2026-12-17T18:33:55+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "efb53d6787d5": {
       "event_url": "https://rassemblementnational.fr/",
       "owner": "Rassemblement national",
@@ -3945,6 +3982,13 @@
       "processed_at": "2026-10-16T12:35:39+00:00",
       "status": "already_current"
     },
+    "f73c8f5c1009": {
+      "event_url": "https://attalpresident.fr/actualites/gabriel-attal-primaire-poursuit-campagne",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-17T18:33:58+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "f755fa9b3c49": {
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne",
       "owner": "Gabriel Attal",
@@ -4061,7 +4105,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2026-12-17T07:27:06+00:00",
+  "last_run_at": "2026-12-17T18:33:58+00:00",
   "last_updated_count": 0,
   "version": 1
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "created_at": "2026-08-17T19:57:19.441897+00:00",
-  "updated_at": "2026-12-17T07:30:26.955693+00:00",
+  "updated_at": "2026-12-17T18:38:24.073595+00:00",
   "files": [
     {
       "path": "corpus/2027/auto/candidates/anasse-kazib/2026-08-28-38891602d9d9.md",
@@ -1534,6 +1534,21 @@
       "size": 3694
     },
     {
+      "path": "corpus/2027/auto/partys/la-france-insoumise/2026-12-17-3942fef38099.md",
+      "sha256": "073bf3f84b03ba3299cdb8d49f39199d8b366b087bfe0e58f6cfa183983619a6",
+      "size": 2755
+    },
+    {
+      "path": "corpus/2027/auto/partys/la-france-insoumise/2026-12-17-5addbc2c924c.md",
+      "sha256": "e613423e5f57f99978b053af7e7ba4910dcaa4d14fa564e8b2fb15795c148804",
+      "size": 1673
+    },
+    {
+      "path": "corpus/2027/auto/partys/la-france-insoumise/2026-12-17-61df494a6932.md",
+      "sha256": "0a86a57db23fc4740c9fd11ac767d0d9f0bd8ca64efcf43752bfd4aa70f044de",
+      "size": 1799
+    },
+    {
       "path": "corpus/2027/auto/partys/les-ecologistes/2026-08-17-9c2f01b4f3fc.md",
       "sha256": "7428e5a97fe23cdf12e989ff8d3971e9ff7e57ab52e42db197319b471f78a620",
       "size": 1735
@@ -2715,8 +2730,13 @@
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-02d999500b95.md",
-      "sha256": "113655699230bb922dc7b3dbe5c236e98532782d0f8ca9fd808244d4015e0274",
-      "size": 1620
+      "sha256": "5d8ed66eee22fd2c7308892c98b3a006172547e5af5aeba3c1ffeddb40b60775",
+      "size": 1787
+    },
+    {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-044b80c7b6ea.md",
+      "sha256": "82dfc22a5c51ff8d6b76c79fac9fbef551b65c2875c2621030b6fa5358779247",
+      "size": 1392
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-08afec3fd1a2.md",
@@ -2780,8 +2800,8 @@
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-25af8fe5a6a5.md",
-      "sha256": "c42506cde8f6c9e9dfedf8581ed6b12710a0f5a1cd7ecae2f1824f41700bef98",
-      "size": 1738
+      "sha256": "e0db910b0984150db5a798182e2f559758f52b26a6e7969a53d5d6057aa92bb8",
+      "size": 1858
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-269cbb3d40da.md",
@@ -2932,6 +2952,11 @@
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-71626f9bed9b.md",
       "sha256": "6ea8741045ce679de5a43409d0da10238578f7eda7c0ec3b9f7d2a1ab4495d9e",
       "size": 1351
+    },
+    {
+      "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-747683739f15.md",
+      "sha256": "8006a9ef61f464a0a1cc2882db8c79a0feb783ef142f837407f8951ffd98093f",
+      "size": 1357
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-76cab864126c.md",
@@ -4195,8 +4220,8 @@
     },
     {
       "path": "proposals/auto/institutions-democratie/auto-jean-luc-melenchon-institutions-democratie-8e09285dec35.md",
-      "sha256": "b0e5559186bef3b5180aae68ca42807a7040bf142cd8e4a850932f2ab2602b1b",
-      "size": 1928
+      "sha256": "5df0b9b7991dfe191bbdc76f31da073b46daf6f230afd616d36bb41dcf398959",
+      "size": 2098
     },
     {
       "path": "proposals/auto/institutions-democratie/auto-la-france-insoumise-institutions-democratie-0235d763feca.md",
@@ -5265,8 +5290,8 @@
     },
     {
       "path": "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-118e7984ccc1.md",
-      "sha256": "6c5bb5bc5c6496d1d9d8c8d404ce4d3bf7ba0da1fb5d9fc203fc7fae8e3c728f",
-      "size": 1709
+      "sha256": "753b84bc5d28f5af6eff314a2682d466f3bc100a8f1ff12933236913e00ff4ea",
+      "size": 1829
     },
     {
       "path": "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-12a75366be57.md",
@@ -5275,8 +5300,8 @@
     },
     {
       "path": "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-1635f012e6b3.md",
-      "sha256": "5d695e3b33b49050436ee3753a9e9479d4a07de3e395f6d24e736ab47ee28f97",
-      "size": 1678
+      "sha256": "455a8b46fbd0319f8b5328ac7f9374935017fa20f33e9f064c0a7f7575fc9563",
+      "size": 1798
     },
     {
       "path": "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-18d4ed0d931e.md",
@@ -5467,6 +5492,11 @@
       "path": "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-a575daf20dc3.md",
       "sha256": "29cee5baffaee721980ff362c6818069f6ff42eecd7423a2cebde575fc27f6b0",
       "size": 1318
+    },
+    {
+      "path": "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-a6da38f5de0a.md",
+      "sha256": "029c021c3a50e92bb91e5af35cbaa79ed3c7855a3cf75cd06492846dca4237d5",
+      "size": 1356
     },
     {
       "path": "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-aaa59ec4fccc.md",

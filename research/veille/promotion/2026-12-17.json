@@ -1,44 +1,53 @@
 {
   "errors": [],
-  "generated_at": "2026-12-17T07:30:10+00:00",
+  "generated_at": "2026-12-17T18:37:45+00:00",
   "historical_skipped": 0,
   "partial": 0,
   "processed": 3,
-  "promoted": 2,
-  "proposals_created": 1,
+  "promoted": 3,
+  "proposals_created": 3,
   "results": [
     {
-      "sha256": "dd5f6e562777d9aa5f187639ade141fb9aac95c836ff3b9408700a39a4b0e623",
-      "status": "not_confirmed",
-      "url": "https://www.revolutionpermanente.fr/Anasse-2027-RP-lance-un-comite-medias-pour-faire-entendre-une-candidature-ouvriere-et"
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-17-61df494a6932.md",
+      "provenance_updates": [
+        "auto-jean-luc-melenchon-institutions-democratie-8e09285dec35",
+        "auto-la-france-insoumise-ecologie-energie-02d999500b95"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "c34dc0c9e787323a093208a1249eb1b02c9d0efe73d03b7375814dbdfeb5e01a",
+      "status": "promoted",
+      "url": "https://melenchon2027.fr/programme/livre/",
+      "verified_at": "2026-12-17T18:36:43+00:00"
     },
     {
-      "chunks_total": 1,
-      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-10-29-2cee98d408e7.md",
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-17-5addbc2c924c.md",
+      "provenance_updates": [
+        "auto-jean-luc-melenchon-institutions-democratie-8e09285dec35"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "c34dc0c9e787323a093208a1249eb1b02c9d0efe73d03b7375814dbdfeb5e01a",
+      "status": "promoted",
+      "url": "https://melenchon2027.fr/programme/livre",
+      "verified_at": "2026-12-17T18:37:02+00:00"
+    },
+    {
+      "chunks_total": 2,
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-17-3942fef38099.md",
       "proposals": [
-        "proposals/auto/europe-souverainete/auto-gabriel-attal-europe-souverainete-e4ffce491703.md"
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-747683739f15.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-044b80c7b6ea.md",
+        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-a6da38f5de0a.md"
       ],
       "provenance_updates": [
-        "auto-gabriel-attal-institutions-democratie-a3303519a302"
+        "auto-la-france-insoumise-ecologie-energie-25af8fe5a6a5",
+        "auto-la-france-insoumise-services-publics-118e7984ccc1",
+        "auto-la-france-insoumise-services-publics-1635f012e6b3"
       ],
-      "sha256": "4ac98b6a793df22f443a3fd80c1120a9eac7f333e75680c64055509711f0c67a",
+      "sha256": "20e0ccc96f5654c61c4df0ebc4e66b965001d716ecfe45ce0b58d8e1622036a5",
       "status": "promoted",
       "status_updates": [],
-      "url": "https://attalpresident.fr/actualites/gabriel-attal-primaire-grand-rassemblement-risque-second-tour-rn-lfi",
-      "verified_at": "2026-12-17T07:29:58+00:00"
-    },
-    {
-      "chunks_total": 1,
-      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-10-28-5c611c88262f.md",
-      "proposals": [],
-      "provenance_updates": [
-        "auto-gabriel-attal-institutions-democratie-a3303519a302"
-      ],
-      "sha256": "3b3c1555e779b1881d0d4333288960675fc4116daa2e13f9e1550f3626402c8c",
-      "status": "promoted",
-      "status_updates": [],
-      "url": "https://attalpresident.fr/actualites/gabriel-attal-grande-primaire-rassembler-democrates-face-extremes",
-      "verified_at": "2026-12-17T07:30:10+00:00"
+      "url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
+      "verified_at": "2026-12-17T18:37:45+00:00"
     }
   ],
   "status_updates": 0
