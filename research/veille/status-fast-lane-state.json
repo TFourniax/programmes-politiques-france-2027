@@ -3299,10 +3299,10 @@
       "status": "not_applicable"
     },
     "cb0c4447dcfa": {
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='parti-equinoxe.fr', port=443): Max retries exceeded with url: /articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='parti-equinoxe.fr', port=443) at 0x7fe66afbcbf0>, 'Connection to parti-equinoxe.fr timed out. (connect timeout=30)'))",
+      "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-18T06:50:39+00:00",
+      "processed_at": "2026-12-18T14:03:26+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
@@ -4126,7 +4126,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2026-12-18T06:50:39+00:00",
+  "last_run_at": "2026-12-18T14:03:26+00:00",
   "last_updated_count": 0,
   "version": 1
 }

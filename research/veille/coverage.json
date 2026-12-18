@@ -6,18 +6,18 @@
     "actors": 68,
     "declared_or_active_candidates": 28,
     "topics": 12,
-    "current_proposals": 1711,
+    "current_proposals": 1712,
     "covered_actor_topic_cells": 183,
     "total_actor_topic_cells": 816,
     "actor_topic_coverage_ratio": 0.2243,
     "active_candidate_covered_cells": 89,
     "active_candidate_total_cells": 336,
     "active_candidate_topic_coverage_ratio": 0.2649,
-    "verified_proposals": 1679,
-    "multi_source_proposals": 170,
+    "verified_proposals": 1680,
+    "multi_source_proposals": 172,
     "latest_evidence_at": "2026-12-18",
     "certainty_counts": {
-      "explicit": 1681,
+      "explicit": 1682,
       "explicit_but_conditional": 3,
       "explicit_but_underspecified": 27
     }
@@ -823,7 +823,7 @@
       ],
       "latest_evidence_at": "2026-12-17",
       "verified_proposals": 10,
-      "multi_source_proposals": 2
+      "multi_source_proposals": 3
     },
     {
       "id": "juan-branco",
@@ -1015,7 +1015,7 @@
       ],
       "latest_evidence_at": "2026-12-17",
       "verified_proposals": 358,
-      "multi_source_proposals": 45
+      "multi_source_proposals": 46
     },
     {
       "id": "laurent-wauquiez",
@@ -1106,7 +1106,7 @@
       "type": "party",
       "status": null,
       "confidence": null,
-      "current_proposals": 122,
+      "current_proposals": 123,
       "covered_topics": [
         "defense-international",
         "ecologie-energie",
@@ -1123,8 +1123,8 @@
       ],
       "coverage_ratio": 1.0,
       "gaps": [],
-      "latest_evidence_at": "2026-12-03",
-      "verified_proposals": 122,
+      "latest_evidence_at": "2026-12-07",
+      "verified_proposals": 123,
       "multi_source_proposals": 7
     },
     {
@@ -2019,12 +2019,12 @@
     {
       "id": "ecologie-energie",
       "label": "Écologie & énergie",
-      "current_proposals": 322,
+      "current_proposals": 323,
       "actors_covered": 20,
       "actor_coverage_ratio": 0.2941,
       "latest_evidence_at": "2026-12-17",
-      "verified_proposals": 316,
-      "multi_source_proposals": 26
+      "verified_proposals": 317,
+      "multi_source_proposals": 27
     },
     {
       "id": "institutions-democratie",
@@ -2062,9 +2062,9 @@
       "current_proposals": 155,
       "actors_covered": 19,
       "actor_coverage_ratio": 0.2794,
-      "latest_evidence_at": "2026-12-11",
+      "latest_evidence_at": "2026-12-17",
       "verified_proposals": 154,
-      "multi_source_proposals": 15
+      "multi_source_proposals": 16
     },
     {
       "id": "numerique-ia",
@@ -3679,9 +3679,9 @@
           "label": "Écologie & énergie",
           "covered": true,
           "current_proposals": 2,
-          "latest_evidence_at": "2026-12-02",
+          "latest_evidence_at": "2026-12-17",
           "verified_proposals": 2,
-          "multi_source_proposals": 1
+          "multi_source_proposals": 2
         },
         {
           "id": "institutions-democratie",

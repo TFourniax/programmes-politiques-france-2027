@@ -1230,6 +1230,11 @@
       "source_url": "https://lesecologistes.fr/document/5ZhR2m5t2ZaGKqIdD1bJaD/vdef-programme-1.pdf",
       "verified_at": "2026-08-19T02:42:33+00:00"
     },
+    "4fe5ef51bd56d32a40702ac40d499e3eefb255750baec3dd4a9a2251a56a27f7": {
+      "proposal_id": "auto-les-ecologistes-ecologie-energie-4fe5ef51bd56",
+      "source_url": "https://bsky.app/profile/lesecologistes.fr/post/3n433fd7mnc2y",
+      "verified_at": "2026-12-18T14:08:06+00:00"
+    },
     "5049046a19dcb06b016569b6341e0c00a991030bb3708eeefba2c22bfb3ec00d": {
       "proposal_id": "auto-la-france-insoumise-ecologie-energie-5049046a19dc",
       "source_url": "https://melenchon2027.fr/programme2025/livre/chapitre12/",
@@ -3758,7 +3763,7 @@
   },
   "last_error_count": 0,
   "last_processed_count": 3,
-  "last_run_at": "2026-12-18T06:54:11+00:00",
+  "last_run_at": "2026-12-18T14:07:40+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -29586,6 +29591,64 @@
       "updated_at": "2026-12-09T13:02:11+00:00",
       "url": "https://bsky.app/profile/lesecologistes.fr/post/3n46ciq5tec2v"
     },
+    "4f4dc33574e95f3c53161467": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "jean-luc-melenchon",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "planification écologique nationale décidée de façon démocratique",
+            "relevance": "direct",
+            "statement": "Mettre en place une planification écologique nationale décidée de façon démocratique pour soutenir les investissements productifs.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition est explicitement soutenue par la source et constitue un doublon d'une entrée existante.",
+            "related_proposal_id": "auto-jean-luc-melenchon-ecologie-energie-5d757538ea91",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Le pôle public bancaire soutiendra les investissements",
+            "relevance": "direct",
+            "statement": "Créer un pôle public bancaire pour soutenir les investissements définis dans le cadre de la planification écologique.",
+            "topic": "economie-finances"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La proposition est explicitement soutenue par la source et constitue un doublon d'une entrée existante.",
+            "related_proposal_id": "auto-la-france-insoumise-economie-finances-c864690a5147",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-18T14:07:40+00:00",
+      "created_at": "2026-12-18T14:07:23+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "7afef11b03ff16eb24a428d2a19b961cf805deb8be7d85c0d078a94b7c9e8092",
+      "source_title": "Découvrir le programme - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-18T14:07:35+00:00",
+      "url": "https://melenchon2027.fr/programme/decouvrir/"
+    },
     "4f5c7c4e01989db9b930a627": {
       "canonical_confirmations": [],
       "claims": [],
@@ -30380,6 +30443,389 @@
       "total": 1,
       "updated_at": "2026-09-30T23:10:10+00:00",
       "url": "https://rassemblementnational.fr/"
+    },
+    "5218582e3d282a81585c6b7d": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "jean-luc-melenchon",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "passage planifié au 100 % renouvelables en 2060",
+            "relevance": "direct",
+            "statement": "Passer planifié au 100 % renouvelables en 2060.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le passage planifié au 100 pour cent renouvelables en 2060 pour jean-luc-melenchon est explicitement soutenu par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "atteindre l’objectif de 700 000 rénovations par an",
+            "relevance": "direct",
+            "statement": "Atteindre l'objectif de 700 000 rénovations thermiques par an.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "L'objectif de 700 000 rénovations thermiques par an pour la-france-insoumise est explicitement soutenu par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "création d’un Commissariat à l’égalité doté d’un observatoire des discriminations",
+            "relevance": "direct",
+            "statement": "Créer un Commissariat à l'égalité doté d'un observatoire des discriminations.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "La création d'un Commissariat à l'égalité doté d'un observatoire pour la-france-insoumise est explicitement soutenue par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "congé d’accueil de l’enfant identique et obligatoire pour les deux parents, d’une durée de 20 semaines",
+            "relevance": "direct",
+            "statement": "Remplacer les congés paternité et maternité actuels par un congé d'accueil de l'enfant de 20 semaines par parent.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "Le remplacement des congés paternité et maternité par un congé d'accueil de l'enfant de 20 semaines est explicitement soutenu par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "abrogeant les dernières lois sur l’asile et l’immigration, la circulaire Retailleau",
+            "relevance": "direct",
+            "statement": "Abroger les dernières lois sur l'asile et l'immigration ainsi que la circulaire Retailleau.",
+            "topic": "immigration-integration"
+          },
+          "verdict": {
+            "index": 4,
+            "reason": "L'abrogation des dernières lois sur l'asile et l'immigration et de la circulaire Retailleau est explicitement soutenue par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous augmenterons le SMIC à 1700 euros net",
+            "relevance": "direct",
+            "statement": "Augmenter le SMIC à 1700 euros net.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Augmentation explicite du SMIC à 1700 euros net, remplaçant la proposition précédente à 1600 euros.",
+            "related_proposal_id": "auto-la-france-insoumise-pouvoir-achat-travail-46bea54d9d0b",
+            "relation": "SUPERSEDES",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "revenir à la retraite à 60 ans avec 40 annuités",
+            "relevance": "direct",
+            "statement": "Revenir à la retraite à 60 ans avec 40 annuités en abrogeant la réforme Borne.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "Explicitement soutenu par la source pour le retour à la retraite à 60 ans avec 40 annuités.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "l’instauration du référendum d’initiative citoyenne, y compris révocatoire",
+            "relevance": "direct",
+            "statement": "Instaurer le référendum d'initiative citoyenne y compris révocatoire.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "Présent à l'identique dans le canonique actuel concernant le RIC révocatoire.",
+            "related_proposal_id": "auto-la-france-insoumise-institutions-democratie-1c86ced635bf",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "légaliserons et encadrerons la consommation, la production et la vente de cannabis",
+            "relevance": "direct",
+            "statement": "Légaliser et encadrer la consommation la production et la vente de cannabis.",
+            "topic": "securite-justice"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "Explicitement soutenu dans la source concernant la légalisation du cannabis.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous ouvrirons le droit de vote à 16 ans.",
+            "relevance": "direct",
+            "statement": "Ouvrir le droit de vote à 16 ans.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 4,
+            "reason": "Présent à l'identique dans le canonique actuel concernant le droit de vote à 16 ans.",
+            "related_proposal_id": "auto-la-france-insoumise-institutions-democratie-0235d763feca",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "le retour et le renforcement de l’ISF transformé en ISF climatique",
+            "relevance": "direct",
+            "statement": "Rétablir et renforcer l'ISF transformé en ISF climatique.",
+            "topic": "fiscalite-redistribution"
+          },
+          "verdict": {
+            "index": 5,
+            "reason": "Déjà présent dans le canonique actuel pour le retour et le renforcement de l'ISF climatique.",
+            "related_proposal_id": "auto-la-france-insoumise-fiscalite-redistribution-65d53a04127f",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "la proportionnelle aux élections législatives",
+            "relevance": "direct",
+            "statement": "Instaurer la proportionnelle aux élections législatives.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 6,
+            "reason": "Présent dans le canonique actuel sur la proportionnelle aux législatives.",
+            "related_proposal_id": "auto-la-france-insoumise-institutions-democratie-2c414f161928",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "jean-luc-melenchon",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "passage planifié au 100 % renouvelables en 2060",
+            "relevance": "direct",
+            "statement": "Passer planifié au 100 % renouvelables en 2060.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le passage planifié au 100 pour cent renouvelables en 2060 pour jean-luc-melenchon est explicitement soutenu par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "atteindre l’objectif de 700 000 rénovations par an",
+            "relevance": "direct",
+            "statement": "Atteindre l'objectif de 700 000 rénovations thermiques par an.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "L'objectif de 700 000 rénovations thermiques par an pour la-france-insoumise est explicitement soutenu par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "création d’un Commissariat à l’égalité doté d’un observatoire des discriminations",
+            "relevance": "direct",
+            "statement": "Créer un Commissariat à l'égalité doté d'un observatoire des discriminations.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "La création d'un Commissariat à l'égalité doté d'un observatoire pour la-france-insoumise est explicitement soutenue par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "congé d’accueil de l’enfant identique et obligatoire pour les deux parents, d’une durée de 20 semaines",
+            "relevance": "direct",
+            "statement": "Remplacer les congés paternité et maternité actuels par un congé d'accueil de l'enfant de 20 semaines par parent.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "Le remplacement des congés paternité et maternité par un congé d'accueil de l'enfant de 20 semaines est explicitement soutenu par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "abrogeant les dernières lois sur l’asile et l’immigration, la circulaire Retailleau",
+            "relevance": "direct",
+            "statement": "Abroger les dernières lois sur l'asile et l'immigration ainsi que la circulaire Retailleau.",
+            "topic": "immigration-integration"
+          },
+          "verdict": {
+            "index": 4,
+            "reason": "L'abrogation des dernières lois sur l'asile et l'immigration et de la circulaire Retailleau est explicitement soutenue par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous augmenterons le SMIC à 1700 euros net",
+            "relevance": "direct",
+            "statement": "Augmenter le SMIC à 1700 euros net.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Augmentation explicite du SMIC à 1700 euros net, remplaçant la proposition précédente à 1600 euros.",
+            "related_proposal_id": "auto-la-france-insoumise-pouvoir-achat-travail-46bea54d9d0b",
+            "relation": "SUPERSEDES",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "revenir à la retraite à 60 ans avec 40 annuités",
+            "relevance": "direct",
+            "statement": "Revenir à la retraite à 60 ans avec 40 annuités en abrogeant la réforme Borne.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "Explicitement soutenu par la source pour le retour à la retraite à 60 ans avec 40 annuités.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "légaliserons et encadrerons la consommation, la production et la vente de cannabis",
+            "relevance": "direct",
+            "statement": "Légaliser et encadrer la consommation la production et la vente de cannabis.",
+            "topic": "securite-justice"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "Explicitement soutenu dans la source concernant la légalisation du cannabis.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "created_at": "2026-12-18T14:06:32+00:00",
+      "document_types": [
+        "campaign_website_page",
+        "policy_proposal"
+      ],
+      "done": [
+        0,
+        1
+      ],
+      "published_candidates": [],
+      "sha256": "1ac15cd9483c818483154f5bb570a0dedbf0ed76e1c09edc3e815d79b90b911e",
+      "source_title": "Les accords de coalition - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 4,
+      "updated_at": "2026-12-18T14:07:17+00:00",
+      "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
     },
     "522dd63a67298aa6acafdc43": {
       "canonical_confirmations": [
@@ -47410,6 +47856,26 @@
       "updated_at": "2026-10-15T17:54:04+00:00",
       "url": "https://npa-revolutionnaires.org/articles/communique-presidentielle-2027-selma-labib-une-candidature-ouvriere-et-revolutionnaire-soutenue-par-gael-quirante"
     },
+    "8f39c81a590578eda61acc6a": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-18T14:08:20+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "a9e3695ad97b76aae2eac7bba6ff774ec09d645e413da25a25124fe05c1f19cb",
+      "source_title": "🇪🇸 Pourquoi SANCHEZ et PSOE ont PERDU face à la droite et l'extrême droite de VOX ?? - Interrègne",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-18T14:08:25+00:00",
+      "url": "https://www.youtube.com/watch?v=ebT0Cu8TIqA"
+    },
     "8f762123cb7f0857c262d2fa": {
       "canonical_confirmations": [],
       "claims": [],
@@ -51244,6 +51710,26 @@
       "total": 1,
       "updated_at": "2026-08-25T19:57:41+00:00",
       "url": "https://www.youtube.com/shorts/I17JDK-quMM"
+    },
+    "9e066948d21516c1a685e0cb": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-18T14:07:41+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "07112066121d1e9d24b54d667bd6441bd6a048f6f0625c14928f4b75ef4443e0",
+      "source_title": "« Notre projet sur l’immigration ! » : Florian Philippot candidat en 2027",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-18T14:07:48+00:00",
+      "url": "https://www.youtube.com/watch?v=wYf79qfD0w4"
     },
     "9e5caf1cafc9f9ad71221841": {
       "canonical_confirmations": [],
@@ -76109,6 +76595,65 @@
       "updated_at": "2026-10-17T05:45:08+00:00",
       "url": "https://upr.fr/actualites/apres-villiers-cest-charles-gave-qui-feint-dignorer-ma-candidature"
     },
+    "e536e8a9bf27733261b0184a": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "les-ecologistes",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "rendre accessibles 1 million de voitures électriques aux ménages modestes",
+            "relevance": "party_platform",
+            "statement": "Création d'un parc de véhicules automobiles à loyer modéré pour rendre accessibles 1 million de voitures électriques aux ménages modestes.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition est explicitement soutenue par le texte source qui détaille l'action de la députée Christine Arrighi pour rendre accessibles 1 million de voitures électriques aux ménages modestes via des automobiles à loyer modéré, et elle ne figure pas dans le corpus canonique actuel.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "les-ecologistes",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "rendre accessibles 1 million de voitures électriques aux ménages modestes",
+            "relevance": "party_platform",
+            "statement": "Création d'un parc de véhicules automobiles à loyer modéré pour rendre accessibles 1 million de voitures électriques aux ménages modestes.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition est explicitement soutenue par le texte source qui détaille l'action de la députée Christine Arrighi pour rendre accessibles 1 million de voitures électriques aux ménages modestes via des automobiles à loyer modéré, et elle ne figure pas dans le corpus canonique actuel.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "completed_at": "2026-12-18T14:08:06+00:00",
+      "created_at": "2026-12-18T14:07:49+00:00",
+      "document_types": [
+        "policy_proposal"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "7e5c45649afccf54d961ef7d4e9db2b0514d2a95b11bc509e256939ae57a90b0",
+      "source_title": "« Après le parc HLM, donnons-nous l'ambition d'un parc ALM : des automobiles à loyer modéré. » 🚗⚡ Juste avant le gong de minuit, notre députée Christine Arrighi a pu présenter sa",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-18T14:08:06+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n433fd7mnc2y"
+    },
     "e549f92f8107be03bf12962c": {
       "canonical_confirmations": [
         {
@@ -77920,7 +78465,7 @@
         }
       ],
       "claims": [],
-      "completed_at": "2026-12-02T04:45:52+00:00",
+      "completed_at": "2026-12-18T14:07:23+00:00",
       "created_at": "2026-12-02T04:45:41+00:00",
       "document_types": [
         "campaign_website_page"
@@ -77935,7 +78480,7 @@
       "statuses": [],
       "text_truncated": false,
       "total": 1,
-      "updated_at": "2026-12-02T04:45:46+00:00",
+      "updated_at": "2026-12-18T14:07:18+00:00",
       "url": "https://melenchon2027.fr/programme/livre"
     },
     "ebdf9e3b3ba73235730df593": {
@@ -80801,6 +81346,26 @@
       "total": 1,
       "updated_at": "2026-08-14T08:33:38+00:00",
       "url": "https://solutiondemocratique.fr/jean-luc-melenchon-programme-presidentielle2027/"
+    },
+    "f503cfa3a591f6349109ded9": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-18T14:08:10+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "1734a65f3616cc654a88060f61319ccfb3f7624ffeb293ac378496a471239cb3",
+      "source_title": "Du Barça aux défenses gratuites | Juan Branco",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-18T14:08:19+00:00",
+      "url": "https://www.youtube.com/shorts/664-gQrf7ro"
     },
     "f5439372e7022bc304b77d84": {
       "canonical_confirmations": [
@@ -85110,6 +85675,15 @@
       "source_sha256": "faf6db56d6e0376dcb374752ae098e5f42970863acc5cc75886f7e4825856562",
       "status": "not_confirmed",
       "url": "https://www.revolutionpermanente.fr/"
+    },
+    "1d95622e86d8": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-18T14:07:40+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "7afef11b03ff16eb24a428d2a19b961cf805deb8be7d85c0d078a94b7c9e8092",
+      "status": "promoted",
+      "url": "https://melenchon2027.fr/programme/decouvrir/"
     },
     "1da1127e4b4a": {
       "chunks_done": null,
@@ -89692,6 +90266,15 @@
       "status": "promoted",
       "url": "https://attalpresident.fr/actualites/revalorisation-des-retraites-gabriel-attal-appelle-a-rompre-avec-la-gerontocratie-du-systeme-actuel"
     },
+    "a41ce3e7887d": {
+      "chunks_done": 2,
+      "chunks_total": 4,
+      "processed_at": "2026-12-18T14:07:17+00:00",
+      "reason": null,
+      "source_sha256": "1ac15cd9483c818483154f5bb570a0dedbf0ed76e1c09edc3e815d79b90b911e",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+    },
     "a45c60d38f06": {
       "chunks_done": null,
       "chunks_total": 1,
@@ -89772,6 +90355,15 @@
       "source_sha256": "9b7a25659489f0a69a15bb5dadaf7eb00e19e7bfb20f3b96109eff7ce7f87602",
       "status": "promoted",
       "url": "https://solutiondemocratique.fr/david-lisnard-programme-2027/"
+    },
+    "a724a4041468": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-18T14:07:23+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "56790e7d43fb4715d07b08dda5fc36227ad91f94205ccd236dfdc07afb8ba3bb",
+      "status": "promoted",
+      "url": "https://melenchon2027.fr/programme/"
     },
     "a76b500989b7": {
       "chunks_done": null,

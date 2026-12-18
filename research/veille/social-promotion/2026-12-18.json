@@ -1,31 +1,38 @@
 {
   "errors": [],
-  "generated_at": "2026-12-18T06:54:20+00:00",
+  "generated_at": "2026-12-18T14:08:26+00:00",
   "partial": 0,
   "processed": 4,
-  "promoted": 0,
-  "proposals_created": 0,
+  "promoted": 1,
+  "proposals_created": 1,
   "provenance_updates": 0,
   "results": [
     {
-      "sha256": "3d687181d19e347951483fe08d35ea544f442bfe328e5af7a97407158fa44c8f",
+      "sha256": "07112066121d1e9d24b54d667bd6441bd6a048f6f0625c14928f4b75ef4443e0",
       "status": "not_confirmed",
-      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n4niygt4fk2t"
+      "url": "https://www.youtube.com/watch?v=wYf79qfD0w4"
     },
     {
-      "sha256": "35da64241ecccc8b2006ee306e822efb9b0c75473020b77839a9a8d42a5973f9",
-      "status": "not_confirmed",
-      "url": "https://www.youtube.com/watch?v=ck61RCO-sY0"
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/partys/les-ecologistes/2026-12-07-e536e8a9bf27.md",
+      "proposals": [
+        "proposals/auto/ecologie-energie/auto-les-ecologistes-ecologie-energie-4fe5ef51bd56.md"
+      ],
+      "sha256": "7e5c45649afccf54d961ef7d4e9db2b0514d2a95b11bc509e256939ae57a90b0",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n433fd7mnc2y",
+      "verified_at": "2026-12-18T14:08:06+00:00"
     },
     {
-      "sha256": "8a5a6285300b967de163dc1508158cf61df9add0078eb4932d51bcbbce8a60ea",
+      "sha256": "1734a65f3616cc654a88060f61319ccfb3f7624ffeb293ac378496a471239cb3",
       "status": "not_confirmed",
-      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n4k2tmexmc2g"
+      "url": "https://www.youtube.com/shorts/664-gQrf7ro"
     },
     {
-      "sha256": "f9519156414436b0c9d3f3df0e155fa6c05fdee9ec5437e5fcc2094d150e7732",
+      "sha256": "a9e3695ad97b76aae2eac7bba6ff774ec09d645e413da25a25124fe05c1f19cb",
       "status": "not_confirmed",
-      "url": "https://www.youtube.com/shorts/PyZbvN3Olao"
+      "url": "https://www.youtube.com/watch?v=ebT0Cu8TIqA"
     }
   ],
   "status_updates": 0

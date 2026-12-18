@@ -1,0 +1,44 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-18T14:07:40+00:00",
+  "historical_skipped": 0,
+  "partial": 1,
+  "processed": 3,
+  "promoted": 2,
+  "proposals_created": 0,
+  "results": [
+    {
+      "chunks_done": 2,
+      "chunks_remaining": 2,
+      "chunks_total": 4,
+      "sha256": "1ac15cd9483c818483154f5bb570a0dedbf0ed76e1c09edc3e815d79b90b911e",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+    },
+    {
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-17-eb928fdbf7ba.md",
+      "provenance_updates": [
+        "auto-jean-luc-melenchon-ecologie-energie-86b4527633fe",
+        "auto-jean-luc-melenchon-institutions-democratie-8e09285dec35"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "56790e7d43fb4715d07b08dda5fc36227ad91f94205ccd236dfdc07afb8ba3bb",
+      "status": "promoted",
+      "url": "https://melenchon2027.fr/programme/livre",
+      "verified_at": "2026-12-18T14:07:23+00:00"
+    },
+    {
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-17-4f4dc33574e9.md",
+      "provenance_updates": [
+        "auto-jean-luc-melenchon-ecologie-energie-5d757538ea91",
+        "auto-la-france-insoumise-economie-finances-c864690a5147"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "7afef11b03ff16eb24a428d2a19b961cf805deb8be7d85c0d078a94b7c9e8092",
+      "status": "promoted",
+      "url": "https://melenchon2027.fr/programme/decouvrir/",
+      "verified_at": "2026-12-18T14:07:40+00:00"
+    }
+  ],
+  "status_updates": 0
+}

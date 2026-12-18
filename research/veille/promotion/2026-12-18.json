@@ -1,50 +1,44 @@
 {
   "errors": [],
-  "generated_at": "2026-12-18T06:54:11+00:00",
+  "generated_at": "2026-12-18T14:07:40+00:00",
   "historical_skipped": 0,
-  "partial": 0,
+  "partial": 1,
   "processed": 3,
   "promoted": 2,
-  "proposals_created": 1,
+  "proposals_created": 0,
   "results": [
     {
-      "sha256": "8b28d7d33c327812dd0d8eb31b819d4495ed69fb47d4fde3fbc73dc6bb63f3e5",
-      "status": "not_confirmed",
-      "url": "https://melenchon2027.fr/programme/plan-investissement-productif/"
+      "chunks_done": 2,
+      "chunks_remaining": 2,
+      "chunks_total": 4,
+      "sha256": "1ac15cd9483c818483154f5bb570a0dedbf0ed76e1c09edc3e815d79b90b911e",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
     },
     {
-      "chunks_total": 1,
-      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-18-15681df191c5.md",
-      "proposals": [],
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-17-eb928fdbf7ba.md",
       "provenance_updates": [
-        "auto-gabriel-attal-retraites-5213be62bb01",
-        "auto-gabriel-attal-retraites-57839af08199",
-        "auto-gabriel-attal-retraites-96c306f4d208",
-        "auto-gabriel-attal-retraites-e6d298040aef"
+        "auto-jean-luc-melenchon-ecologie-energie-86b4527633fe",
+        "auto-jean-luc-melenchon-institutions-democratie-8e09285dec35"
       ],
-      "sha256": "381a5eabaadaba7af63aba8b9a6ac33c877432d0f7a8766fb3d58840f4a2f7ed",
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "56790e7d43fb4715d07b08dda5fc36227ad91f94205ccd236dfdc07afb8ba3bb",
       "status": "promoted",
-      "status_updates": [],
-      "url": "https://attalpresident.fr/programme/vies-meilleures/une-retraite-garantie-pour-tous",
-      "verified_at": "2026-12-18T06:54:01+00:00"
+      "url": "https://melenchon2027.fr/programme/livre",
+      "verified_at": "2026-12-18T14:07:23+00:00"
     },
     {
-      "chunks_total": 1,
-      "document": "corpus/2027/auto/partys/generation-ecologie/2026-11-03-7ee275a9166e.md",
-      "proposals": [
-        "proposals/auto/ecologie-energie/auto-delphine-batho-ecologie-energie-ea4f66b780bc.md"
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-17-4f4dc33574e9.md",
+      "provenance_updates": [
+        "auto-jean-luc-melenchon-ecologie-energie-5d757538ea91",
+        "auto-la-france-insoumise-economie-finances-c864690a5147"
       ],
-      "sha256": "c865aa67e970c21e52e0ba44d4fcf88f3c3655025faa522395b34ff9899911d6",
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "7afef11b03ff16eb24a428d2a19b961cf805deb8be7d85c0d078a94b7c9e8092",
       "status": "promoted",
-      "status_updates": [
-        {
-          "candidate_id": "delphine-batho",
-          "new_status": "declared_presidential"
-        }
-      ],
-      "url": "https://www.generationecologie.fr/2026/11/03/delphine-batho-candidate-de-lecologie-a-lelection-presidentielle-de-2027/",
-      "verified_at": "2026-12-18T06:54:08+00:00"
+      "url": "https://melenchon2027.fr/programme/decouvrir/",
+      "verified_at": "2026-12-18T14:07:40+00:00"
     }
   ],
-  "status_updates": 1
+  "status_updates": 0
 }
