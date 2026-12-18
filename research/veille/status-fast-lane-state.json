@@ -1555,6 +1555,13 @@
       "processed_at": "2026-10-09T07:31:51+00:00",
       "status": "already_current"
     },
+    "5cb6d85fd077": {
+      "event_url": "https://melenchon2027.fr/programme/plan-investissement-productif/",
+      "owner": "La France insoumise",
+      "processed_at": "2026-12-18T06:50:09+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "5d5ef25bff1c": {
       "event_url": "https://rassemblementnational.fr/",
       "owner": "Rassemblement national",
@@ -3292,10 +3299,10 @@
       "status": "not_applicable"
     },
     "cb0c4447dcfa": {
-      "error": "ValueError: HTTP 404",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='parti-equinoxe.fr', port=443): Max retries exceeded with url: /articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='parti-equinoxe.fr', port=443) at 0x7fe66afbcbf0>, 'Connection to parti-equinoxe.fr timed out. (connect timeout=30)'))",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-17T23:02:40+00:00",
+      "processed_at": "2026-12-18T06:50:39+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
@@ -3653,6 +3660,13 @@
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne",
       "owner": "Gabriel Attal",
       "processed_at": "2026-09-17T12:41:03+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    "e04e1a4a96aa": {
+      "event_url": "https://attalpresident.fr/programme/vies-meilleures/une-retraite-garantie-pour-tous",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-18T06:50:09+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
@@ -4112,7 +4126,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2026-12-17T23:02:41+00:00",
+  "last_run_at": "2026-12-18T06:50:39+00:00",
   "last_updated_count": 0,
   "version": 1
 }

@@ -86,16 +86,25 @@
       "status_confidence": "high"
     },
     {
-      "current_status": "party_designated",
+      "current_status": "declared_presidential",
       "declared_at": "2025-11-27",
       "id": "delphine-batho",
       "name": "Delphine Batho",
       "official_candidate": false,
       "primary_party_id": "generation-ecologie",
       "source_tier": "tier_1_primary_official",
-      "source_url": "https://www.generationecologie.fr/publication/investiture-de-delphine-batho-a-lelection-presidentielle/",
-      "status_as_of": "2026-08-10",
-      "status_confidence": "high"
+      "source_url": "https://www.generationecologie.fr/2026/11/03/delphine-batho-candidate-de-lecologie-a-lelection-presidentielle-de-2027/",
+      "status_as_of": "2026-11-03",
+      "status_confidence": "high",
+      "status_history": [
+        {
+          "source_tier": "tier_1_primary_official",
+          "source_url": "https://www.generationecologie.fr/publication/investiture-de-delphine-batho-a-lelection-presidentielle/",
+          "status": "party_designated",
+          "status_as_of": "2026-08-10",
+          "superseded_at": "2026-11-03"
+        }
+      ]
     },
     {
       "current_status": "declared_primary",
@@ -657,5 +666,5 @@
       "official_website": "https://www.lafrancehumaineetforte.fr/"
     }
   ],
-  "snapshot_date": "2026-11-14"
+  "snapshot_date": "2026-12-18"
 }

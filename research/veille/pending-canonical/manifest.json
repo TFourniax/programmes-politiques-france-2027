@@ -1,7 +1,7 @@
 {
   "version": 1,
   "created_at": "2026-08-17T19:57:19.441897+00:00",
-  "updated_at": "2026-12-17T23:07:32.314818+00:00",
+  "updated_at": "2026-12-18T06:54:23.633201+00:00",
   "files": [
     {
       "path": "corpus/2027/auto/candidates/anasse-kazib/2026-08-28-38891602d9d9.md",
@@ -1044,6 +1044,11 @@
       "size": 2036
     },
     {
+      "path": "corpus/2027/auto/candidates/gabriel-attal/2026-12-18-15681df191c5.md",
+      "sha256": "b2133fc0d29a90984c3d73c44bcc21883dbcb24b50ddf33f39858fdbbaa95166",
+      "size": 2589
+    },
+    {
       "path": "corpus/2027/auto/candidates/jean-luc-melenchon/2026-09-18-a1a666a8c110.md",
       "sha256": "99f12b6306b3eb9f82656ab72619f2e05a9b7b4048172fc10120f2b1a06bc179",
       "size": 1790
@@ -1227,6 +1232,11 @@
       "path": "corpus/2027/auto/partys/generation-ecologie/2026-06-07-8b101fa96a72.md",
       "sha256": "5fc30acb50d945afb015a60cdf0ded8e70bc65a41a90e743b263bb2bf12aa301",
       "size": 1608
+    },
+    {
+      "path": "corpus/2027/auto/partys/generation-ecologie/2026-11-03-7ee275a9166e.md",
+      "sha256": "92cac207d89ed9370cfacff64c895b83286e411f47aa837f7c6a8ad78ce29aa0",
+      "size": 1949
     },
     {
       "path": "corpus/2027/auto/partys/la-france-insoumise/2026-09-20-4c4b7f46bf81.md",
@@ -2650,8 +2660,13 @@
     },
     {
       "path": "data/entities.json",
-      "sha256": "e70abcfb44414b1a9664abaca565d1c46c6d3b6a2ab41970c9e28ccb0b700005",
-      "size": 26172
+      "sha256": "9a5864abef63c53fec9ef0bb1c59e45ab3b03dcb320f254ed7d20764d4edb3f2",
+      "size": 26550
+    },
+    {
+      "path": "proposals/auto/ecologie-energie/auto-delphine-batho-ecologie-energie-ea4f66b780bc.md",
+      "sha256": "727962c7a8b8634ef13945d1be864185a50865a02e4862aa1f545cdc9655bd51",
+      "size": 1460
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-equinoxe-ecologie-energie-6752e0b08a61.md",
@@ -4835,18 +4850,18 @@
     },
     {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-5213be62bb01.md",
-      "sha256": "32c442872a40ccea7d238f332e4fbb8cc479de7b3674b6c43655e224144fe62c",
-      "size": 2403
+      "sha256": "d250a7fe837497f9e7b7984c000b86d6f4d53046b4baab2ea98ea8b19d687406",
+      "size": 2513
     },
     {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-57839af08199.md",
-      "sha256": "66b3730f36c7474863b4f76d1a94f87513de793ae89527c6478a0047fdbea0fe",
-      "size": 3082
+      "sha256": "6e8a971ebd9b040c09afdc1cbf386738c472b74cb11fb638f190e47a41083c7c",
+      "size": 3192
     },
     {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-96c306f4d208.md",
-      "sha256": "fc48d79a8c066b8243ebe96964e527b3534e5314de924ce121eb439fd979976d",
-      "size": 2204
+      "sha256": "6f30058ab1764a8fad2ff0925b2101052b9982eb13adde09ebb200bf71759344",
+      "size": 2316
     },
     {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-e0e32a97965c.md",
@@ -4855,8 +4870,8 @@
     },
     {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-e6d298040aef.md",
-      "sha256": "19a3e0ee8900060a336ebc92d7be9773b1d2933915c06998484170cb3115d95a",
-      "size": 1723
+      "sha256": "bbba1c11f5f9427c2141d4a44fa2af37ab36c14e269eae867f770ecbe1cc6d7b",
+      "size": 1835
     },
     {
       "path": "proposals/auto/retraites/auto-la-france-insoumise-retraites-072a5c2fa1c0.md",
@@ -5920,8 +5935,8 @@
     },
     {
       "path": "registries/candidates.yaml",
-      "sha256": "0e68eddb393eb81b071dcdb3b08d74ee5ca96982bd48e259c69ae6179dd880b2",
-      "size": 17404
+      "sha256": "06a93c7e79f049807d5eb1bd50ca2e41bf6672f26a970825486378942289ee99",
+      "size": 17647
     }
   ],
   "deleted_files": []

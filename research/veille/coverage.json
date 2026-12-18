@@ -1,23 +1,23 @@
 {
   "version": 2,
-  "snapshot_date": "2026-11-14",
+  "snapshot_date": "2026-12-18",
   "scope": "current_canonical_proposals",
   "summary": {
     "actors": 68,
     "declared_or_active_candidates": 28,
     "topics": 12,
-    "current_proposals": 1710,
-    "covered_actor_topic_cells": 182,
+    "current_proposals": 1711,
+    "covered_actor_topic_cells": 183,
     "total_actor_topic_cells": 816,
-    "actor_topic_coverage_ratio": 0.223,
-    "active_candidate_covered_cells": 88,
+    "actor_topic_coverage_ratio": 0.2243,
+    "active_candidate_covered_cells": 89,
     "active_candidate_total_cells": 336,
-    "active_candidate_topic_coverage_ratio": 0.2619,
-    "verified_proposals": 1678,
+    "active_candidate_topic_coverage_ratio": 0.2649,
+    "verified_proposals": 1679,
     "multi_source_proposals": 170,
-    "latest_evidence_at": "2026-12-17",
+    "latest_evidence_at": "2026-12-18",
     "certainty_counts": {
-      "explicit": 1680,
+      "explicit": 1681,
       "explicit_but_conditional": 3,
       "explicit_but_underspecified": 27
     }
@@ -445,13 +445,14 @@
       "id": "delphine-batho",
       "name": "Delphine Batho",
       "type": "candidate",
-      "status": "party_designated",
+      "status": "declared_presidential",
       "confidence": "high",
-      "current_proposals": 1,
+      "current_proposals": 2,
       "covered_topics": [
+        "ecologie-energie",
         "securite-justice"
       ],
-      "coverage_ratio": 0.0833,
+      "coverage_ratio": 0.1667,
       "gaps": [
         "pouvoir-achat-travail",
         "retraites",
@@ -459,14 +460,13 @@
         "immigration-integration",
         "europe-souverainete",
         "defense-international",
-        "ecologie-energie",
         "institutions-democratie",
         "services-publics",
         "economie-finances",
         "numerique-ia"
       ],
-      "latest_evidence_at": "2026-06-07",
-      "verified_proposals": 1,
+      "latest_evidence_at": "2026-11-03",
+      "verified_proposals": 2,
       "multi_source_proposals": 1
     },
     {
@@ -685,7 +685,7 @@
         "defense-international",
         "numerique-ia"
       ],
-      "latest_evidence_at": "2026-12-15",
+      "latest_evidence_at": "2026-12-18",
       "verified_proposals": 55,
       "multi_source_proposals": 19
     },
@@ -1972,7 +1972,7 @@
       "current_proposals": 29,
       "actors_covered": 14,
       "actor_coverage_ratio": 0.2059,
-      "latest_evidence_at": "2026-12-12",
+      "latest_evidence_at": "2026-12-18",
       "verified_proposals": 27,
       "multi_source_proposals": 9
     },
@@ -2019,11 +2019,11 @@
     {
       "id": "ecologie-energie",
       "label": "Écologie & énergie",
-      "current_proposals": 321,
-      "actors_covered": 19,
-      "actor_coverage_ratio": 0.2794,
+      "current_proposals": 322,
+      "actors_covered": 20,
+      "actor_coverage_ratio": 0.2941,
       "latest_evidence_at": "2026-12-17",
-      "verified_proposals": 315,
+      "verified_proposals": 316,
       "multi_source_proposals": 26
     },
     {
@@ -2907,10 +2907,10 @@
     {
       "id": "delphine-batho",
       "name": "Delphine Batho",
-      "status": "party_designated",
-      "coverage_ratio": 0.0833,
-      "current_proposals": 1,
-      "latest_evidence_at": "2026-06-07",
+      "status": "declared_presidential",
+      "coverage_ratio": 0.1667,
+      "current_proposals": 2,
+      "latest_evidence_at": "2026-11-03",
       "topics": [
         {
           "id": "pouvoir-achat-travail",
@@ -2969,10 +2969,10 @@
         {
           "id": "ecologie-energie",
           "label": "Écologie & énergie",
-          "covered": false,
-          "current_proposals": 0,
-          "latest_evidence_at": null,
-          "verified_proposals": 0,
+          "covered": true,
+          "current_proposals": 1,
+          "latest_evidence_at": "2026-11-03",
+          "verified_proposals": 1,
           "multi_source_proposals": 0
         },
         {
@@ -3500,7 +3500,7 @@
       "status": "declared_presidential",
       "coverage_ratio": 0.8333,
       "current_proposals": 55,
-      "latest_evidence_at": "2026-12-15",
+      "latest_evidence_at": "2026-12-18",
       "topics": [
         {
           "id": "pouvoir-achat-travail",
@@ -3516,7 +3516,7 @@
           "label": "Retraites",
           "covered": true,
           "current_proposals": 5,
-          "latest_evidence_at": "2026-12-12",
+          "latest_evidence_at": "2026-12-18",
           "verified_proposals": 5,
           "multi_source_proposals": 4
         },
@@ -5605,27 +5605,6 @@
       ]
     },
     {
-      "id": "delphine-batho",
-      "name": "Delphine Batho",
-      "status": "party_designated",
-      "coverage_ratio": 0.0833,
-      "current_proposals": 1,
-      "latest_evidence_at": "2026-06-07",
-      "gaps": [
-        "pouvoir-achat-travail",
-        "retraites",
-        "fiscalite-redistribution",
-        "immigration-integration",
-        "europe-souverainete",
-        "defense-international",
-        "ecologie-energie",
-        "institutions-democratie",
-        "services-publics",
-        "economie-finances",
-        "numerique-ia"
-      ]
-    },
-    {
       "id": "edouard-philippe",
       "name": "Édouard Philippe",
       "status": "declared_presidential",
@@ -5684,6 +5663,26 @@
         "ecologie-energie",
         "services-publics",
         "securite-justice",
+        "economie-finances",
+        "numerique-ia"
+      ]
+    },
+    {
+      "id": "delphine-batho",
+      "name": "Delphine Batho",
+      "status": "declared_presidential",
+      "coverage_ratio": 0.1667,
+      "current_proposals": 2,
+      "latest_evidence_at": "2026-11-03",
+      "gaps": [
+        "pouvoir-achat-travail",
+        "retraites",
+        "fiscalite-redistribution",
+        "immigration-integration",
+        "europe-souverainete",
+        "defense-international",
+        "institutions-democratie",
+        "services-publics",
         "economie-finances",
         "numerique-ia"
       ]

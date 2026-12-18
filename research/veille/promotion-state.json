@@ -3475,6 +3475,11 @@
       "source_url": "https://attalpresident.fr/programme/frontieres",
       "verified_at": "2026-10-21T22:34:19+00:00"
     },
+    "ea4f66b780bc806aad031aa403cd0b067565d656c673c46ba8a07a7252f73ee0": {
+      "proposal_id": "auto-delphine-batho-ecologie-energie-ea4f66b780bc",
+      "source_url": "https://www.generationecologie.fr/2026/11/03/delphine-batho-candidate-de-lecologie-a-lelection-presidentielle-de-2027/",
+      "verified_at": "2026-12-18T06:54:08+00:00"
+    },
     "eaab58ef1acee459a77799b976b7fbef247a1b997beb99fea7e314e1d8422abe": {
       "proposal_id": "auto-la-france-insoumise-economie-finances-eaab58ef1ace",
       "source_url": "https://melenchon2027.fr/programme2025/livre/chapitre18/",
@@ -3751,9 +3756,9 @@
       "verified_at": "2026-08-13T08:51:16+00:00"
     }
   },
-  "last_error_count": 1,
-  "last_processed_count": 2,
-  "last_run_at": "2026-12-17T23:07:22+00:00",
+  "last_error_count": 0,
+  "last_processed_count": 3,
+  "last_run_at": "2026-12-18T06:54:11+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -10526,6 +10531,112 @@
       "total": 1,
       "updated_at": "2026-11-09T08:12:07+00:00",
       "url": "https://www.youtube.com/shorts/9_da7tFc4LA"
+    },
+    "15681df191c5d75b99f36e67": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Un plan d'épargne retraite de 1 000 euros ouvert par l'État à la naissance de chaque enfant",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose d'ouvrir un plan d'épargne retraite de 1 000 euros par l'État à la naissance de chaque enfant.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le plan d'epargne retraite de 1000 euros a la naissance est deja present dans le canonique.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-e6d298040aef",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Supprimer l'âge légal de départ et ne garder que la durée de cotisation",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de supprimer l'âge légal de départ à la retraite au profit de la durée de cotisation.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La suppression de l'age legal au profit de la duree de cotisation est deja presente dans le canonique.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-57839af08199",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Une part de capitalisation dans le système de retraite, dont l'épargne finance l'innovation française.",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose d'introduire une part de capitalisation dans le système de retraite pour financer l'innovation française.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "La part de capitalisation dans le systeme de retraite est deja presente dans le canonique.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-5213be62bb01",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Orienter la moitié de l'intéressement et de la participation vers des plans d'épargne retraite",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose d'orienter la moitié de l'intéressement et de la participation vers des plans d'épargne retraite.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "L'orientation de l'interessement vers l'epargne retraite est deja presente dans le canonique.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-96c306f4d208",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-18T06:54:01+00:00",
+      "created_at": "2026-12-18T06:53:40+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-12-18"
+      ],
+      "sha256": "381a5eabaadaba7af63aba8b9a6ac33c877432d0f7a8766fb3d58840f4a2f7ed",
+      "source_title": "Une retraite garantie pour tous | Gabriel Attal 2027",
+      "statuses": [
+        {
+          "status": {
+            "candidate_id": "gabriel-attal",
+            "effective_date": "2026-12-18",
+            "evidence_quote": "Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027.",
+            "explicit": true,
+            "new_status": "declared_presidential"
+          }
+        }
+      ],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-18T06:53:55+00:00",
+      "url": "https://attalpresident.fr/programme/vies-meilleures/une-retraite-garantie-pour-tous"
     },
     "15a2fd3d62a68a0a4db542a0": {
       "canonical_confirmations": [],
@@ -25114,6 +25225,26 @@
       "updated_at": "2026-10-12T21:52:05+00:00",
       "url": "https://rassemblementnational.fr/"
     },
+    "3fe83fdbd0f21c6d228c7d1f": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-18T06:54:13+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "35da64241ecccc8b2006ee306e822efb9b0c75473020b77839a9a8d42a5973f9",
+      "source_title": "SOUSCRIPTION 2026 : construire une gauche RÉVOLUTIONNAIRE à la hauteur de la période - Anasse Kazib",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-18T06:54:14+00:00",
+      "url": "https://www.youtube.com/watch?v=ck61RCO-sY0"
+    },
     "4003a98c5fc4293b4823ac41": {
       "canonical_confirmations": [
         {
@@ -27618,6 +27749,26 @@
       "total": 1,
       "updated_at": "2026-09-18T21:50:42+00:00",
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3mvsx57wkok2h"
+    },
+    "480c1386eacd91320b75b00c": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-18T06:54:15+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "8a5a6285300b967de163dc1508158cf61df9add0078eb4932d51bcbbce8a60ea",
+      "source_title": "🌻🤝🐢 Rejoignez-nous : pourlecologie.fr",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-18T06:54:16+00:00",
+      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n4k2tmexmc2g"
     },
     "4851506e7f45950a3f209166": {
       "canonical_confirmations": [],
@@ -42564,6 +42715,77 @@
       "updated_at": "2026-11-09T08:12:05+00:00",
       "url": "https://www.youtube.com/shorts/yMzrBvOuicw"
     },
+    "7ee275a9166e6bab70b650e7": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "delphine-batho",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Je propose une présidence utile, capable d’accomplir en cinq ans les profonds changements",
+            "relevance": "direct",
+            "statement": "Delphine Batho propose une présidence utile pour accomplir en cinq ans de profonds changements écologiques.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition de présidence utile pour accomplir les changements écologiques en cinq ans est explicitement soutenue par la source pour Delphine Batho.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "delphine-batho",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Je propose une présidence utile, capable d’accomplir en cinq ans les profonds changements",
+            "relevance": "direct",
+            "statement": "Delphine Batho propose une présidence utile pour accomplir en cinq ans de profonds changements écologiques.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition de présidence utile pour accomplir les changements écologiques en cinq ans est explicitement soutenue par la source pour Delphine Batho.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "completed_at": "2026-12-18T06:54:08+00:00",
+      "created_at": "2026-12-18T06:54:03+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-11-03"
+      ],
+      "sha256": "c865aa67e970c21e52e0ba44d4fcf88f3c3655025faa522395b34ff9899911d6",
+      "source_title": "Delphine Batho, candidate de l’écologie à l’élection présidentielle de 2027 - Génération Écologie",
+      "statuses": [
+        {
+          "status": {
+            "candidate_id": "delphine-batho",
+            "effective_date": "2026-11-03",
+            "evidence_quote": "Delphine Batho, candidate de l’écologie à l’élection présidentielle de 2027",
+            "explicit": true,
+            "new_status": "declared_presidential"
+          }
+        }
+      ],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-18T06:54:08+00:00",
+      "url": "https://www.generationecologie.fr/2026/11/03/delphine-batho-candidate-de-lecologie-a-lelection-presidentielle-de-2027/"
+    },
     "7eef20370530eb000845628a": {
       "canonical_confirmations": [],
       "claims": [],
@@ -47245,7 +47467,7 @@
       "statuses": [],
       "text_truncated": false,
       "total": 1,
-      "updated_at": "2026-12-12T10:15:36+00:00",
+      "updated_at": "2026-12-18T06:53:39+00:00",
       "url": "https://melenchon2027.fr/programme/plan-investissement-productif/"
     },
     "8fc6949cc48f553c074e3577": {
@@ -48399,6 +48621,26 @@
       "total": 1,
       "updated_at": "2026-11-15T19:31:04+00:00",
       "url": "https://www.youtube.com/watch?v=VOxfGzNNoQ8"
+    },
+    "9459eb1d5b0d72c43750d9fe": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-18T06:54:17+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "f9519156414436b0c9d3f3df0e155fa6c05fdee9ec5437e5fcc2094d150e7732",
+      "source_title": "Quand WikiLeaks a envoyé Juan Branco rencontrer le gouvernement grec | Juan Branco",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-18T06:54:19+00:00",
+      "url": "https://www.youtube.com/shorts/PyZbvN3Olao"
     },
     "945a9073689aa49978a45940": {
       "canonical_confirmations": [
@@ -61238,6 +61480,26 @@
       "total": 1,
       "updated_at": "2026-08-15T07:55:30+00:00",
       "url": "https://solutiondemocratique.fr/clementine-autain-programme-presidentielle2027/"
+    },
+    "b2e62b49d6da0bffe0e09b98": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-18T06:54:11+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "3d687181d19e347951483fe08d35ea544f442bfe328e5af7a97407158fa44c8f",
+      "source_title": "Dès maintenant sur le terrain aux côtés de @davidbelliard.bsky.social, @antoinetteguhl.bsky.social et @annesouyris.bsky.social pour diffuser nos nouveaux tracts pour l’écologie et",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-18T06:54:13+00:00",
+      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n4niygt4fk2t"
     },
     "b2f4b5944eca02e262656a29": {
       "canonical_confirmations": [],
@@ -87130,6 +87392,15 @@
       "status": "promoted",
       "url": "https://attalpresident.fr/actualites/gabriel-attal-sur-rtl-je-suis-candidat-pour-gagner-cette-election-presidentielle"
     },
+    "5cb6d85fd077": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-18T06:53:39+00:00",
+      "reason": null,
+      "source_sha256": "8b28d7d33c327812dd0d8eb31b819d4495ed69fb47d4fde3fbc73dc6bb63f3e5",
+      "status": "not_confirmed",
+      "url": "https://melenchon2027.fr/programme/plan-investissement-productif/"
+    },
     "5d5ef25bff1c": {
       "chunks_done": null,
       "chunks_total": null,
@@ -89422,11 +89693,12 @@
       "url": "https://attalpresident.fr/actualites/revalorisation-des-retraites-gabriel-attal-appelle-a-rompre-avec-la-gerontocratie-du-systeme-actuel"
     },
     "a45c60d38f06": {
-      "attempts": 1,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.generationecologie.fr', port=443): Max retries exceeded with url: /2026/11/03/delphine-batho-candidate-de-lecologie-a-lelection-presidentielle-de-2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.generationecologie.fr', port=443) at 0x7fa3c00eab70>, 'Connection to www.generationecologie.fr timed out. (connect timeout=30)'))",
-      "next_retry_at": "2026-12-18T05:06:48+00:00",
-      "processed_at": "2026-12-17T23:06:48+00:00",
-      "status": "technical_error",
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-18T06:54:11+00:00",
+      "reason": null,
+      "source_sha256": "c865aa67e970c21e52e0ba44d4fcf88f3c3655025faa522395b34ff9899911d6",
+      "status": "promoted",
       "url": "https://www.generationecologie.fr/2026/11/03/delphine-batho-candidate-de-lecologie-a-lelection-presidentielle-de-2027/"
     },
     "a468a78fab8b": {
@@ -91544,6 +91816,15 @@
       "source_sha256": "ac985a2788876e46303e8c8d7ed0c05a3a196b25b27f0876e1ef08ef9ae614d6",
       "status": "promoted",
       "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2/"
+    },
+    "e04e1a4a96aa": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-18T06:54:01+00:00",
+      "reason": null,
+      "source_sha256": "381a5eabaadaba7af63aba8b9a6ac33c877432d0f7a8766fb3d58840f4a2f7ed",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/vies-meilleures/une-retraite-garantie-pour-tous"
     },
     "e07373f8bf7d": {
       "chunks_done": null,

@@ -1,0 +1,29 @@
+{
+  "errors": [
+    {
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='parti-equinoxe.fr', port=443): Max retries exceeded with url: /articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='parti-equinoxe.fr', port=443) at 0x7fe66afbcbf0>, 'Connection to parti-equinoxe.fr timed out. (connect timeout=30)'))",
+      "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
+      "owner": "Équinoxe",
+      "processed_at": "2026-12-18T06:50:39+00:00"
+    }
+  ],
+  "generated_at": "2026-12-18T06:50:39+00:00",
+  "processed": 2,
+  "results": [
+    {
+      "event_url": "https://melenchon2027.fr/programme/plan-investissement-productif/",
+      "owner": "La France insoumise",
+      "processed_at": "2026-12-18T06:50:09+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    {
+      "event_url": "https://attalpresident.fr/programme/vies-meilleures/une-retraite-garantie-pour-tous",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-18T06:50:09+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    }
+  ],
+  "updated": 0
+}

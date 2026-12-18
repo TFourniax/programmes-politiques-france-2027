@@ -1,4 +1,4 @@
-snapshot_date: '2026-11-14'
+snapshot_date: '2026-12-18'
 notice: Instantané préélectoral. official_candidate est réservé à la future liste du Conseil constitutionnel. status_confidence
   qualifie la preuve du statut, pas la probabilité électorale. Le miroir applicatif correspondant est data/entities.json.
 candidates:
@@ -72,13 +72,19 @@ candidates:
 - id: delphine-batho
   name: Delphine Batho
   current_status: declared_presidential
-  status_as_of: 2026-08-09
-  status_confidence: medium
+  status_as_of: '2026-11-03'
+  status_confidence: high
   official_candidate: false
   primary_party_id: generation-ecologie
   declared_at: 2026-05-21
-  source_url: https://www.lemonde.fr/les-decodeurs/article/2026/07/02/presidentielle-2027-qui-sont-les-34-candidats-declares-et-probables_6680905_4355771.html
-  source_tier: tier_3_reliable_secondary
+  source_url: https://www.generationecologie.fr/2026/11/03/delphine-batho-candidate-de-lecologie-a-lelection-presidentielle-de-2027/
+  source_tier: tier_1_primary_official
+  status_history:
+  - status: party_designated
+    status_as_of: '2026-08-10'
+    source_url: https://www.generationecologie.fr/publication/investiture-de-delphine-batho-a-lelection-presidentielle/
+    source_tier: tier_1_primary_official
+    superseded_at: '2026-11-03'
 - id: jerome-guedj
   name: Jérôme Guedj
   current_status: declared_presidential

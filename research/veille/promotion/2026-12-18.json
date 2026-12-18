@@ -1,0 +1,50 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-18T06:54:11+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 2,
+  "proposals_created": 1,
+  "results": [
+    {
+      "sha256": "8b28d7d33c327812dd0d8eb31b819d4495ed69fb47d4fde3fbc73dc6bb63f3e5",
+      "status": "not_confirmed",
+      "url": "https://melenchon2027.fr/programme/plan-investissement-productif/"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-18-15681df191c5.md",
+      "proposals": [],
+      "provenance_updates": [
+        "auto-gabriel-attal-retraites-5213be62bb01",
+        "auto-gabriel-attal-retraites-57839af08199",
+        "auto-gabriel-attal-retraites-96c306f4d208",
+        "auto-gabriel-attal-retraites-e6d298040aef"
+      ],
+      "sha256": "381a5eabaadaba7af63aba8b9a6ac33c877432d0f7a8766fb3d58840f4a2f7ed",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://attalpresident.fr/programme/vies-meilleures/une-retraite-garantie-pour-tous",
+      "verified_at": "2026-12-18T06:54:01+00:00"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/partys/generation-ecologie/2026-11-03-7ee275a9166e.md",
+      "proposals": [
+        "proposals/auto/ecologie-energie/auto-delphine-batho-ecologie-energie-ea4f66b780bc.md"
+      ],
+      "sha256": "c865aa67e970c21e52e0ba44d4fcf88f3c3655025faa522395b34ff9899911d6",
+      "status": "promoted",
+      "status_updates": [
+        {
+          "candidate_id": "delphine-batho",
+          "new_status": "declared_presidential"
+        }
+      ],
+      "url": "https://www.generationecologie.fr/2026/11/03/delphine-batho-candidate-de-lecologie-a-lelection-presidentielle-de-2027/",
+      "verified_at": "2026-12-18T06:54:08+00:00"
+    }
+  ],
+  "status_updates": 1
+}
