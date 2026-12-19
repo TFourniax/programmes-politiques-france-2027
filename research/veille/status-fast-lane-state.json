@@ -1483,6 +1483,13 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "597cd4a1b643": {
+      "event_url": "https://attalpresident.fr/programme/mesures/plan-investissement-dix-ans-outre-mer",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-19T22:20:25+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "5a3ac31c62f7": {
       "event_url": "https://www.unenouvelleenergie.fr/questions/quel-maire-candidat-a-la-presidentielle-a-de-bons-resultats-en-matiere-de-securite/",
       "owner": "Nouvelle Énergie",
@@ -2166,6 +2173,13 @@
       "owner": "Révolution Permanente",
       "processed_at": "2026-12-11T16:34:33+00:00",
       "status": "already_current"
+    },
+    "8168f5aad063": {
+      "event_url": "https://attalpresident.fr/programme/mesures/controle-investissements-chinois",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-19T22:20:25+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
     },
     "8292b79cf03b": {
       "event_url": "https://www.revolutionpermanente.fr/2000-personnes-pour-lancer-la-candidature-d-Anasse-Kazib-et-porter-une-voix-revolutionnaire-en-2027",
@@ -3302,7 +3316,7 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-18T14:03:26+00:00",
+      "processed_at": "2026-12-19T22:20:32+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
@@ -4126,7 +4140,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2026-12-18T14:03:26+00:00",
+  "last_run_at": "2026-12-19T22:20:32+00:00",
   "last_updated_count": 0,
   "version": 1
 }

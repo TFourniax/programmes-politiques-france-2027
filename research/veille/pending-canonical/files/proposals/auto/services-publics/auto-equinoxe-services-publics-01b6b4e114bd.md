@@ -6,7 +6,7 @@ topic: services-publics
 certainty: explicit
 proposal_status: current
 source_document_ids: [auto-equinoxe-2026-11-08-de3d6d3924ea, auto-equinoxe-2026-11-19-717519a4c859, auto-equinoxe-2026-11-22-018d3251b0cc,
-  auto-equinoxe-2026-12-17-c8dffef31634]
+  auto-equinoxe-2026-12-17-c8dffef31634, auto-equinoxe-2026-12-19-d3dc0f4336f6]
 source_url: https://parti-equinoxe.fr/programme-2027/
 source_tier: tier_1_primary_official
 first_documented_at: '2026-11-08'
@@ -17,9 +17,10 @@ evidence_sha256: ed07d8f7b1e3c6b8603db4244d36dd7da3ac21a9eabead9c1d03e33d2125e0d
 generated_by: scripts/auto_promote.py
 source_urls: ['https://parti-equinoxe.fr/programme-2027/']
 evidence_sha256s: [ed07d8f7b1e3c6b8603db4244d36dd7da3ac21a9eabead9c1d03e33d2125e0d4, 90bfdbaa27d2f74e949d89e31e12063786c7554ed662769b7da8cb98c21c39cc,
-  de1dd7483f7a32c6afc09ca5132e5c5f7729140234e64dc5e1b3b1d7e37da931, aa14654bfae34b6a6e7baeb41b57dfc0f32bc66bf0d199daa9b2d54fa265068b]
-confirmation_count: 4
-last_confirmed_at: '2026-12-17'
+  de1dd7483f7a32c6afc09ca5132e5c5f7729140234e64dc5e1b3b1d7e37da931, aa14654bfae34b6a6e7baeb41b57dfc0f32bc66bf0d199daa9b2d54fa265068b,
+  40c689f25be4229fb6a329f74cf80bd4c7e85c10e152a43a4397df820f20fb69]
+confirmation_count: 5
+last_confirmed_at: '2026-12-19'
 ---
 
 # Mettre en place une taxe santé sur les produits gras, salés, sucrés, alcoolisés et ultra-transformés

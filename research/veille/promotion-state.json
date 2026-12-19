@@ -3763,7 +3763,7 @@
   },
   "last_error_count": 0,
   "last_processed_count": 3,
-  "last_run_at": "2026-12-18T14:07:40+00:00",
+  "last_run_at": "2026-12-19T22:23:23+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -18962,6 +18962,26 @@
       "updated_at": "2026-11-29T21:27:52+00:00",
       "url": "https://www.youtube.com/shorts/nTA1ppZ-PqM"
     },
+    "32b9a9bd1d106372faef6214": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-19T22:23:25+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "c5b512457c205ab09e0f2ed95bcf35c265ba4b999c6ffab90fd317acd2243fa4",
+      "source_title": "🔴 « On est au cours de Vincennes pour cette journée du 19 décembre. Le gouvernement a déployé un di",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-19T22:23:26+00:00",
+      "url": "https://www.youtube.com/shorts/9bP0LyBLXZI"
+    },
     "338eae41dc5127b6b8859753": {
       "canonical_confirmations": [],
       "claims": [],
@@ -24363,6 +24383,28 @@
       "updated_at": "2026-09-03T21:53:33+00:00",
       "url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/"
     },
+    "3f1eca3416794a7deb87b530": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-19T22:22:51+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [
+        "2026-12-02"
+      ],
+      "sha256": "504ca3591ed1b5abdcecc680ed46062662efe252103f63733a45345dd6b200c9",
+      "source_title": "Plan d'investissement Outre-mer sur dix ans | Gabriel Attal 2027",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-19T22:22:52+00:00",
+      "url": "https://attalpresident.fr/programme/mesures/plan-investissement-dix-ans-outre-mer"
+    },
     "3f2acbadeb5c1b8cc9036423": {
       "canonical_confirmations": [],
       "claims": [],
@@ -27521,6 +27563,28 @@
       "total": 1,
       "updated_at": "2026-08-18T02:40:10+00:00",
       "url": "https://bc2027.fr/ma-demarche"
+    },
+    "472e050c452c08798f5fd1c6": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-19T22:23:23+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [
+        "2024-12-13"
+      ],
+      "sha256": "68281901a3205c89bb48a45dc20d2355d384325f1c4d6f80d9855627a57fe06e",
+      "source_title": "Juan Branco | Le mot qui manquait à la une",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-19T22:23:25+00:00",
+      "url": "https://www.youtube.com/shorts/VcDX4q041V8"
     },
     "47538c2b5df37301215e6ad3": {
       "canonical_confirmations": [
@@ -30826,6 +30890,48 @@
       "total": 4,
       "updated_at": "2026-12-18T14:07:17+00:00",
       "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+    },
+    "521c8eec402b0ae85f0da6b4": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Gabriel Attal veut soumettre les investissements chinois dans nos infrastructures les plus sensibles à un contrôle strict",
+            "relevance": "direct",
+            "statement": "Gabriel Attal souhaite soumettre les investissements chinois dans les infrastructures sensibles à un contrôle strict.",
+            "topic": "economie-finances"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition est explicitement présente dans le canon courant sous l'ID auto-gabriel-attal-economie-finances-6266800055f0 avec la même formulation et le même soutien factuel.",
+            "related_proposal_id": "auto-gabriel-attal-economie-finances-6266800055f0",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-19T22:23:02+00:00",
+      "created_at": "2026-12-19T22:22:53+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-09-29"
+      ],
+      "sha256": "d5595050f314569f5cc401a2955ad2d15630e879dd4ee5cd6434328f773cbaf8",
+      "source_title": "Investissements chinois dans les infrastructures",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-19T22:22:57+00:00",
+      "url": "https://attalpresident.fr/programme/mesures/controle-investissements-chinois"
     },
     "522dd63a67298aa6acafdc43": {
       "canonical_confirmations": [
@@ -40617,6 +40723,26 @@
       "total": 1,
       "updated_at": "2026-10-06T00:58:02+00:00",
       "url": "https://www.revolutionpermanente.fr/Une-candidature-ouvriere-et-revolutionnaire-en-2027-pour-quoi-faire-Assemblee-ouverte-de-RP-avec"
+    },
+    "720758efc6c6c7b879d95dd8": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-19T22:23:29+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "7e5d3716fdbe461667bda0b0926462b1fdaa3a542a3f5925ad0741f139f9ad0d",
+      "source_title": "Ce que TF1 ne vous a pas montré, Fabien Roussel.",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-19T22:23:33+00:00",
+      "url": "https://www.youtube.com/shorts/w3AbN51kZhM"
     },
     "7222589866d473c2ea4a9077": {
       "canonical_confirmations": [],
@@ -64597,6 +64723,26 @@
       "updated_at": "2026-08-31T23:23:01+00:00",
       "url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/"
     },
+    "bd4a640f64b24c33503292d8": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-19T22:23:27+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "585a6436f5d93b0e8fd3d670eaec40a8a2170c656d936f5e3b92475a2fe20d6b",
+      "source_title": "On a accueilli des stagiaires de 3e ET...",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-19T22:23:28+00:00",
+      "url": "https://www.youtube.com/shorts/XnY04xKnrvo"
+    },
     "bdbae5b927ce9987ac201125": {
       "canonical_confirmations": [],
       "claims": [],
@@ -72157,6 +72303,118 @@
       "total": 1,
       "updated_at": "2026-10-24T16:47:42+00:00",
       "url": "https://rassemblementnational.fr/"
+    },
+    "d3dc0f4336f6146142789480": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "equinoxe",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Sortir du présidentialisme : députés élus à la proportionnelle, un Sénat tiré au sort",
+            "relevance": "direct",
+            "statement": "Sortir du présidentialisme en élisant les députés à la proportionnelle et en instaurant un Sénat tiré au sort.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition est explicitement présente dans le programme 2027 et correspond à l'entrée canonique existante.",
+            "related_proposal_id": "auto-equinoxe-institutions-democratie-9b6cc8950f26",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "equinoxe",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "un seul responsable par compétence, 350 pays de France",
+            "relevance": "direct",
+            "statement": "Remplacer les départements et intercommunalités par 350 pays de France avec un seul responsable par compétence.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La mesure sur les 350 pays de France et le responsable unique est explicitement présente dans la source et dans le canon.",
+            "related_proposal_id": "auto-equinoxe-institutions-democratie-11e750b0f297",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "equinoxe",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "une taxe carbone dont 80 % reviennent chaque mois aux ménages",
+            "relevance": "direct",
+            "statement": "Mettre en place une taxe carbone dont 80 pour cent des bénéfices sont redistribués aux ménages.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "La taxe carbone avec redistribution de 80 pour cent aux ménages est explicitement soutenue par la source et le canon.",
+            "related_proposal_id": "auto-equinoxe-ecologie-energie-72a60779ed53",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "equinoxe",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "un Défenseur de la santé est nommé pour assurer la prise en compte",
+            "relevance": "direct",
+            "statement": "Créer un Défenseur de la santé pour assurer la prise en compte des enjeux de santé globale.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "La nomination d'un Défenseur de la santé est explicitement confirmée dans la source et le canon.",
+            "related_proposal_id": "auto-equinoxe-services-publics-82f531f0250a",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "equinoxe",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Une taxe « santé » est mise en place sur les produits gras, salés, sucrés",
+            "relevance": "direct",
+            "statement": "Instaurer une taxe santé sur les produits gras, salés, sucrés et ultra-transformés.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 4,
+            "reason": "La taxe santé sur les produits gras, salés, sucrés et ultra-transformés est explicitement présente.",
+            "related_proposal_id": "auto-equinoxe-services-publics-01b6b4e114bd",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-19T22:23:23+00:00",
+      "created_at": "2026-12-19T22:23:03+00:00",
+      "document_types": [
+        "party_programme"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "40c689f25be4229fb6a329f74cf80bd4c7e85c10e152a43a4397df820f20fb69",
+      "source_title": "Parti Équinoxe - Programme 2027",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-19T22:23:09+00:00",
+      "url": "https://parti-equinoxe.fr/programme-2027/"
     },
     "d457677ce47c4830097e0f59": {
       "canonical_confirmations": [],
@@ -87877,6 +88135,15 @@
       "status": "promoted",
       "url": "https://rassemblementnational.fr/"
     },
+    "597cd4a1b643": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-19T22:22:52+00:00",
+      "reason": null,
+      "source_sha256": "504ca3591ed1b5abdcecc680ed46062662efe252103f63733a45345dd6b200c9",
+      "status": "not_confirmed",
+      "url": "https://attalpresident.fr/programme/mesures/plan-investissement-dix-ans-outre-mer"
+    },
     "598e41f5d938": {
       "chunks_done": null,
       "chunks_total": null,
@@ -89151,6 +89418,15 @@
       "source_sha256": "d6de553c58f3418a0a848732e2677732e68b0bd9f15f211d788f54cd8ea4fd10",
       "status": "not_confirmed",
       "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/"
+    },
+    "8168f5aad063": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-19T22:23:02+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "d5595050f314569f5cc401a2955ad2d15630e879dd4ee5cd6434328f773cbaf8",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/mesures/controle-investissements-chinois"
     },
     "81d4ddf78983": {
       "chunks_done": null,
@@ -93110,6 +93386,15 @@
       "source_sha256": "4079359144d91e9924de77758611653c0af8b4901188217b1da036b74da2233a",
       "status": "promoted",
       "url": "https://solutiondemocratique.fr/dans-la-drome-solution-democratique-organise-neuf-votations-citoyennes-avant-la-venue-de-la-candidate-a-la-presidentielle-clara-egger/"
+    },
+    "f57fd7dc2763": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-19T22:23:23+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "40c689f25be4229fb6a329f74cf80bd4c7e85c10e152a43a4397df820f20fb69",
+      "status": "promoted",
+      "url": "https://parti-equinoxe.fr/programme-2027/"
     },
     "f755fa9b3c49": {
       "chunks_done": null,

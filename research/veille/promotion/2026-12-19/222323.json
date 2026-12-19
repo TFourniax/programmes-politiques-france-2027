@@ -1,0 +1,43 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-19T22:23:23+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 2,
+  "proposals_created": 0,
+  "results": [
+    {
+      "sha256": "504ca3591ed1b5abdcecc680ed46062662efe252103f63733a45345dd6b200c9",
+      "status": "not_confirmed",
+      "url": "https://attalpresident.fr/programme/mesures/plan-investissement-dix-ans-outre-mer"
+    },
+    {
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-09-29-521c8eec402b.md",
+      "provenance_updates": [
+        "auto-gabriel-attal-economie-finances-6266800055f0"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "d5595050f314569f5cc401a2955ad2d15630e879dd4ee5cd6434328f773cbaf8",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/mesures/controle-investissements-chinois",
+      "verified_at": "2026-12-19T22:23:02+00:00"
+    },
+    {
+      "document": "corpus/2027/auto/partys/equinoxe/2026-12-19-d3dc0f4336f6.md",
+      "provenance_updates": [
+        "auto-equinoxe-ecologie-energie-72a60779ed53",
+        "auto-equinoxe-institutions-democratie-11e750b0f297",
+        "auto-equinoxe-institutions-democratie-9b6cc8950f26",
+        "auto-equinoxe-services-publics-01b6b4e114bd",
+        "auto-equinoxe-services-publics-82f531f0250a"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "40c689f25be4229fb6a329f74cf80bd4c7e85c10e152a43a4397df820f20fb69",
+      "status": "promoted",
+      "url": "https://parti-equinoxe.fr/programme-2027/",
+      "verified_at": "2026-12-19T22:23:23+00:00"
+    }
+  ],
+  "status_updates": 0
+}
