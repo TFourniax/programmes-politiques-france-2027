@@ -8,7 +8,8 @@ proposal_status: current
 source_document_ids: [auto-gabriel-attal-2026-06-01-36681da9ebbd, auto-gabriel-attal-2026-06-01-4c3eeb2d8ac5, auto-gabriel-attal-2026-06-01-a1570f0a3692,
   auto-gabriel-attal-2026-06-01-fe41da2eec3c, auto-gabriel-attal-2026-06-01-e9ea54a8309d, auto-gabriel-attal-2026-10-19-a8261df97f64,
   auto-gabriel-attal-2026-11-06-d93adb069b37, auto-gabriel-attal-2026-08-27-26c23ab5bef1, auto-gabriel-attal-2026-12-11-5f7e36d04515,
-  auto-gabriel-attal-2026-08-27-c72959d3e62d, auto-gabriel-attal-2026-12-12-bb9e7d659417, auto-gabriel-attal-2026-12-18-15681df191c5]
+  auto-gabriel-attal-2026-08-27-c72959d3e62d, auto-gabriel-attal-2026-12-12-bb9e7d659417, auto-gabriel-attal-2026-12-18-15681df191c5,
+  auto-gabriel-attal-2026-12-22-ac7e29121bcc]
 source_url: https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne
 source_tier: tier_1_primary_official
 first_documented_at: '2026-06-01'
@@ -19,15 +20,16 @@ evidence_sha256: 89240073cf8b5ad476043aa3c1a429c5833d6ad111411795e3d30ab8468ad28
 generated_by: scripts/auto_promote.py
 source_urls: ['https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne', 'https://attalpresident.fr/programme/travail-salaires',
   'https://attalpresident.fr/programme/publics/retraites', 'https://attalpresident.fr/programme/mesures/retraite-duree-cotisation',
-  'https://attalpresident.fr/programme/vies-meilleures/une-retraite-garantie-pour-tous']
+  'https://attalpresident.fr/programme/vies-meilleures/une-retraite-garantie-pour-tous', 'https://attalpresident.fr/actualites/comparattal-comparateur-programme-gabriel-attal-presidentielle-2027']
 evidence_sha256s: [89240073cf8b5ad476043aa3c1a429c5833d6ad111411795e3d30ab8468ad280, 21df166f2bb506c159efbb805448f781c07309d4a5250fd027e43089abf927b8,
   4c6bd22546e2f26a2204cc4f2f1db5439e5326af69519dc2f03165f8ef4770eb, 98fc29b6b69b4583f33dd13db221c1757968b8a092e3a2601422817d786327d6,
   38bc4e7cfa05caee7f2058672780228263e7acac89d105f73c982f52f1f05ed2, 464cd34b73d64454de852fecbf92b70a7b6412ea6102c5d116bfb4bc24a7cf5a,
   9f6e5a7a3bda1a50a03d30f8a1e8291e9ca8ce10642fd21c32204660609c1e8d, 1e89982c6c121d6ff9d1e7c909f1f357bee58bf4ffab988db77ff06e0c346b65,
   d1a34ba94fe18673a97d90de8e0c5d38b64145c8d91700f546e70b474675fe88, 27dc3189f665d1cec2fb5328e78e27684bd1788715f56875f62478901b37e77c,
-  216ea5657c153b55378b92aa054f13fe48b386ac7cfcc5ebfb028bf093d04937, 381a5eabaadaba7af63aba8b9a6ac33c877432d0f7a8766fb3d58840f4a2f7ed]
-confirmation_count: 12
-last_confirmed_at: '2026-12-18'
+  216ea5657c153b55378b92aa054f13fe48b386ac7cfcc5ebfb028bf093d04937, 381a5eabaadaba7af63aba8b9a6ac33c877432d0f7a8766fb3d58840f4a2f7ed,
+  d7e9a85ea6782745633a4315bb922028206691d6a89e564c8c499a590701fd1a]
+confirmation_count: 13
+last_confirmed_at: '2026-12-22'
 ---
 
 # Il propose de supprimer l'âge légal de départ à la retraite pour ne conserver que la durée de cotisation

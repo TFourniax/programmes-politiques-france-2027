@@ -1,0 +1,38 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-22T20:05:08+00:00",
+  "partial": 0,
+  "processed": 4,
+  "promoted": 1,
+  "proposals_created": 0,
+  "provenance_updates": 1,
+  "results": [
+    {
+      "sha256": "dcfaee0c05924548a570d4d381f64218d714170bb8e76b0661cbc167cc60ea2f",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=i-5tDtWOYyM"
+    },
+    {
+      "sha256": "140672b56dbe05a51ab862be98841a8571c11527bb58c5278c140665af98fb6d",
+      "status": "not_confirmed",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n5bj7zvq2s2n"
+    },
+    {
+      "document": "corpus/2027/auto/partys/pcf/2026-12-22-f986089aa878.md",
+      "provenance_updates": [
+        "auto-pcf-ecologie-energie-847b305195c8"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "decea435ba924c2965d823a09696b144864c8b0ad2635f18f1a2d56c44f602cd",
+      "status": "promoted",
+      "url": "https://www.youtube.com/shorts/yD5DKX9kbfE",
+      "verified_at": "2026-12-22T20:05:03+00:00"
+    },
+    {
+      "sha256": "c5617b4fdcb461ac1e59558a891e1be71305ca8eb2449944a8739b66bcb65a5e",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=OxQZjuYoB_o"
+    }
+  ],
+  "status_updates": 0
+}

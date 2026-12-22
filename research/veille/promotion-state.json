@@ -3761,9 +3761,9 @@
       "verified_at": "2026-08-13T08:51:16+00:00"
     }
   },
-  "last_error_count": 0,
-  "last_processed_count": 3,
-  "last_run_at": "2026-12-19T22:23:23+00:00",
+  "last_error_count": 1,
+  "last_processed_count": 2,
+  "last_run_at": "2026-12-22T20:04:46+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -13332,6 +13332,26 @@
       "total": 1,
       "updated_at": "2026-12-16T09:04:05+00:00",
       "url": "https://lafranceinsoumise.fr/2026/12/11/onu-la-france-ne-doit-pas-soutenir-la-candidature-de-lana-nusseibeh/"
+    },
+    "1fa32c5c02f3ddcfe1e8b98b": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-22T20:04:47+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "dcfaee0c05924548a570d4d381f64218d714170bb8e76b0661cbc167cc60ea2f",
+      "source_title": "Rejoins les COMITÉS ANASSE 2027 pour faire entrer LA LUTTE DES CLASSES dans la PRÉSIDENTIELLE !",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-22T20:04:48+00:00",
+      "url": "https://www.youtube.com/watch?v=i-5tDtWOYyM"
     },
     "1fed14b2904d49240112682e": {
       "canonical_confirmations": [],
@@ -30871,16 +30891,55 @@
             "relation": "NEW",
             "verdict": "CONFIRMED"
           }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "hausse du SMIC à 1700 euros net",
+            "relevance": "direct",
+            "statement": "Hausse du SMIC à 1700 euros net.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La hausse du SMIC à 1700 euros net est explicitement soutenue et remplace la proposition précédente de 1600 euros.",
+            "related_proposal_id": "auto-la-france-insoumise-pouvoir-achat-travail-46bea54d9d0b",
+            "relation": "SUPERSEDES",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "la retraite, que nous rétablirons à 60 ans",
+            "relevance": "direct",
+            "statement": "Rétablissement de l'âge de départ à la retraite à 60 ans.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "Le rétablissement de l'âge de départ à la retraite à 60 ans est explicitement soutenu et absent du canonique actuel.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
         }
       ],
       "created_at": "2026-12-18T14:06:32+00:00",
       "document_types": [
         "campaign_website_page",
-        "policy_proposal"
+        "policy_proposal",
+        "coalition_agreement",
+        "coalition_agreement"
       ],
       "done": [
         0,
-        1
+        1,
+        2
       ],
       "published_candidates": [],
       "sha256": "1ac15cd9483c818483154f5bb570a0dedbf0ed76e1c09edc3e815d79b90b911e",
@@ -30888,7 +30947,7 @@
       "statuses": [],
       "text_truncated": false,
       "total": 4,
-      "updated_at": "2026-12-18T14:07:17+00:00",
+      "updated_at": "2026-12-22T20:04:28+00:00",
       "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
     },
     "521c8eec402b0ae85f0da6b4": {
@@ -41094,6 +41153,26 @@
       "total": 1,
       "updated_at": "2026-09-01T17:31:09+00:00",
       "url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/"
+    },
+    "74ea0ac6ffde58fc71c0ae29": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-22T20:04:02+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "3b739273075392b97d65fa55dc06a749fcf21b0a72bad03cf312bbc53d1c8916",
+      "source_title": "Anasse 2027 : RP lance un comité médias pour faire entendre une candidature ouvrière et révolutionnaire",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-22T20:04:04+00:00",
+      "url": "https://www.revolutionpermanente.fr/Anasse-2027-RP-lance-un-comite-medias-pour-faire-entendre-une-candidature-ouvriere-et"
     },
     "74fb49b9899b0db9f3a2dc33": {
       "canonical_confirmations": [
@@ -59820,6 +59899,58 @@
       "total": 1,
       "url": "https://www.unenouvelleenergie.fr/notre-programme/"
     },
+    "ac7e29121bcccae57019a7d4": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "supprimer l'âge légal pour ne garder que la durée de cotisation",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de supprimer l'âge légal de départ à la retraite pour ne garder que la durée de cotisation.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition de supprimer l'âge légal pour ne garder que la durée de cotisation est déjà présente dans le canon.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-57839af08199",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-22T20:04:21+00:00",
+      "created_at": "2026-12-22T20:04:05+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-12-22"
+      ],
+      "sha256": "d7e9a85ea6782745633a4315bb922028206691d6a89e564c8c499a590701fd1a",
+      "source_title": "Comparattal : le comparateur des programmes de la…",
+      "statuses": [
+        {
+          "status": {
+            "candidate_id": "gabriel-attal",
+            "effective_date": "2026-12-22",
+            "evidence_quote": "campagne pour l'élection présidentielle de 2027",
+            "explicit": true,
+            "new_status": "declared_presidential"
+          }
+        }
+      ],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-22T20:04:17+00:00",
+      "url": "https://attalpresident.fr/actualites/comparattal-comparateur-programme-gabriel-attal-presidentielle-2027"
+    },
     "ac8572a8096fee3a24757336": {
       "canonical_confirmations": [
         {
@@ -62651,6 +62782,26 @@
       "total": 1,
       "updated_at": "2026-10-11T18:16:11+00:00",
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3mxminul4i22a"
+    },
+    "b470bf5be8b2cb767cc5e97e": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-22T20:05:03+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "c5617b4fdcb461ac1e59558a891e1be71305ca8eb2449944a8739b66bcb65a5e",
+      "source_title": "Anasse Kazib démonte David Lisnard, le candidat ANTI-SYSTÈME préféré des PATRONS",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-22T20:05:08+00:00",
+      "url": "https://www.youtube.com/watch?v=OxQZjuYoB_o"
     },
     "b4e6709014e3fc10dcba87a5": {
       "canonical_confirmations": [
@@ -77915,6 +78066,26 @@
       "updated_at": "2026-09-04T06:06:56+00:00",
       "url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/"
     },
+    "e982d1a5d231c15a5b52297a": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-22T20:04:49+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "140672b56dbe05a51ab862be98841a8571c11527bb58c5278c140665af98fb6d",
+      "source_title": "Les chaussettes de Gabriel Attal polluent et font fuir tous vos dates. Pas vos dons pour faire gagner notre coalition en 2027. Les chaussettes de Gabriel Attal ne sont pas défisc",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-22T20:04:53+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n5bj7zvq2s2n"
+    },
     "e99d192935eb2f1a3c3b2f10": {
       "canonical_confirmations": [],
       "claims": [],
@@ -83076,6 +83247,46 @@
       "total": 1,
       "updated_at": "2026-11-14T23:08:38+00:00",
       "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7/"
+    },
+    "f986089aa878eb0207ea759d": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "pcf",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "le plan climat du PCF, nous proposons de planifier dès aujourd’hui les investissements",
+            "relevance": "party_platform",
+            "statement": "Le PCF propose de planifier les investissements pour sortir des énergies fossiles via le plan climat Empreinte 2050.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le claim est explicitement soutenu par la source et complète la proposition canonique existante sur la sortie des énergies fossiles.",
+            "related_proposal_id": "auto-pcf-ecologie-energie-847b305195c8",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-22T20:05:03+00:00",
+      "created_at": "2026-12-22T20:04:53+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "decea435ba924c2965d823a09696b144864c8b0ad2635f18f1a2d56c44f602cd",
+      "source_title": "Le marché ne sauvera pas le climat ! Amar Bellal",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-22T20:04:58+00:00",
+      "url": "https://www.youtube.com/shorts/yD5DKX9kbfE"
     },
     "f9ac60c3599abd96096571b3": {
       "canonical_confirmations": [
@@ -89347,6 +89558,15 @@
       "status": "promoted",
       "url": "https://solutiondemocratique.fr/programme-rn-2027/"
     },
+    "7f9d73b8c4da": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-22T20:04:04+00:00",
+      "reason": null,
+      "source_sha256": "3b739273075392b97d65fa55dc06a749fcf21b0a72bad03cf312bbc53d1c8916",
+      "status": "not_confirmed",
+      "url": "https://www.revolutionpermanente.fr/Anasse-2027-RP-lance-un-comite-medias-pour-faire-entendre-une-candidature-ouvriere-et"
+    },
     "8004fa479692": {
       "chunks_done": null,
       "chunks_total": null,
@@ -89922,6 +90142,15 @@
       "source_sha256": "0d8a65a8dc74d4f3b80db285ed2a18b91b378305bd81ab393f4f26637b9e888d",
       "status": "promoted",
       "url": "https://attalpresident.fr/programme"
+    },
+    "91a6aee63f65": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-22T20:04:21+00:00",
+      "reason": null,
+      "source_sha256": "d7e9a85ea6782745633a4315bb922028206691d6a89e564c8c499a590701fd1a",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/actualites/comparattal-comparateur-programme-gabriel-attal-presidentielle-2027"
     },
     "91edbabe18b7": {
       "chunks_done": null,
@@ -90543,12 +90772,11 @@
       "url": "https://attalpresident.fr/actualites/revalorisation-des-retraites-gabriel-attal-appelle-a-rompre-avec-la-gerontocratie-du-systeme-actuel"
     },
     "a41ce3e7887d": {
-      "chunks_done": 2,
-      "chunks_total": 4,
-      "processed_at": "2026-12-18T14:07:17+00:00",
-      "reason": null,
-      "source_sha256": "1ac15cd9483c818483154f5bb570a0dedbf0ed76e1c09edc3e815d79b90b911e",
-      "status": "partial",
+      "attempts": 1,
+      "error": "RuntimeError: Gemini HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
+      "next_retry_at": "2026-12-23T02:04:46+00:00",
+      "processed_at": "2026-12-22T20:04:46+00:00",
+      "status": "technical_error",
       "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
     },
     "a45c60d38f06": {

@@ -1,0 +1,22 @@
+{
+  "errors": [
+    {
+      "error": "ValueError: HTTP 404",
+      "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
+      "owner": "Équinoxe",
+      "processed_at": "2026-12-22T20:00:42+00:00"
+    }
+  ],
+  "generated_at": "2026-12-22T20:00:42+00:00",
+  "processed": 1,
+  "results": [
+    {
+      "event_url": "https://www.revolutionpermanente.fr/Anasse-2027-RP-lance-un-comite-medias-pour-faire-entendre-une-candidature-ouvriere-et",
+      "owner": "Anasse Kazib",
+      "processed_at": "2026-12-22T20:00:41+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    }
+  ],
+  "updated": 0
+}

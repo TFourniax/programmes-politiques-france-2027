@@ -1,0 +1,36 @@
+{
+  "errors": [
+    {
+      "at": "2026-12-22T20:04:46+00:00",
+      "error": "RuntimeError: Gemini HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
+      "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+    }
+  ],
+  "generated_at": "2026-12-22T20:04:46+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 2,
+  "promoted": 1,
+  "proposals_created": 0,
+  "results": [
+    {
+      "sha256": "3b739273075392b97d65fa55dc06a749fcf21b0a72bad03cf312bbc53d1c8916",
+      "status": "not_confirmed",
+      "url": "https://www.revolutionpermanente.fr/Anasse-2027-RP-lance-un-comite-medias-pour-faire-entendre-une-candidature-ouvriere-et"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-22-ac7e29121bcc.md",
+      "proposals": [],
+      "provenance_updates": [
+        "auto-gabriel-attal-retraites-57839af08199"
+      ],
+      "sha256": "d7e9a85ea6782745633a4315bb922028206691d6a89e564c8c499a590701fd1a",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://attalpresident.fr/actualites/comparattal-comparateur-programme-gabriel-attal-presidentielle-2027",
+      "verified_at": "2026-12-22T20:04:21+00:00"
+    }
+  ],
+  "status_updates": 0
+}
