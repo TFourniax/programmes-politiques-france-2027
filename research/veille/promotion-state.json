@@ -545,6 +545,11 @@
       "source_url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3/",
       "verified_at": "2026-11-27T22:11:31+00:00"
     },
+    "219d41af5b9ff6de3ca3ec8e7e7e0a4d3d2d91baf2ef298aadef451966bbaf0d": {
+      "proposal_id": "auto-gabriel-attal-services-publics-219d41af5b9f",
+      "source_url": "https://attalpresident.fr/",
+      "verified_at": "2026-12-23T19:45:10+00:00"
+    },
     "223ccae67f3a82d659f0397d8c63b0e10c274d8c6623a91518bb4d294ce37b6d": {
       "proposal_id": "auto-la-france-insoumise-economie-finances-223ccae67f3a",
       "source_url": "https://melenchon2027.fr/programme2025/livre/chapitre2/",
@@ -1145,6 +1150,11 @@
       "source_url": "https://melenchon2027.fr/programme2025/livre/chapitre13/",
       "verified_at": "2026-08-12T23:32:49+00:00"
     },
+    "4b4d21f1a293fca4af4e0499b671819670a3ddf177f0c0f29b8d0d3346c21886": {
+      "proposal_id": "auto-gabriel-attal-ecologie-energie-4b4d21f1a293",
+      "source_url": "https://attalpresident.fr/",
+      "verified_at": "2026-12-23T19:45:10+00:00"
+    },
     "4b9149336ab7967d21932e87433569ef4109f4842c32da8c6251ae57793998ad": {
       "proposal_id": "auto-nouvelle-energie-retraites-4b9149336ab7",
       "source_url": "https://www.unenouvelleenergie.fr/notre-programme/",
@@ -1374,6 +1384,11 @@
       "proposal_id": "auto-la-france-insoumise-europe-souverainete-5d6978b5337f",
       "source_url": "https://melenchon2027.fr/programme2025/livre/chapitre17/",
       "verified_at": "2026-08-13T00:20:30+00:00"
+    },
+    "5d70a06daf9e32664be6749575d356a5f4f82d4fe46bd4b0ed9ee8b3c502246b": {
+      "proposal_id": "auto-pcf-pouvoir-achat-travail-5d70a06daf9e",
+      "source_url": "https://www.youtube.com/shorts/lkEm9haIyks",
+      "verified_at": "2026-12-23T19:45:28+00:00"
     },
     "5d757538ea91dce72e0af81e592c4c4b63e233844310425d424a7e5edcef2045": {
       "proposal_id": "auto-jean-luc-melenchon-ecologie-energie-5d757538ea91",
@@ -3761,9 +3776,9 @@
       "verified_at": "2026-08-13T08:51:16+00:00"
     }
   },
-  "last_error_count": 1,
-  "last_processed_count": 2,
-  "last_run_at": "2026-12-22T20:04:46+00:00",
+  "last_error_count": 0,
+  "last_processed_count": 3,
+  "last_run_at": "2026-12-23T19:45:17+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -26150,6 +26165,65 @@
       "updated_at": "2026-11-10T08:34:41+00:00",
       "url": "https://melenchon2027.fr/comment-a-ete-concu-le-programme/"
     },
+    "416fa92bd7b020043944fdad": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "pcf",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "augmentant les salaires et les retraites",
+            "relevance": "party_platform",
+            "statement": "Augmenter les salaires et les retraites pour accroitre le pouvoir d'achat.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le Parti communiste français, par la voix de Fabien Roussel, s'engage explicitement à augmenter les salaires et les retraites pour accroitre le pouvoir d'achat.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "pcf",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "augmentant les salaires et les retraites",
+            "relevance": "party_platform",
+            "statement": "Augmenter les salaires et les retraites pour accroitre le pouvoir d'achat.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le Parti communiste français, par la voix de Fabien Roussel, s'engage explicitement à augmenter les salaires et les retraites pour accroitre le pouvoir d'achat.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "completed_at": "2026-12-23T19:45:28+00:00",
+      "created_at": "2026-12-23T19:45:22+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "6f6c85d488ddadb6071dd2fbde3ce7319fe305b1835f930475d259b6875fa679",
+      "source_title": "Qui gâche Noël ? Fabien Roussel",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-23T19:45:28+00:00",
+      "url": "https://www.youtube.com/shorts/lkEm9haIyks"
+    },
     "41b2229d63c3b320e3a86b37": {
       "canonical_confirmations": [],
       "claims": [],
@@ -38693,6 +38767,26 @@
       "updated_at": "2026-12-16T09:04:07+00:00",
       "url": "https://www.revolutionpermanente.fr/Le-Mans-Un-premier-comite-de-campagne-reussi-pour-la-candidature-d-Anasse-Kazib"
     },
+    "6c1a50a3a8ecc6e4a617325e": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-23T19:45:17+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "df43f6efb19b52dc40302452216cd8917dfa80e9e6c13e0e48c9513acd12d756",
+      "source_title": "Baisser les retraites de 10% ?",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-23T19:45:21+00:00",
+      "url": "https://www.youtube.com/shorts/URTSTtlCR-Q"
+    },
     "6c2a6bf7c4d0e2d0ceb99e48": {
       "canonical_confirmations": [],
       "claims": [],
@@ -44112,6 +44206,137 @@
       "total": 1,
       "updated_at": "2026-11-10T08:35:16+00:00",
       "url": "https://www.youtube.com/watch?v=pxcX-DyK2uQ"
+    },
+    "82436d3b2908fed533c4e4ab": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "construire de nouveaux réacteurs nucléaires et d’accélérer aussi les renouvelables",
+            "relevance": "direct",
+            "statement": "Construire de nouveaux réacteurs nucléaires et accélérer le développement des énergies renouvelables.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Explicitement soutenu par la source pour la campagne 2027 et absent du canonique sous cette formulation exacte.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "supprimer la CSG sur le travail, sans coût pour l’employeur",
+            "relevance": "direct",
+            "statement": "Supprimer la CSG sur le travail, sans surcoût pour l'employeur.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "Correspond exactement à une proposition déjà présente dans le canonique concernant la suppression de la CSG sur le travail.",
+            "related_proposal_id": "auto-gabriel-attal-pouvoir-achat-travail-bb5a966d67c2",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "libérer du temps médical, pour obtenir plus de consultations",
+            "relevance": "direct",
+            "statement": "Libérer du temps médical pour obtenir plus de consultations.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "Explicitement soutenu par la source pour la campagne 2027 et absent du canonique.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "supprimer l’âge légal : chacun part selon sa durée de cotisation",
+            "relevance": "direct",
+            "statement": "Supprimer l'âge légal de départ à la retraite pour que chacun parte selon sa durée de cotisation.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "Correspond exactement à une proposition déjà présente dans le canonique concernant la suppression de l'âge légal de départ à la retraite.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-57839af08199",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "construire de nouveaux réacteurs nucléaires et d’accélérer aussi les renouvelables",
+            "relevance": "direct",
+            "statement": "Construire de nouveaux réacteurs nucléaires et accélérer le développement des énergies renouvelables.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Explicitement soutenu par la source pour la campagne 2027 et absent du canonique sous cette formulation exacte.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "libérer du temps médical, pour obtenir plus de consultations",
+            "relevance": "direct",
+            "statement": "Libérer du temps médical pour obtenir plus de consultations.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "Explicitement soutenu par la source pour la campagne 2027 et absent du canonique.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "completed_at": "2026-12-23T19:45:16+00:00",
+      "created_at": "2026-12-23T19:44:59+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "765252eae634339c73f8865ca02ff762eed600a9964df8bb30a3792b4ecd93a9",
+      "source_title": "Gabriel Attal Président · PRENONS UN TEMPS D'AVANCE · 2027",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-23T19:45:10+00:00",
+      "url": "https://attalpresident.fr/"
     },
     "825c32ee3aa85db90c38fee0": {
       "canonical_confirmations": [
@@ -49739,6 +49964,26 @@
       "total": 1,
       "updated_at": "2026-11-15T08:00:59+00:00",
       "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/"
+    },
+    "94e787cf2de009b90a6a619e": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-23T19:44:54+00:00",
+      "document_types": [
+        "party_programme"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "3bbbfb54338811504c33edd3448d820ee76e89041b9cb206e0cb4b310e5dec0f",
+      "source_title": "L’Avenir en commun – Table des matières - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-23T19:44:58+00:00",
+      "url": "https://melenchon2027.fr/programme/livre/"
     },
     "94e8ce73628e392a7132bb2c": {
       "canonical_confirmations": [],
@@ -65896,6 +66141,26 @@
       "total": 1,
       "updated_at": "2026-09-09T12:29:56+00:00",
       "url": "https://upr.fr/medias/francois-asselineau-en-2027-je-serai-le-seul-candidat-a-la-presidence-de-la-republique-francaise"
+    },
+    "c21342708c13b67bffd457c1": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-23T19:45:34+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "fc37c8a9292b8761421f1cc2fa98ba7ac11da89e6d07840a29294ec79f15820f",
+      "source_title": "🔴 Bally Bagayoko doit accorder des moyens à la Bourse du Travail",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-23T19:45:40+00:00",
+      "url": "https://www.youtube.com/shorts/Bv6Pxrh64Eo"
     },
     "c2779ca44776b5d3e25c1556": {
       "canonical_confirmations": [
@@ -82357,6 +82622,46 @@
       "updated_at": "2026-09-20T16:58:14+00:00",
       "url": "https://www.youtube.com/shorts/GRNYZKhkh5A"
     },
+    "f66c4d08c0894d4156c7653d": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Planification écologique",
+            "relevance": "direct",
+            "statement": "Mettre en oeuvre la planification écologique.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La planification écologique et le conseil à la planification sont explicitement présents dans la source et le canonique.",
+            "related_proposal_id": "auto-la-france-insoumise-ecologie-energie-02d999500b95",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-23T19:44:53+00:00",
+      "created_at": "2026-12-23T19:44:35+00:00",
+      "document_types": [
+        "party_programme"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "3bbbfb54338811504c33edd3448d820ee76e89041b9cb206e0cb4b310e5dec0f",
+      "source_title": "L’Avenir en commun – Table des matières - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-23T19:44:50+00:00",
+      "url": "https://melenchon2027.fr/programme/livre"
+    },
     "f6bf04c40f909df4cded20ff": {
       "canonical_confirmations": [],
       "claims": [],
@@ -83247,6 +83552,26 @@
       "total": 1,
       "updated_at": "2026-11-14T23:08:38+00:00",
       "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7/"
+    },
+    "f981b2e1ac1b536eab81f269": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-23T19:45:32+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "dd6dfc5baa8bcd5bca7b32cdee9704c9795ea51ca42eb8d3a0004119b34765ba",
+      "source_title": "🔴 GUERRE EN UKRAINE : QUELLE POSITION POUR LES RÉVOLUTIONNAIRES ?",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-23T19:45:34+00:00",
+      "url": "https://www.youtube.com/shorts/YnNgrNg93KM"
     },
     "f986089aa878eb0207ea759d": {
       "canonical_confirmations": [
@@ -85605,6 +85930,15 @@
       "status": "retry_abandoned",
       "url": "https://www.pcf.fr/une_candidature_de_gauche_au_service_de_l_aube_et_de_ses_communes"
     },
+    "0e18d8663363": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-23T19:45:16+00:00",
+      "reason": null,
+      "source_sha256": "765252eae634339c73f8865ca02ff762eed600a9964df8bb30a3792b4ecd93a9",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/"
+    },
     "0e6612a0a76a": {
       "chunks_done": null,
       "chunks_total": null,
@@ -86736,6 +87070,15 @@
       "source_sha256": "b1e5b1319ec088b62fcbae4b66638e0c48f7f923314f88231e3f2002fdeb1e09",
       "status": "promoted",
       "url": "https://rassemblementnational.fr/"
+    },
+    "2dd513b6969b": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-23T19:44:58+00:00",
+      "reason": null,
+      "source_sha256": "3bbbfb54338811504c33edd3448d820ee76e89041b9cb206e0cb4b310e5dec0f",
+      "status": "not_confirmed",
+      "url": "https://melenchon2027.fr/programme/livre/"
     },
     "2e85cd818918": {
       "chunks_done": null,
@@ -88864,6 +89207,15 @@
       "source_sha256": "f5d1bc7e25d3d0236a25b78cc696298adaa208ab44ab3201ce75e012e4a556d3",
       "status": "not_confirmed",
       "url": "https://npa-revolutionnaires.org/articles/communique-presidentielle-2027-selma-labib-une-candidature-ouvriere-et-revolutionnaire-soutenue-par-gael-quirante"
+    },
+    "6b1ca763dadc": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-23T19:44:53+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "3bbbfb54338811504c33edd3448d820ee76e89041b9cb206e0cb4b310e5dec0f",
+      "status": "promoted",
+      "url": "https://melenchon2027.fr/programme/livre"
     },
     "6b4643657323": {
       "chunks_done": null,

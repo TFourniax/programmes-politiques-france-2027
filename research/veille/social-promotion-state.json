@@ -348,6 +348,15 @@
       "status": "not_confirmed",
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3myl4vod7zc2i"
     },
+    "0d88eee3b1ca155d76e9": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-23T19:45:40+00:00",
+      "provenance_updates": [],
+      "source_sha256": "fc37c8a9292b8761421f1cc2fa98ba7ac11da89e6d07840a29294ec79f15820f",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/Bv6Pxrh64Eo"
+    },
     "0e418484846b45ca10af": {
       "chunks_done": null,
       "chunks_total": null,
@@ -882,6 +891,15 @@
       "source_sha256": "e60284d87f7ffebae3f58e03f0e0d2954a5f816f9ae2333afc819e5283de7f43",
       "status": "promoted",
       "url": "https://www.youtube.com/shorts/Rgf5OeJIVtM"
+    },
+    "27879c35228af0ed6bee": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-23T19:45:21+00:00",
+      "provenance_updates": [],
+      "source_sha256": "df43f6efb19b52dc40302452216cd8917dfa80e9e6c13e0e48c9513acd12d756",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/URTSTtlCR-Q"
     },
     "27c37c6ee6351c369517": {
       "chunks_done": null,
@@ -4120,6 +4138,15 @@
       "status": "not_confirmed",
       "url": "https://bsky.app/profile/lesecologistes.fr/post/3mtjqtlraxs2h"
     },
+    "bdfb4a8444f41044ec3c": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-23T19:45:34+00:00",
+      "provenance_updates": [],
+      "source_sha256": "dd6dfc5baa8bcd5bca7b32cdee9704c9795ea51ca42eb8d3a0004119b34765ba",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/YnNgrNg93KM"
+    },
     "be39120c6dfb53257305": {
       "chunks_done": null,
       "chunks_total": null,
@@ -4128,6 +4155,15 @@
       "source_sha256": "c6b9dede5980b30f493401ce7e433f232b79f1828930c6562d07dc54f0022b9c",
       "status": "not_confirmed",
       "url": "https://www.youtube.com/shorts/ozI7E_0u8Uc"
+    },
+    "bfba1248b87f38bc0b4d": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-23T19:45:31+00:00",
+      "provenance_updates": [],
+      "source_sha256": "6f6c85d488ddadb6071dd2fbde3ce7319fe305b1835f930475d259b6875fa679",
+      "status": "promoted",
+      "url": "https://www.youtube.com/shorts/lkEm9haIyks"
     },
     "bfd2f443014cc53d0248": {
       "chunks_done": null,
@@ -5714,6 +5750,6 @@
   },
   "last_error_count": 0,
   "last_processed_count": 4,
-  "last_run_at": "2026-12-22T20:05:08+00:00",
+  "last_run_at": "2026-12-23T19:45:40+00:00",
   "version": 2
 }

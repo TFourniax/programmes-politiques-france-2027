@@ -1,0 +1,44 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-23T19:45:17+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 2,
+  "proposals_created": 2,
+  "results": [
+    {
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-23-f66c4d08c089.md",
+      "provenance_updates": [
+        "auto-la-france-insoumise-ecologie-energie-02d999500b95"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "3bbbfb54338811504c33edd3448d820ee76e89041b9cb206e0cb4b310e5dec0f",
+      "status": "promoted",
+      "url": "https://melenchon2027.fr/programme/livre",
+      "verified_at": "2026-12-23T19:44:53+00:00"
+    },
+    {
+      "sha256": "3bbbfb54338811504c33edd3448d820ee76e89041b9cb206e0cb4b310e5dec0f",
+      "status": "not_confirmed",
+      "url": "https://melenchon2027.fr/programme/livre/"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-23-82436d3b2908.md",
+      "proposals": [
+        "proposals/auto/ecologie-energie/auto-gabriel-attal-ecologie-energie-4b4d21f1a293.md",
+        "proposals/auto/services-publics/auto-gabriel-attal-services-publics-219d41af5b9f.md"
+      ],
+      "provenance_updates": [
+        "auto-gabriel-attal-retraites-57839af08199"
+      ],
+      "sha256": "765252eae634339c73f8865ca02ff762eed600a9964df8bb30a3792b4ecd93a9",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://attalpresident.fr/",
+      "verified_at": "2026-12-23T19:45:16+00:00"
+    }
+  ],
+  "status_updates": 0
+}

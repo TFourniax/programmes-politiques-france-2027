@@ -248,6 +248,14 @@
       "reason": "candidate_match_not_unique",
       "status": "ambiguous"
     },
+    "0e18d8663363": {
+      "candidate_id": "gabriel-attal",
+      "event_url": "https://attalpresident.fr/",
+      "new_status": "declared_presidential",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-23T19:41:50+00:00",
+      "status": "already_current"
+    },
     "116bdd1aa955": {
       "event_url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/",
       "owner": "La France insoumise",
@@ -756,6 +764,13 @@
       "event_url": "https://rassemblementnational.fr/",
       "owner": "Rassemblement national",
       "processed_at": "2026-09-14T06:28:29+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    "2dd513b6969b": {
+      "event_url": "https://melenchon2027.fr/programme/livre/",
+      "owner": "La France insoumise",
+      "processed_at": "2026-12-23T19:41:48+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
@@ -1782,6 +1797,13 @@
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne",
       "owner": "Gabriel Attal",
       "processed_at": "2026-09-18T12:19:18+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    "6b1ca763dadc": {
+      "event_url": "https://melenchon2027.fr/programme/livre",
+      "owner": "La France insoumise",
+      "processed_at": "2026-12-23T19:41:48+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
@@ -3323,7 +3345,7 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-22T20:00:42+00:00",
+      "processed_at": "2026-12-23T19:41:49+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
@@ -4147,7 +4169,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2026-12-22T20:00:42+00:00",
+  "last_run_at": "2026-12-23T19:41:50+00:00",
   "last_updated_count": 0,
   "version": 1
 }

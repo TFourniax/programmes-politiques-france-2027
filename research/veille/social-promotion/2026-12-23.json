@@ -1,0 +1,39 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-23T19:45:41+00:00",
+  "partial": 0,
+  "processed": 4,
+  "promoted": 1,
+  "proposals_created": 1,
+  "provenance_updates": 0,
+  "results": [
+    {
+      "sha256": "df43f6efb19b52dc40302452216cd8917dfa80e9e6c13e0e48c9513acd12d756",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/URTSTtlCR-Q"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/partys/pcf/2026-12-23-416fa92bd7b0.md",
+      "proposals": [
+        "proposals/auto/pouvoir-achat-travail/auto-pcf-pouvoir-achat-travail-5d70a06daf9e.md"
+      ],
+      "sha256": "6f6c85d488ddadb6071dd2fbde3ce7319fe305b1835f930475d259b6875fa679",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://www.youtube.com/shorts/lkEm9haIyks",
+      "verified_at": "2026-12-23T19:45:28+00:00"
+    },
+    {
+      "sha256": "dd6dfc5baa8bcd5bca7b32cdee9704c9795ea51ca42eb8d3a0004119b34765ba",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/YnNgrNg93KM"
+    },
+    {
+      "sha256": "fc37c8a9292b8761421f1cc2fa98ba7ac11da89e6d07840a29294ec79f15820f",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/Bv6Pxrh64Eo"
+    }
+  ],
+  "status_updates": 0
+}

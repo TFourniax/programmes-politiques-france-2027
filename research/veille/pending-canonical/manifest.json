@@ -1,7 +1,7 @@
 {
   "version": 1,
   "created_at": "2026-08-17T19:57:19.441897+00:00",
-  "updated_at": "2026-12-22T20:05:13.894252+00:00",
+  "updated_at": "2026-12-23T19:45:44.982717+00:00",
   "files": [
     {
       "path": "corpus/2027/auto/candidates/anasse-kazib/2026-08-28-38891602d9d9.md",
@@ -1059,6 +1059,11 @@
       "size": 1804
     },
     {
+      "path": "corpus/2027/auto/candidates/gabriel-attal/2026-12-23-82436d3b2908.md",
+      "sha256": "07222716aecf7eb1fe09a250d333f16b884b0dbda2ed4a45410161a4bf7d1537",
+      "size": 2021
+    },
+    {
       "path": "corpus/2027/auto/candidates/jean-luc-melenchon/2026-09-18-a1a666a8c110.md",
       "sha256": "99f12b6306b3eb9f82656ab72619f2e05a9b7b4048172fc10120f2b1a06bc179",
       "size": 1790
@@ -1594,6 +1599,11 @@
       "size": 1888
     },
     {
+      "path": "corpus/2027/auto/partys/la-france-insoumise/2026-12-23-f66c4d08c089.md",
+      "sha256": "b326d860ecd7cad251288e45aa4bb6a74aa089866cf2ec394bb70b19e11a3180",
+      "size": 1675
+    },
+    {
       "path": "corpus/2027/auto/partys/les-ecologistes/2026-08-17-9c2f01b4f3fc.md",
       "sha256": "7428e5a97fe23cdf12e989ff8d3971e9ff7e57ab52e42db197319b471f78a620",
       "size": 1735
@@ -1937,6 +1947,11 @@
       "path": "corpus/2027/auto/partys/pcf/2026-12-22-f986089aa878.md",
       "sha256": "a25f19e0cdb793bed9d8bc243a63ba2e5dac06a8ca28cfdb7b599fe72e25472d",
       "size": 1654
+    },
+    {
+      "path": "corpus/2027/auto/partys/pcf/2026-12-23-416fa92bd7b0.md",
+      "sha256": "4dc853b34c89774988fb9d6e1331fbf798f5f1d220c00818b1b86d73d931f6f1",
+      "size": 1410
     },
     {
       "path": "corpus/2027/auto/partys/rassemblement-national/2026-08-25-102fb3404440.md",
@@ -2749,6 +2764,11 @@
       "size": 1970
     },
     {
+      "path": "proposals/auto/ecologie-energie/auto-gabriel-attal-ecologie-energie-4b4d21f1a293.md",
+      "sha256": "7e97de5234d38909014f232c7c161970fd81c56f654135a96eb5167fb86d0ee2",
+      "size": 1349
+    },
+    {
       "path": "proposals/auto/ecologie-energie/auto-gabriel-attal-ecologie-energie-566790780f4b.md",
       "sha256": "85de567d507bdb110c42b15489f0e897e7f794f0294fe084a1b29a9b5799fc13",
       "size": 1264
@@ -2795,8 +2815,8 @@
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-02d999500b95.md",
-      "sha256": "5d8ed66eee22fd2c7308892c98b3a006172547e5af5aeba3c1ffeddb40b60775",
-      "size": 1787
+      "sha256": "db54eea383f4ddbd92899019812ed339037926561687cb207ab5983e396f9451",
+      "size": 1947
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-044b80c7b6ea.md",
@@ -4819,6 +4839,11 @@
       "size": 1490
     },
     {
+      "path": "proposals/auto/pouvoir-achat-travail/auto-pcf-pouvoir-achat-travail-5d70a06daf9e.md",
+      "sha256": "4f61e038eef97de08eaa0d8583594e8207f459686c899a931cd3e20bf5cb432b",
+      "size": 1188
+    },
+    {
       "path": "proposals/auto/pouvoir-achat-travail/auto-rassemblement-national-pouvoir-achat-travail-1d658d91f4a3.md",
       "sha256": "88ed3b33db9911e5e129812f1aa5402387bc8d749e8006cc87642a6bb84f7346",
       "size": 2956
@@ -4900,8 +4925,8 @@
     },
     {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-57839af08199.md",
-      "sha256": "c3c4cda1894cab86d1be02430a30d84128cf3e96c8d4779a73a84f93163a822a",
-      "size": 3414
+      "sha256": "17bda2c380dcaebd1441f00ee08cb5e86f7f1b69edb4578c0e7f6d9b5faa0cba",
+      "size": 3556
     },
     {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-96c306f4d208.md",
@@ -5292,6 +5317,11 @@
       "path": "proposals/auto/services-publics/auto-gabriel-attal-services-publics-0b16aea25279.md",
       "sha256": "fef6ab3d4de51f3f67aef4bc85c10d526b470b0280e302d4617c492390a05585",
       "size": 2150
+    },
+    {
+      "path": "proposals/auto/services-publics/auto-gabriel-attal-services-publics-219d41af5b9f.md",
+      "sha256": "c1ddaf4992d48754e4f86e3e0c632d4fe8f77e505d89341ee88791721f92025a",
+      "size": 1188
     },
     {
       "path": "proposals/auto/services-publics/auto-gabriel-attal-services-publics-49648e2d66c3.md",
