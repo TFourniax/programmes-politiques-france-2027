@@ -1015,6 +1015,11 @@
       "source_url": "https://parti-equinoxe.fr/programme-2027/reprendre-la-main-sur-notre-production/",
       "verified_at": "2026-11-11T07:53:50+00:00"
     },
+    "4046bcf571f918d64f22e74754782be4929150d6070c66ff2762f5992cffb8aa": {
+      "proposal_id": "auto-gabriel-attal-retraites-4046bcf571f9",
+      "source_url": "https://attalpresident.fr/actualites/retraites-gabriel-attal-systeme-libre-simple-universel",
+      "verified_at": "2026-12-24T19:40:01+00:00"
+    },
     "40f8f6f2f3598d012b599d93092bf8a1309e9dfbd349fe113f50eb5ea52bc296": {
       "proposal_id": "auto-la-france-insoumise-services-publics-40f8f6f2f359",
       "source_url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7/",
@@ -1404,6 +1409,11 @@
       "proposal_id": "auto-nouvelle-energie-fiscalite-redistribution-5d7a97525570",
       "source_url": "https://www.unenouvelleenergie.fr/notre-programme/",
       "verified_at": "2026-08-29T17:19:56+00:00"
+    },
+    "5dd63aaf34c8f287bd3185b737f85d7826b8653a99e1f19644552a613c72b951": {
+      "proposal_id": "auto-equinoxe-retraites-5dd63aaf34c8",
+      "source_url": "https://www.youtube.com/shorts/4ajGkzprSzQ",
+      "verified_at": "2026-12-24T19:40:19+00:00"
     },
     "5de5e8ed384510f5bf948780cbf8141a5c3d3a0931f609f0772ecd53c0a51ede": {
       "proposal_id": "auto-rassemblement-national-immigration-integration-5de5e8ed3845",
@@ -3215,6 +3225,11 @@
       "source_url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
       "verified_at": "2026-10-25T17:11:38+00:00"
     },
+    "da69c5c3c84dd24aebb0ff4388007975829b01aa3b2c574191dda2661a357d22": {
+      "proposal_id": "auto-gabriel-attal-securite-justice-da69c5c3c84d",
+      "source_url": "https://attalpresident.fr/programme/mesures/livre-blanc-defense-2027",
+      "verified_at": "2026-12-24T19:40:11+00:00"
+    },
     "da9061d46e28da485247591c8d20a32216f52a8fe1402d634af93a705845cb64": {
       "proposal_id": "auto-marine-tondelier-ecologie-energie-da9061d46e28",
       "source_url": "https://bsky.app/profile/marinetondelier.fr/post/3mxvqglw7bc2x",
@@ -3783,7 +3798,7 @@
   },
   "last_error_count": 0,
   "last_processed_count": 3,
-  "last_run_at": "2026-12-24T07:41:13+00:00",
+  "last_run_at": "2026-12-24T19:40:14+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -4558,6 +4573,65 @@
       "total": 1,
       "updated_at": "2026-08-18T08:07:54+00:00",
       "url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/"
+    },
+    "03ba7d23d770236fa7b13df8": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "equinoxe",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Tout le monde a le droit à une retraite décente.",
+            "relevance": "party_platform",
+            "statement": "Le parti Équinoxe défend le droit à une retraite décente pour tous.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "L'acteur Equinoxe et la position sur le droit a une retraite decente sont explicitement soutenus par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "equinoxe",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Tout le monde a le droit à une retraite décente.",
+            "relevance": "party_platform",
+            "statement": "Le parti Équinoxe défend le droit à une retraite décente pour tous.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "L'acteur Equinoxe et la position sur le droit a une retraite decente sont explicitement soutenus par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "completed_at": "2026-12-24T19:40:19+00:00",
+      "created_at": "2026-12-24T19:40:15+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "267e28e82bd57f2f7b10a2ce3d62539b50c0f219b9239dfa9fa235695ec5d995",
+      "source_title": "Parlons Des Retraites",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-24T19:40:19+00:00",
+      "url": "https://www.youtube.com/shorts/4ajGkzprSzQ"
     },
     "040dc65816da1eb390ef1632": {
       "canonical_confirmations": [],
@@ -6316,6 +6390,103 @@
       "total": 2,
       "updated_at": "2026-12-04T08:24:47+00:00",
       "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/"
+    },
+    "08aa026135b1af446c86f842": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Gabriel Attal propose de la supprimer et de ne garder qu'un critère : la durée de cotisation.",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de supprimer l'âge légal de départ à la retraite pour ne garder que la durée de cotisation.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition de supprimer l'âge légal au profit de la durée de cotisation est explicitement soutenue et déjà présente dans le canonique.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-57839af08199",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Le projet les remplace par un système universel, avec les mêmes règles pour tous les Français",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de remplacer les régimes actuels par un système universel doté des mêmes règles pour tous.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "Le système universel avec les mêmes règles pour tous est explicitement soutenu par la source et n'a pas d'équivalent exact et direct dans le canonique actuel.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "un compte ouvert à chaque naissance, abondé de 1 000 € par l'État",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose d'ajouter un pilier de capitalisation avec un compte ouvert à chaque naissance et abondé de 1 000 euros par l'État.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "La mesure concernant le compte de 1 000 euros à chaque naissance abondé par l'État est explicitement soutenue et déjà présente dans le canonique.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-e6d298040aef",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Le projet les remplace par un système universel, avec les mêmes règles pour tous les Français",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de remplacer les régimes actuels par un système universel doté des mêmes règles pour tous.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "Le système universel avec les mêmes règles pour tous est explicitement soutenu par la source et n'a pas d'équivalent exact et direct dans le canonique actuel.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "completed_at": "2026-12-24T19:40:05+00:00",
+      "created_at": "2026-12-24T19:39:56+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-12-24"
+      ],
+      "sha256": "47b5e6d3b07795d84e949290ebd1e8fc271f6877fc09ed2eb9fa936db96676a0",
+      "source_title": "Retraites : le système libre et universel de Gabriel Attal",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-24T19:40:01+00:00",
+      "url": "https://attalpresident.fr/actualites/retraites-gabriel-attal-systeme-libre-simple-universel"
     },
     "08ca2202dcb98b2eba8d4f3b": {
       "canonical_confirmations": [
@@ -19082,6 +19253,26 @@
       "updated_at": "2026-12-19T22:23:26+00:00",
       "url": "https://www.youtube.com/shorts/9bP0LyBLXZI"
     },
+    "32f8ca9c515cbdb7f7be09f8": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-24T19:40:23+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "7485a695ad7effca43188353baf276e7d4e1ffabd6d0e93e162e4d3bae092112",
+      "source_title": "Monsieur le ministre, agissez ! Fabien Roussel.",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-24T19:40:25+00:00",
+      "url": "https://www.youtube.com/shorts/b0qs5z1Idvc"
+    },
     "338eae41dc5127b6b8859753": {
       "canonical_confirmations": [],
       "claims": [],
@@ -27215,6 +27406,26 @@
       "updated_at": "2026-10-18T21:39:55+00:00",
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3my6c2mbmvk2y"
     },
+    "453270e780830bbcc6516a3a": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-24T19:40:22+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "cc4c11856cb4426266e96a989bfb1a9a1f3cd0ab94ec353f216f002591759198",
+      "source_title": "ANASSE KAZIB à MARSEILLE, pour porter une candidature OUVRIÈRE et RÉVOLUTIONNAIRE en 2027 !",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-24T19:40:23+00:00",
+      "url": "https://www.youtube.com/watch?v=Pk11M36kAiA"
+    },
     "458e5ab130b990e583bf846e": {
       "canonical_confirmations": [
         {
@@ -32952,6 +33163,100 @@
       "total": 1,
       "updated_at": "2026-11-08T18:29:01+00:00",
       "url": "https://parti-equinoxe.fr/programme-2027/recompenser-les-menages-les-plus-sobres/"
+    },
+    "582953a992c720a55e76e9c7": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Attal propose de construire de nouveaux réacteurs nucléaires et d’accélérer aussi les renouvelables.",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de construire de nouveaux réacteurs nucléaires et d'accélérer le développement des énergies renouvelables.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition de construire de nouveaux réacteurs nucléaires et d'accélérer les renouvelables est explicitement présente dans le canonical.",
+            "related_proposal_id": "auto-gabriel-attal-ecologie-energie-4b4d21f1a293",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Attal propose de supprimer la CSG sur le travail, sans coût pour l’employeur.",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de supprimer la CSG sur le travail sans imposer de coût pour l'employeur.",
+            "topic": "fiscalite-redistribution"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La suppression de la CSG sur le travail sans coût pour l'employeur est explicitement présente dans le canonical.",
+            "related_proposal_id": "auto-gabriel-attal-fiscalite-redistribution-4f0ca2770168",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Attal propose de libérer du temps médical, pour obtenir plus de consultations.",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de libérer du temps médical afin d'obtenir davantage de consultations.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "La libération du temps médical pour obtenir plus de consultations est explicitement présente dans le canonical.",
+            "related_proposal_id": "auto-gabriel-attal-services-publics-219d41af5b9f",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Attal propose de supprimer l’âge légal : chacun part selon sa durée de cotisation.",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de supprimer l'âge légal de départ à la retraite pour que chacun parte selon sa durée de cotisation.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "La suppression de l'âge légal de départ à la retraite selon la durée de cotisation est explicitement présente dans le canonical.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-57839af08199",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-24T19:39:55+00:00",
+      "created_at": "2026-12-24T19:39:44+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "89e8f08359858708065d85f7e4759d4054899faee3aa1922d2fb5a06e1466d13",
+      "source_title": "Gabriel Attal 2027 · Site officiel · Prenons un temps d'avance",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-24T19:39:50+00:00",
+      "url": "https://attalpresident.fr/"
     },
     "583e2e524ffc4d17aa8ac01e": {
       "claims": [],
@@ -49385,6 +49690,26 @@
       "total": 1,
       "updated_at": "2026-10-01T23:22:36+00:00",
       "url": "https://www.youtube.com/shorts/Oj3OvVLH04o"
+    },
+    "917affd13a16a9cc9d2527f3": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-24T19:40:25+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "3c5daf028ed0f31d65d6da10b81987a239deb4bca65d869cd61a371611b41f7d",
+      "source_title": "Trois mois pour la présidentielle - Les Ruches Françaises",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-24T19:40:26+00:00",
+      "url": "https://www.youtube.com/watch?v=cVlfb9kMyFc"
     },
     "91915142ce373ceb7530ebed": {
       "canonical_confirmations": [],
@@ -72850,6 +73175,67 @@
       "updated_at": "2026-08-27T23:09:40+00:00",
       "url": "https://www.unenouvelleenergie.fr/notre-programme/"
     },
+    "d3c038a8083640a927a04bfa": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Publier dès 2027 un nouveau Livre blanc de la défense",
+            "relevance": "direct",
+            "statement": "Publier dès 2027 un nouveau Livre blanc de la défense nationale",
+            "topic": "securite-justice"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition est explicitement soutenue par la source officielle pour 2027 et ne figure pas dans le canon actuel.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Publier dès 2027 un nouveau Livre blanc de la défense",
+            "relevance": "direct",
+            "statement": "Publier dès 2027 un nouveau Livre blanc de la défense nationale",
+            "topic": "securite-justice"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition est explicitement soutenue par la source officielle pour 2027 et ne figure pas dans le canon actuel.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "completed_at": "2026-12-24T19:40:11+00:00",
+      "created_at": "2026-12-24T19:40:06+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-12-24"
+      ],
+      "sha256": "2073d91212e31fba2b0de6e37a607e6612ec9027ae268058f811393ca19cf71b",
+      "source_title": "Défense : un nouveau Livre blanc dès 2027 | Gabriel Attal 2027",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-24T19:40:11+00:00",
+      "url": "https://attalpresident.fr/programme/mesures/livre-blanc-defense-2027"
+    },
     "d3d24259ecb26d2bfaf86453": {
       "canonical_confirmations": [
         {
@@ -86239,6 +86625,15 @@
       "status": "not_confirmed",
       "url": "https://anasse2027.fr/"
     },
+    "0cf3c9dcaa85": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-24T19:40:05+00:00",
+      "reason": null,
+      "source_sha256": "47b5e6d3b07795d84e949290ebd1e8fc271f6877fc09ed2eb9fa936db96676a0",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/actualites/retraites-gabriel-attal-systeme-libre-simple-universel"
+    },
     "0dc12da3643c": {
       "chunks_done": null,
       "chunks_total": null,
@@ -91719,6 +92114,15 @@
       "status": "promoted",
       "url": "https://melenchon2027.fr/programme2025/livre/chapitre6/"
     },
+    "abdd4348e8c0": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-24T19:40:14+00:00",
+      "reason": null,
+      "source_sha256": "2073d91212e31fba2b0de6e37a607e6612ec9027ae268058f811393ca19cf71b",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/mesures/livre-blanc-defense-2027"
+    },
     "abde1af1d682": {
       "chunks_done": null,
       "chunks_total": 1,
@@ -93915,6 +94319,15 @@
       "source_sha256": "0378bb997c130a0f4a1adc1db31f254f32bed8fd7d88f1aaacf17e644978f45e",
       "status": "promoted",
       "url": "https://upr.fr/actualites/apres-villiers-cest-charles-gave-qui-feint-dignorer-ma-candidature"
+    },
+    "ea702a42569f": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-24T19:39:55+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "89e8f08359858708065d85f7e4759d4054899faee3aa1922d2fb5a06e1466d13",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/"
     },
     "ea905626cb2e": {
       "chunks_done": null,

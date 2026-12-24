@@ -240,6 +240,13 @@
       "processed_at": "2026-09-10T21:44:25+00:00",
       "status": "already_current"
     },
+    "0cf3c9dcaa85": {
+      "event_url": "https://attalpresident.fr/actualites/retraites-gabriel-attal-systeme-libre-simple-universel",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-24T19:37:19+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "0dc12da3643c": {
       "event_url": "https://rassemblementnational.fr/",
       "owner": "Rassemblement national",
@@ -3360,7 +3367,7 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-24T07:37:08+00:00",
+      "processed_at": "2026-12-24T19:37:18+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
@@ -3821,6 +3828,14 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "ea702a42569f": {
+      "candidate_id": "gabriel-attal",
+      "event_url": "https://attalpresident.fr/",
+      "new_status": "declared_presidential",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-24T19:37:19+00:00",
+      "status": "already_current"
+    },
     "ea7986b7bde0": {
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne",
       "owner": "Gabriel Attal",
@@ -4191,7 +4206,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2026-12-24T07:37:09+00:00",
+  "last_run_at": "2026-12-24T19:37:19+00:00",
   "last_updated_count": 0,
   "version": 1
 }

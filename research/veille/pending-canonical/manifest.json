@@ -1,7 +1,7 @@
 {
   "version": 1,
   "created_at": "2026-08-17T19:57:19.441897+00:00",
-  "updated_at": "2026-12-24T07:41:25.257337+00:00",
+  "updated_at": "2026-12-24T19:40:30.336078+00:00",
   "files": [
     {
       "path": "corpus/2027/auto/candidates/anasse-kazib/2026-08-28-38891602d9d9.md",
@@ -1069,6 +1069,11 @@
       "size": 2021
     },
     {
+      "path": "corpus/2027/auto/candidates/gabriel-attal/2026-12-24-08aa026135b1.md",
+      "sha256": "c601470ed47a9d5a078c08bb9935429b8253f3fc338990e3b014315ae5a5df13",
+      "size": 2198
+    },
+    {
       "path": "corpus/2027/auto/candidates/gabriel-attal/2026-12-24-1657cbaae1c8.md",
       "sha256": "678cc860589f97c05a3f7404e80d90f880c970758c322d11f0c718310e339b15",
       "size": 1826
@@ -1077,6 +1082,16 @@
       "path": "corpus/2027/auto/candidates/gabriel-attal/2026-12-24-42a3df6add2a.md",
       "sha256": "188b2f6af0084d96d822a1d2475646ab160945509d8c7d7775501efcbd07802f",
       "size": 2184
+    },
+    {
+      "path": "corpus/2027/auto/candidates/gabriel-attal/2026-12-24-582953a992c7.md",
+      "sha256": "04001df64dffb8abd8af4b1795ad87992120718d73f866d6970146c32ff9dea8",
+      "size": 2430
+    },
+    {
+      "path": "corpus/2027/auto/candidates/gabriel-attal/2026-12-24-d3c038a80836.md",
+      "sha256": "ad170cdf754a9acf0268441833efd6ce733cf8ffcd3c35b84ed850705e4970ab",
+      "size": 1508
     },
     {
       "path": "corpus/2027/auto/candidates/jean-luc-melenchon/2026-09-18-a1a666a8c110.md",
@@ -1257,6 +1272,11 @@
       "path": "corpus/2027/auto/partys/equinoxe/2026-12-19-d3dc0f4336f6.md",
       "sha256": "437242f6015ead92b46aaeaadbb269acc974ca86b2bbc9c117c51b391aa76946",
       "size": 2444
+    },
+    {
+      "path": "corpus/2027/auto/partys/equinoxe/2026-12-21-03ba7d23d770.md",
+      "sha256": "307a53bc1efdf40ab21f6c34e2e31b7bee850dcedcaad337117f42ad64619b16",
+      "size": 1374
     },
     {
       "path": "corpus/2027/auto/partys/generation-ecologie/2026-06-07-3b6080336dbf.md",
@@ -2780,8 +2800,8 @@
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-gabriel-attal-ecologie-energie-4b4d21f1a293.md",
-      "sha256": "31e63ae86ada2ef58bac609daae8ec033ea18477db2bb9d6b605b285733d1060",
-      "size": 1642
+      "sha256": "32881d4d57a548df399482b3a1f87c20d1dc0be8f43fc92bc3c68cbca159d87b",
+      "size": 1754
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-gabriel-attal-ecologie-energie-566790780f4b.md",
@@ -4090,8 +4110,8 @@
     },
     {
       "path": "proposals/auto/fiscalite-redistribution/auto-gabriel-attal-fiscalite-redistribution-4f0ca2770168.md",
-      "sha256": "7248a9db9a64513d3484070eb11a9d6b0c8ca9aefe71c8957bf2a65ac3b35b20",
-      "size": 1244
+      "sha256": "8d14ba7a876fa92da714ede2990297c0a207470f65496788b2b6966dd0677a7a",
+      "size": 1537
     },
     {
       "path": "proposals/auto/fiscalite-redistribution/auto-gabriel-attal-fiscalite-redistribution-a0726b013dd5.md",
@@ -4939,14 +4959,24 @@
       "size": 1241
     },
     {
+      "path": "proposals/auto/retraites/auto-equinoxe-retraites-5dd63aaf34c8.md",
+      "sha256": "69d0adf2cc3eba34a7555025d7b3d552760634041f71f5b5f917e6f326624a50",
+      "size": 1185
+    },
+    {
+      "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-4046bcf571f9.md",
+      "sha256": "c222cf4e37de3c9944977b100bb596a724f24c57cca7aba5446b139e0f3a67ad",
+      "size": 1439
+    },
+    {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-5213be62bb01.md",
       "sha256": "d250a7fe837497f9e7b7984c000b86d6f4d53046b4baab2ea98ea8b19d687406",
       "size": 2513
     },
     {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-57839af08199.md",
-      "sha256": "358014107a1aff57d7c74711d8351a6c094a9926986d31bfe7e1eed26b98eb55",
-      "size": 3780
+      "sha256": "147d2f8f36729735cbb9222f42557cff8caedd4ab73eb4f79ab2b9bcb100f41b",
+      "size": 4097
     },
     {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-96c306f4d208.md",
@@ -4960,8 +4990,8 @@
     },
     {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-e6d298040aef.md",
-      "sha256": "d0dc2475b718126d5802bd3034caba0bd4dc7729e81bceca3ab5a5da6191b8e2",
-      "size": 2022
+      "sha256": "3b033c0de417d225962fe381e4ab44db59f330572f8f5b382e1ef941ff673752",
+      "size": 2229
     },
     {
       "path": "proposals/auto/retraites/auto-la-france-insoumise-retraites-072a5c2fa1c0.md",
@@ -5092,6 +5122,11 @@
       "path": "proposals/auto/securite-justice/auto-gabriel-attal-securite-justice-4591f47237a6.md",
       "sha256": "9d22a5469dab7c5396e1235af96c10eaca221276f8dad484e5535731dfe22726",
       "size": 2034
+    },
+    {
+      "path": "proposals/auto/securite-justice/auto-gabriel-attal-securite-justice-da69c5c3c84d.md",
+      "sha256": "440e6b81b2b665cbeb01aefcb4e359028bce94988171ec763cf7b0299db5f882",
+      "size": 1234
     },
     {
       "path": "proposals/auto/securite-justice/auto-la-france-insoumise-securite-justice-0e709568045a.md",
@@ -5340,8 +5375,8 @@
     },
     {
       "path": "proposals/auto/services-publics/auto-gabriel-attal-services-publics-219d41af5b9f.md",
-      "sha256": "8f07780b38340f41e40428d30d753569a540a3349ad15bb10ec937a6b79c67b0",
-      "size": 1481
+      "sha256": "e473e9d07f8e79ac7d79e63004c3c917e61ed4a913282849c75508e9cc6e8583",
+      "size": 1593
     },
     {
       "path": "proposals/auto/services-publics/auto-gabriel-attal-services-publics-49648e2d66c3.md",

@@ -1,0 +1,54 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-24T19:40:14+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 3,
+  "proposals_created": 2,
+  "results": [
+    {
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-24-582953a992c7.md",
+      "provenance_updates": [
+        "auto-gabriel-attal-ecologie-energie-4b4d21f1a293",
+        "auto-gabriel-attal-fiscalite-redistribution-4f0ca2770168",
+        "auto-gabriel-attal-retraites-57839af08199",
+        "auto-gabriel-attal-services-publics-219d41af5b9f"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "89e8f08359858708065d85f7e4759d4054899faee3aa1922d2fb5a06e1466d13",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/",
+      "verified_at": "2026-12-24T19:39:55+00:00"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-24-08aa026135b1.md",
+      "proposals": [
+        "proposals/auto/retraites/auto-gabriel-attal-retraites-4046bcf571f9.md"
+      ],
+      "provenance_updates": [
+        "auto-gabriel-attal-retraites-57839af08199",
+        "auto-gabriel-attal-retraites-e6d298040aef"
+      ],
+      "sha256": "47b5e6d3b07795d84e949290ebd1e8fc271f6877fc09ed2eb9fa936db96676a0",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://attalpresident.fr/actualites/retraites-gabriel-attal-systeme-libre-simple-universel",
+      "verified_at": "2026-12-24T19:40:05+00:00"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-24-d3c038a80836.md",
+      "proposals": [
+        "proposals/auto/securite-justice/auto-gabriel-attal-securite-justice-da69c5c3c84d.md"
+      ],
+      "sha256": "2073d91212e31fba2b0de6e37a607e6612ec9027ae268058f811393ca19cf71b",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://attalpresident.fr/programme/mesures/livre-blanc-defense-2027",
+      "verified_at": "2026-12-24T19:40:11+00:00"
+    }
+  ],
+  "status_updates": 0
+}

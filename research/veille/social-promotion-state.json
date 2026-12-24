@@ -557,6 +557,15 @@
       "status": "not_confirmed",
       "url": "https://www.youtube.com/shorts/OFABfN4oWng"
     },
+    "180f356f37631118d040": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-24T19:40:23+00:00",
+      "provenance_updates": [],
+      "source_sha256": "cc4c11856cb4426266e96a989bfb1a9a1f3cd0ab94ec353f216f002591759198",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=Pk11M36kAiA"
+    },
     "182ea84e3928d8fa24e9": {
       "chunks_done": null,
       "chunks_total": null,
@@ -2798,6 +2807,15 @@
       "source_sha256": "da0af2dd47771c6bc52d170f6432c086a7bd63ffce38105db3b27cad79a6596c",
       "status": "promoted",
       "url": "https://www.youtube.com/watch?v=1AlcbLvqoZ0"
+    },
+    "80bd7a83c0368509bde4": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-24T19:40:25+00:00",
+      "provenance_updates": [],
+      "source_sha256": "7485a695ad7effca43188353baf276e7d4e1ffabd6d0e93e162e4d3bae092112",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/b0qs5z1Idvc"
     },
     "80f0a49ddbe8a6b2584e": {
       "chunks_done": null,
@@ -5207,6 +5225,15 @@
       "status": "not_confirmed",
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3n22u4s23zr2g"
     },
+    "e8aa2471bd89f8a3f3fc": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-24T19:40:26+00:00",
+      "provenance_updates": [],
+      "source_sha256": "3c5daf028ed0f31d65d6da10b81987a239deb4bca65d869cd61a371611b41f7d",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=cVlfb9kMyFc"
+    },
     "e93fc20e0192c7f345cc": {
       "chunks_done": null,
       "chunks_total": null,
@@ -5549,6 +5576,15 @@
       "status": "not_confirmed",
       "url": "https://www.youtube.com/shorts/L-erLsxQU3k"
     },
+    "f75a9af0bd112e0969cd": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-24T19:40:21+00:00",
+      "provenance_updates": [],
+      "source_sha256": "267e28e82bd57f2f7b10a2ce3d62539b50c0f219b9239dfa9fa235695ec5d995",
+      "status": "promoted",
+      "url": "https://www.youtube.com/shorts/4ajGkzprSzQ"
+    },
     "f7aaa4217349db55c65d": {
       "chunks_done": null,
       "chunks_total": null,
@@ -5786,6 +5822,6 @@
   },
   "last_error_count": 0,
   "last_processed_count": 4,
-  "last_run_at": "2026-12-24T07:41:21+00:00",
+  "last_run_at": "2026-12-24T19:40:27+00:00",
   "version": 2
 }

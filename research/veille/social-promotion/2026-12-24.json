@@ -1,31 +1,38 @@
 {
   "errors": [],
-  "generated_at": "2026-12-24T07:41:21+00:00",
+  "generated_at": "2026-12-24T19:40:27+00:00",
   "partial": 0,
   "processed": 4,
-  "promoted": 0,
-  "proposals_created": 0,
+  "promoted": 1,
+  "proposals_created": 1,
   "provenance_updates": 0,
   "results": [
     {
-      "sha256": "6649d982fb9187011e628a1bf9c8e4d2228d30b4f85a49ae54aaa8cc9dd9a419",
-      "status": "not_confirmed",
-      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n5dyybwobc2o"
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/partys/equinoxe/2026-12-21-03ba7d23d770.md",
+      "proposals": [
+        "proposals/auto/retraites/auto-equinoxe-retraites-5dd63aaf34c8.md"
+      ],
+      "sha256": "267e28e82bd57f2f7b10a2ce3d62539b50c0f219b9239dfa9fa235695ec5d995",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://www.youtube.com/shorts/4ajGkzprSzQ",
+      "verified_at": "2026-12-24T19:40:19+00:00"
     },
     {
-      "sha256": "7ce0193dd4db1410cff44a492352242fca21d29c59012153c3a791e909629a72",
+      "sha256": "cc4c11856cb4426266e96a989bfb1a9a1f3cd0ab94ec353f216f002591759198",
       "status": "not_confirmed",
-      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n5dtywuuoc2e"
+      "url": "https://www.youtube.com/watch?v=Pk11M36kAiA"
     },
     {
-      "sha256": "870e686d71c1635fd133725c657d35bb8041cb1a339ad763b11c7ff7bc729b80",
+      "sha256": "7485a695ad7effca43188353baf276e7d4e1ffabd6d0e93e162e4d3bae092112",
       "status": "not_confirmed",
-      "url": "https://www.youtube.com/shorts/NOzAQJYLNEw"
+      "url": "https://www.youtube.com/shorts/b0qs5z1Idvc"
     },
     {
-      "sha256": "db5548b4ce5497db49f08684f6610e4c0c269bbed48748bea29745c3631cc506",
+      "sha256": "3c5daf028ed0f31d65d6da10b81987a239deb4bca65d869cd61a371611b41f7d",
       "status": "not_confirmed",
-      "url": "https://www.youtube.com/watch?v=ykYsOnqatMI"
+      "url": "https://www.youtube.com/watch?v=cVlfb9kMyFc"
     }
   ],
   "status_updates": 0
