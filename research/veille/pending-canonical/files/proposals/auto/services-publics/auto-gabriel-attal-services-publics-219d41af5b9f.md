@@ -5,7 +5,7 @@ entity_id: gabriel-attal
 topic: services-publics
 certainty: explicit
 proposal_status: current
-source_document_ids: [auto-gabriel-attal-2026-12-23-82436d3b2908]
+source_document_ids: [auto-gabriel-attal-2026-12-23-82436d3b2908, auto-gabriel-attal-2026-12-24-42a3df6add2a]
 source_url: https://attalpresident.fr/
 source_tier: tier_1_primary_official
 first_documented_at: '2026-12-23'
@@ -14,6 +14,10 @@ verification_state: verified
 verification_method: primary_source_exact_quote_plus_independent_gemini_verifier_plus_chronology_guard
 evidence_sha256: 765252eae634339c73f8865ca02ff762eed600a9964df8bb30a3792b4ecd93a9
 generated_by: scripts/auto_promote.py
+source_urls: ['https://attalpresident.fr/']
+evidence_sha256s: [765252eae634339c73f8865ca02ff762eed600a9964df8bb30a3792b4ecd93a9, 70379878cdd76ce6f366f96a3edcd9843736a788dcf16b20534930e23ab1cb96]
+confirmation_count: 2
+last_confirmed_at: '2026-12-24'
 ---
 
 # Libérer du temps médical pour obtenir plus de consultations

@@ -7,7 +7,7 @@ topic: retraites
 certainty: explicit
 proposal_status: current
 source_document_ids: [auto-gabriel-attal-2026-06-17-e71513d3a614, auto-gabriel-attal-2026-11-06-d93adb069b37, auto-gabriel-attal-2026-12-11-5f7e36d04515,
-  auto-gabriel-attal-2026-12-12-bb9e7d659417, auto-gabriel-attal-2026-12-18-15681df191c5]
+  auto-gabriel-attal-2026-12-12-bb9e7d659417, auto-gabriel-attal-2026-12-18-15681df191c5, auto-gabriel-attal-2026-12-24-1657cbaae1c8]
 source_url: https://attalpresident.fr/programme/mesures/interessement-vers-epargne-retraite
 source_tier: tier_1_primary_official
 first_documented_at: '2026-06-17'
@@ -20,9 +20,9 @@ source_urls: ['https://attalpresident.fr/programme/mesures/interessement-vers-ep
   'https://attalpresident.fr/programme/vies-meilleures/une-retraite-garantie-pour-tous']
 evidence_sha256s: [8e9a1451397530e4b58111521aacebba8cc335c7b294128b3bd53d1bbcf4e7fb, 9f6e5a7a3bda1a50a03d30f8a1e8291e9ca8ce10642fd21c32204660609c1e8d,
   d1a34ba94fe18673a97d90de8e0c5d38b64145c8d91700f546e70b474675fe88, 216ea5657c153b55378b92aa054f13fe48b386ac7cfcc5ebfb028bf093d04937,
-  381a5eabaadaba7af63aba8b9a6ac33c877432d0f7a8766fb3d58840f4a2f7ed]
-confirmation_count: 5
-last_confirmed_at: '2026-12-18'
+  381a5eabaadaba7af63aba8b9a6ac33c877432d0f7a8766fb3d58840f4a2f7ed, 922aaf6235982db14579f29e2cb7c10c87f8c20b49cd4d563078d173efda42e9]
+confirmation_count: 6
+last_confirmed_at: '2026-12-24'
 ---
 
 # Gabriel Attal propose de rendre obligatoire le fléchage de 50 % de l'intéressement et de la participation vers des plans d'épargne retraite

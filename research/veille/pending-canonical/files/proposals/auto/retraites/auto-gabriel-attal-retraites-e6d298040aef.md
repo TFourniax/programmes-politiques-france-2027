@@ -5,7 +5,8 @@ entity_id: gabriel-attal
 topic: retraites
 certainty: explicit
 proposal_status: current
-source_document_ids: [auto-gabriel-attal-2026-12-11-5f7e36d04515, auto-gabriel-attal-2026-06-18-3ce4f99a8f2d, auto-gabriel-attal-2026-12-18-15681df191c5]
+source_document_ids: [auto-gabriel-attal-2026-12-11-5f7e36d04515, auto-gabriel-attal-2026-06-18-3ce4f99a8f2d, auto-gabriel-attal-2026-12-18-15681df191c5,
+  auto-gabriel-attal-2026-08-27-79cc45a91781]
 source_url: https://attalpresident.fr/programme/vies-meilleures/une-retraite-garantie-pour-tous
 source_tier: tier_1_primary_official
 first_documented_at: '2026-12-11'
@@ -14,11 +15,12 @@ verification_state: verified
 verification_method: primary_source_exact_quote_plus_independent_gemini_verifier_plus_chronology_guard
 evidence_sha256: d1a34ba94fe18673a97d90de8e0c5d38b64145c8d91700f546e70b474675fe88
 generated_by: scripts/auto_promote.py
-source_urls: ['https://attalpresident.fr/programme/vies-meilleures/une-retraite-garantie-pour-tous', 'https://attalpresident.fr/programme/mesures/capitalisation-startups']
+source_urls: ['https://attalpresident.fr/programme/vies-meilleures/une-retraite-garantie-pour-tous', 'https://attalpresident.fr/programme/mesures/capitalisation-startups',
+  'https://attalpresident.fr/programme/mesures/retraite-duree-cotisation']
 evidence_sha256s: [d1a34ba94fe18673a97d90de8e0c5d38b64145c8d91700f546e70b474675fe88, 10944968e4d24522db3fd6f6f19cbe9069ab24f176566beaa7e91b661b37fa56,
-  381a5eabaadaba7af63aba8b9a6ac33c877432d0f7a8766fb3d58840f4a2f7ed]
-confirmation_count: 3
-last_confirmed_at: '2026-12-18'
+  381a5eabaadaba7af63aba8b9a6ac33c877432d0f7a8766fb3d58840f4a2f7ed, 9ce93b3059b21e5377d1bcd5861a80858ec0f9bac7b5aa05ecf8df2855816bb5]
+confirmation_count: 4
+last_confirmed_at: '2026-08-27'
 ---
 
 # Ouvrir un plan d'épargne retraite de 1 000 euros par l'État pour chaque nouveau-né

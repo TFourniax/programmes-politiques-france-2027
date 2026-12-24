@@ -1,7 +1,7 @@
 {
   "version": 1,
   "created_at": "2026-08-17T19:57:19.441897+00:00",
-  "updated_at": "2026-12-23T19:45:44.982717+00:00",
+  "updated_at": "2026-12-24T07:41:25.257337+00:00",
   "files": [
     {
       "path": "corpus/2027/auto/candidates/anasse-kazib/2026-08-28-38891602d9d9.md",
@@ -814,6 +814,11 @@
       "size": 1707
     },
     {
+      "path": "corpus/2027/auto/candidates/gabriel-attal/2026-08-27-79cc45a91781.md",
+      "sha256": "1ba211bface00a8e14895f5e859803365a1de342b01a38d1766f242fb55a6097",
+      "size": 1852
+    },
+    {
       "path": "corpus/2027/auto/candidates/gabriel-attal/2026-08-27-c72959d3e62d.md",
       "sha256": "0f21eccb45701a4a63afe703279befbe43b618fff37d92f14f41cab87140879f",
       "size": 2040
@@ -1062,6 +1067,16 @@
       "path": "corpus/2027/auto/candidates/gabriel-attal/2026-12-23-82436d3b2908.md",
       "sha256": "07222716aecf7eb1fe09a250d333f16b884b0dbda2ed4a45410161a4bf7d1537",
       "size": 2021
+    },
+    {
+      "path": "corpus/2027/auto/candidates/gabriel-attal/2026-12-24-1657cbaae1c8.md",
+      "sha256": "678cc860589f97c05a3f7404e80d90f880c970758c322d11f0c718310e339b15",
+      "size": 1826
+    },
+    {
+      "path": "corpus/2027/auto/candidates/gabriel-attal/2026-12-24-42a3df6add2a.md",
+      "sha256": "188b2f6af0084d96d822a1d2475646ab160945509d8c7d7775501efcbd07802f",
+      "size": 2184
     },
     {
       "path": "corpus/2027/auto/candidates/jean-luc-melenchon/2026-09-18-a1a666a8c110.md",
@@ -2765,8 +2780,8 @@
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-gabriel-attal-ecologie-energie-4b4d21f1a293.md",
-      "sha256": "7e97de5234d38909014f232c7c161970fd81c56f654135a96eb5167fb86d0ee2",
-      "size": 1349
+      "sha256": "31e63ae86ada2ef58bac609daae8ec033ea18477db2bb9d6b605b285733d1060",
+      "size": 1642
     },
     {
       "path": "proposals/auto/ecologie-energie/auto-gabriel-attal-ecologie-energie-566790780f4b.md",
@@ -4074,6 +4089,11 @@
       "size": 1433
     },
     {
+      "path": "proposals/auto/fiscalite-redistribution/auto-gabriel-attal-fiscalite-redistribution-4f0ca2770168.md",
+      "sha256": "7248a9db9a64513d3484070eb11a9d6b0c8ca9aefe71c8957bf2a65ac3b35b20",
+      "size": 1244
+    },
+    {
       "path": "proposals/auto/fiscalite-redistribution/auto-gabriel-attal-fiscalite-redistribution-a0726b013dd5.md",
       "sha256": "911d33992e146c3998aade9fbbd16aa1f02387869e5a4355c57ca9aea1499260",
       "size": 1477
@@ -4925,23 +4945,23 @@
     },
     {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-57839af08199.md",
-      "sha256": "17bda2c380dcaebd1441f00ee08cb5e86f7f1b69edb4578c0e7f6d9b5faa0cba",
-      "size": 3556
+      "sha256": "358014107a1aff57d7c74711d8351a6c094a9926986d31bfe7e1eed26b98eb55",
+      "size": 3780
     },
     {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-96c306f4d208.md",
-      "sha256": "6f30058ab1764a8fad2ff0925b2101052b9982eb13adde09ebb200bf71759344",
-      "size": 2316
+      "sha256": "4e26ce0f56408967c86a9f932fe36366d94b5dd64268555b2c2924d01689f7b6",
+      "size": 2426
     },
     {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-e0e32a97965c.md",
-      "sha256": "1ccb57de1e7556b5599184e983a9306e45bff0d8ea3d6f1c1414345f86d56ffa",
-      "size": 1364
+      "sha256": "365308832dfaf36c3422bd06df6441704e12e6cc5ad9d1a42fe2a60eb24f8459",
+      "size": 1700
     },
     {
       "path": "proposals/auto/retraites/auto-gabriel-attal-retraites-e6d298040aef.md",
-      "sha256": "bbba1c11f5f9427c2141d4a44fa2af37ab36c14e269eae867f770ecbe1cc6d7b",
-      "size": 1835
+      "sha256": "d0dc2475b718126d5802bd3034caba0bd4dc7729e81bceca3ab5a5da6191b8e2",
+      "size": 2022
     },
     {
       "path": "proposals/auto/retraites/auto-la-france-insoumise-retraites-072a5c2fa1c0.md",
@@ -5320,8 +5340,8 @@
     },
     {
       "path": "proposals/auto/services-publics/auto-gabriel-attal-services-publics-219d41af5b9f.md",
-      "sha256": "c1ddaf4992d48754e4f86e3e0c632d4fe8f77e505d89341ee88791721f92025a",
-      "size": 1188
+      "sha256": "8f07780b38340f41e40428d30d753569a540a3349ad15bb10ec937a6b79c67b0",
+      "size": 1481
     },
     {
       "path": "proposals/auto/services-publics/auto-gabriel-attal-services-publics-49648e2d66c3.md",

@@ -1,0 +1,53 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-24T07:41:13+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 3,
+  "proposals_created": 1,
+  "results": [
+    {
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-08-27-79cc45a91781.md",
+      "provenance_updates": [
+        "auto-gabriel-attal-retraites-e0e32a97965c",
+        "auto-gabriel-attal-retraites-e6d298040aef"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "9ce93b3059b21e5377d1bcd5861a80858ec0f9bac7b5aa05ecf8df2855816bb5",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
+      "verified_at": "2026-12-24T07:40:41+00:00"
+    },
+    {
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-24-1657cbaae1c8.md",
+      "provenance_updates": [
+        "auto-gabriel-attal-retraites-57839af08199",
+        "auto-gabriel-attal-retraites-96c306f4d208"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "922aaf6235982db14579f29e2cb7c10c87f8c20b49cd4d563078d173efda42e9",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/publics/retraites",
+      "verified_at": "2026-12-24T07:40:53+00:00"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-24-42a3df6add2a.md",
+      "proposals": [
+        "proposals/auto/fiscalite-redistribution/auto-gabriel-attal-fiscalite-redistribution-4f0ca2770168.md"
+      ],
+      "provenance_updates": [
+        "auto-gabriel-attal-ecologie-energie-4b4d21f1a293",
+        "auto-gabriel-attal-retraites-57839af08199",
+        "auto-gabriel-attal-services-publics-219d41af5b9f"
+      ],
+      "sha256": "70379878cdd76ce6f366f96a3edcd9843736a788dcf16b20534930e23ab1cb96",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://attalpresident.fr/",
+      "verified_at": "2026-12-24T07:41:12+00:00"
+    }
+  ],
+  "status_updates": 0
+}
