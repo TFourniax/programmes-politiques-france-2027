@@ -1,0 +1,36 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-25T07:50:27+00:00",
+  "historical_skipped": 0,
+  "partial": 1,
+  "processed": 3,
+  "promoted": 1,
+  "proposals_created": 0,
+  "results": [
+    {
+      "document": "corpus/2027/auto/candidates/anasse-kazib/2026-12-23-4ebcdefa69d1.md",
+      "provenance_updates": [
+        "prop-kazib-retraite-60-55"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "9312e8389b64b58a12f3456cd2a0cb540b1b514e5c8587cbc1264b9eb6232439",
+      "status": "promoted",
+      "url": "https://anasse2027.fr/programme",
+      "verified_at": "2026-12-25T07:50:05+00:00"
+    },
+    {
+      "sha256": "7d8dbd6ffadbd7b79d37cfd48df1396d0fda55fdd359a7f21ab55806782f3fc9",
+      "status": "not_confirmed",
+      "url": "https://melenchon2027.fr/comment-a-ete-concu-le-programme/"
+    },
+    {
+      "chunks_done": 2,
+      "chunks_remaining": 2,
+      "chunks_total": 4,
+      "sha256": "102aa4250aa1ac1672b5339a0999a167e5511587e03a91d3246ad5650adbc693",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+    }
+  ],
+  "status_updates": 0
+}

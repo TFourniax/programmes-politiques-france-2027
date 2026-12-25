@@ -1,0 +1,39 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-25T07:50:51+00:00",
+  "partial": 0,
+  "processed": 4,
+  "promoted": 1,
+  "proposals_created": 1,
+  "provenance_updates": 0,
+  "results": [
+    {
+      "sha256": "54826838bdd6ed8b85cc8635bef97d983a693caf52f8c2069b3de9fbff4176d0",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/JSTrc9RiAEo"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/partys/pcf/2026-12-20-cc06f0581191.md",
+      "proposals": [
+        "proposals/auto/economie-finances/auto-pcf-economie-finances-aeb717cb3958.md"
+      ],
+      "sha256": "8a359f6f736751a53458306836b33db3bd7da2f215cd3d5d77623d0b9535c476",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://www.youtube.com/watch?v=W1jaXHbBirQ",
+      "verified_at": "2026-12-25T07:50:41+00:00"
+    },
+    {
+      "sha256": "bcd072265c342b11a1df739b402cd583852e8389b93bd42fdc1368e9de55d877",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/eIVP_a7jiLM"
+    },
+    {
+      "sha256": "ba90fa502aa84b62931824b6a5aa8d505a0e62429f0ff60672f73a1a6139d692",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=w6bG6YjywCA"
+    }
+  ],
+  "status_updates": 0
+}

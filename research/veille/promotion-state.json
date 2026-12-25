@@ -2640,6 +2640,11 @@
       "source_url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
       "verified_at": "2026-12-06T21:27:36+00:00"
     },
+    "aeb717cb395802c8e9b8fe533fd8871aa2014aebdaccb6a32c6a513673f92ff6": {
+      "proposal_id": "auto-pcf-economie-finances-aeb717cb3958",
+      "source_url": "https://www.youtube.com/watch?v=W1jaXHbBirQ",
+      "verified_at": "2026-12-25T07:50:41+00:00"
+    },
     "af7d71eca82798f733ae86c41b26d932be24087af101a58992b87433b376415b": {
       "proposal_id": "auto-la-france-insoumise-ecologie-energie-af7d71eca827",
       "source_url": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
@@ -3798,7 +3803,7 @@
   },
   "last_error_count": 0,
   "last_processed_count": 3,
-  "last_run_at": "2026-12-24T19:40:14+00:00",
+  "last_run_at": "2026-12-25T07:50:26+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -9691,6 +9696,26 @@
       "total": 1,
       "updated_at": "2026-12-13T05:22:40+00:00",
       "url": "https://bsky.app/profile/lesecologistes.fr/post/3n45xgx3c7c27"
+    },
+    "1354d845a09d7f4d937574bc": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-25T07:50:06+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "7d8dbd6ffadbd7b79d37cfd48df1396d0fda55fdd359a7f21ab55806782f3fc9",
+      "source_title": "Comment a été conçu le programme - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-25T07:50:11+00:00",
+      "url": "https://melenchon2027.fr/comment-a-ete-concu-le-programme/"
     },
     "1358f2bfcdbb9b8a268fac78": {
       "canonical_confirmations": [
@@ -30119,6 +30144,64 @@
       "updated_at": "2026-10-13T07:54:25+00:00",
       "url": "https://www.youtube.com/shorts/4FYXOzO0Kgo"
     },
+    "4ebcdefa69d1d9af18c4fe1f": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "anasse-kazib",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "SMIC à 2000 € net",
+            "relevance": "direct",
+            "statement": "Mise en place d'un SMIC à 2000 euros net.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition d'un SMIC à 2000 euros net est explicitement soutenue par la source pour Anasse Kazib dans le cadre de la campagne 2027.",
+            "related_proposal_id": "prop-kazib-smic-2000",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "anasse-kazib",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Retraite à 60 ans et 55 ans pour les métiers pénibles, sans conditions d’annuité.",
+            "relevance": "direct",
+            "statement": "Fixer l'âge de la retraite à 60 ans et 55 ans pour les métiers pénibles sans conditions d'annuité.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La proposition de retraite à 60 ans et 55 ans pour les métiers pénibles sans conditions d'annuité est explicitement présente dans la source.",
+            "related_proposal_id": "prop-kazib-retraite-60-55",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-25T07:50:05+00:00",
+      "created_at": "2026-12-25T07:49:55+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "9312e8389b64b58a12f3456cd2a0cb540b1b514e5c8587cbc1264b9eb6232439",
+      "source_title": "Programme d’Anasse Kazib pour la présidentielle 2027",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-25T07:50:02+00:00",
+      "url": "https://anasse2027.fr/programme"
+    },
     "4ef7db7d1260d43ad50ea3fa": {
       "canonical_confirmations": [
         {
@@ -36684,6 +36767,26 @@
       "total": 1,
       "updated_at": "2026-08-19T08:04:47+00:00",
       "url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/"
+    },
+    "63da82ec74327637e1039ce0": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-25T07:50:45+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "bcd072265c342b11a1df739b402cd583852e8389b93bd42fdc1368e9de55d877",
+      "source_title": "📝 Une nouvelle candidature révolutionnaire pour une nouvelle époque",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-25T07:50:46+00:00",
+      "url": "https://www.youtube.com/shorts/eIVP_a7jiLM"
     },
     "643133e0b030d41844ea789a": {
       "canonical_confirmations": [
@@ -48510,6 +48613,26 @@
       "updated_at": "2026-12-16T09:04:09+00:00",
       "url": "https://www.youtube.com/shorts/WdEpMwwwdus"
     },
+    "8e1a70efbf9480aaacd18fb3": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-25T07:50:47+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "ba90fa502aa84b62931824b6a5aa8d505a0e62429f0ff60672f73a1a6139d692",
+      "source_title": "GUERRE EN UKRAINE : quelle politique ANTI-IMPÉRIALISTE pour la gauche en France ? - INTERRÈGNE",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-25T07:50:51+00:00",
+      "url": "https://www.youtube.com/watch?v=w6bG6YjywCA"
+    },
     "8e70191493e9c792d16f1d27": {
       "canonical_confirmations": [
         {
@@ -48806,6 +48929,353 @@
       "total": 1,
       "updated_at": "2026-09-24T12:54:48+00:00",
       "url": "https://www.unenouvelleenergie.fr/notre-programme/"
+    },
+    "8ea45415ac29d3db09d40e4a": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "moratoire sur les grands projets inutiles",
+            "relevance": "direct",
+            "statement": "Prononcer immédiatement un moratoire sur les grands projets inutiles et écocidaires",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le moratoire sur les grands projets est explicitement soutenu dans le texte source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "700 000 rénovations par an",
+            "relevance": "direct",
+            "statement": "Atteindre l'objectif de 700 000 rénovations thermiques par an",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "L'objectif de 700 000 rénovations thermiques par an est explicitement présent dans la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "interdirons l’ensemble des polluants éternels",
+            "relevance": "direct",
+            "statement": "Interdire l'ensemble des polluants éternels PFAS et des perturbateurs endocriniens",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "L'interdiction des polluants éternels PFAS est explicitement soutenue dans le texte.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "création d’un Commissariat à l’égalité",
+            "relevance": "direct",
+            "statement": "Créer un Commissariat à l'égalité doté d’un observatoire des discriminations",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "La création d'un Commissariat à l'égalité est explicitement présente dans la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "congé d’accueil de l’enfant identique",
+            "relevance": "direct",
+            "statement": "Remplacer les congés paternité et maternité par un congé d'accueil identique et obligatoire de 20 semaines",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 4,
+            "reason": "Le congé d'accueil de l'enfant de 20 semaines est explicitement soutenu dans la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "abrogeant les dernières lois sur l’asile",
+            "relevance": "direct",
+            "statement": "Abroger les dernières lois sur l'asile et l'immigration ainsi que la circulaire Retailleau",
+            "topic": "immigration-integration"
+          },
+          "verdict": {
+            "index": 5,
+            "reason": "L'abrogation des lois sur l'asile et l'immigration ainsi que la circulaire Retailleau est explicitement soutenue.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous augmenterons le SMIC à 1700 euros net en accompagnant particulièrement les TPE/PME.",
+            "relevance": "direct",
+            "statement": "Augmenter le SMIC à 1700 euros net en accompagnant particulièrement les TPE/PME.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le claim sur l'augmentation du SMIC à 1700 euros net en accompagnant les TPE/PME est explicitement soutenu par la source, l'entrée précédente portant sur 1600 euros étant superseded.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "revenir à la retraite à 60 ans avec 40 annuités",
+            "relevance": "direct",
+            "statement": "Revenir à la retraite à 60 ans avec 40 annuités en abrogeant la réforme des retraites.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "Le claim sur la retraite à 60 ans est explicitement soutenu par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Notre ambition est de construire une 6 e République écologique et sociale",
+            "relevance": "direct",
+            "statement": "Instaurer la 6e République et le référendum d'initiative citoyenne.",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "Présent dans le canon actuel sur la 6e République.",
+            "related_proposal_id": "auto-la-france-insoumise-institutions-democratie-60baf504d23e",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "retour et le renforcement de l’ISF transformé en ISF climatique",
+            "relevance": "direct",
+            "statement": "Rétablir l'impôt de solidarité sur la fortune transformé en ISF climatique.",
+            "topic": "fiscalite-redistribution"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "Présent dans le canon actuel sur l'ISF climatique.",
+            "related_proposal_id": "auto-la-france-insoumise-fiscalite-redistribution-65d53a04127f",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "moratoire sur les grands projets inutiles",
+            "relevance": "direct",
+            "statement": "Prononcer immédiatement un moratoire sur les grands projets inutiles et écocidaires",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le moratoire sur les grands projets est explicitement soutenu dans le texte source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "700 000 rénovations par an",
+            "relevance": "direct",
+            "statement": "Atteindre l'objectif de 700 000 rénovations thermiques par an",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "L'objectif de 700 000 rénovations thermiques par an est explicitement présent dans la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "interdirons l’ensemble des polluants éternels",
+            "relevance": "direct",
+            "statement": "Interdire l'ensemble des polluants éternels PFAS et des perturbateurs endocriniens",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "L'interdiction des polluants éternels PFAS est explicitement soutenue dans le texte.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "création d’un Commissariat à l’égalité",
+            "relevance": "direct",
+            "statement": "Créer un Commissariat à l'égalité doté d’un observatoire des discriminations",
+            "topic": "institutions-democratie"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "La création d'un Commissariat à l'égalité est explicitement présente dans la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "congé d’accueil de l’enfant identique",
+            "relevance": "direct",
+            "statement": "Remplacer les congés paternité et maternité par un congé d'accueil identique et obligatoire de 20 semaines",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 4,
+            "reason": "Le congé d'accueil de l'enfant de 20 semaines est explicitement soutenu dans la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "abrogeant les dernières lois sur l’asile",
+            "relevance": "direct",
+            "statement": "Abroger les dernières lois sur l'asile et l'immigration ainsi que la circulaire Retailleau",
+            "topic": "immigration-integration"
+          },
+          "verdict": {
+            "index": 5,
+            "reason": "L'abrogation des lois sur l'asile et l'immigration ainsi que la circulaire Retailleau est explicitement soutenue.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous augmenterons le SMIC à 1700 euros net en accompagnant particulièrement les TPE/PME.",
+            "relevance": "direct",
+            "statement": "Augmenter le SMIC à 1700 euros net en accompagnant particulièrement les TPE/PME.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le claim sur l'augmentation du SMIC à 1700 euros net en accompagnant les TPE/PME est explicitement soutenu par la source, l'entrée précédente portant sur 1600 euros étant superseded.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "revenir à la retraite à 60 ans avec 40 annuités",
+            "relevance": "direct",
+            "statement": "Revenir à la retraite à 60 ans avec 40 annuités en abrogeant la réforme des retraites.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "Le claim sur la retraite à 60 ans est explicitement soutenu par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "created_at": "2026-12-25T07:50:12+00:00",
+      "document_types": [
+        "coalition_agreement",
+        "coalition_agreement"
+      ],
+      "done": [
+        0,
+        1
+      ],
+      "published_candidates": [],
+      "sha256": "102aa4250aa1ac1672b5339a0999a167e5511587e03a91d3246ad5650adbc693",
+      "source_title": "Les accords de coalition - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 4,
+      "updated_at": "2026-12-25T07:50:26+00:00",
+      "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
     },
     "8eb895b124d43f253625778a": {
       "canonical_confirmations": [],
@@ -56456,6 +56926,26 @@
       "total": 1,
       "updated_at": "2026-10-23T12:48:26+00:00",
       "url": "https://rassemblementnational.fr/"
+    },
+    "aaf2675caebfd75e008ae9e9": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-25T07:50:27+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "54826838bdd6ed8b85cc8635bef97d983a693caf52f8c2069b3de9fbff4176d0",
+      "source_title": "📺 Ukraine : la gauche face à la guerre — nouvel épisode d’Interrègne",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-25T07:50:28+00:00",
+      "url": "https://www.youtube.com/shorts/JSTrc9RiAEo"
     },
     "ab02beb53591d050d5972133": {
       "canonical_confirmations": [
@@ -69970,6 +70460,83 @@
       "total": 1,
       "updated_at": "2026-08-14T08:23:01+00:00",
       "url": "https://solutiondemocratique.fr/bernard-cazeneuve-programme-presidentielle2027/"
+    },
+    "cc06f05811914f9682bc87a7": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "pcf",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "retrouver un service public près de chez soi",
+            "relevance": "party_platform",
+            "statement": "Le PCF souhaite retrouver un service public près de chez soi.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le PCF souhaite retrouver un service public près de chez soi, ce qui correspond aux propositions existantes sur les services publics.",
+            "related_proposal_id": "prop-pcf-remboursement-soins-100-securite-sociale",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "pcf",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "nationaliser Arcelor",
+            "relevance": "party_platform",
+            "statement": "Le PCF propose de nationaliser Arcelor.",
+            "topic": "economie-finances"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "Le PCF propose de nationaliser Arcelor, une proposition spécifique non présente sous cette forme exacte dans le canon actuel.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "pcf",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "nationaliser Arcelor",
+            "relevance": "party_platform",
+            "statement": "Le PCF propose de nationaliser Arcelor.",
+            "topic": "economie-finances"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "Le PCF propose de nationaliser Arcelor, une proposition spécifique non présente sous cette forme exacte dans le canon actuel.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "completed_at": "2026-12-25T07:50:41+00:00",
+      "created_at": "2026-12-25T07:50:28+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "8a359f6f736751a53458306836b33db3bd7da2f215cd3d5d77623d0b9535c476",
+      "source_title": "« La santé n’a pas de prix » | Fabien Roussel sur BFMTV",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-25T07:50:41+00:00",
+      "url": "https://www.youtube.com/watch?v=W1jaXHbBirQ"
     },
     "cc9d053268933224fe785d36": {
       "claims": [
@@ -88153,6 +88720,15 @@
       "status": "not_confirmed",
       "url": "https://www.unenouvelleenergie.fr/questions/ou-trouver-le-programme-de-david-lisnard/"
     },
+    "358e3e354fa4": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-25T07:50:11+00:00",
+      "reason": null,
+      "source_sha256": "7d8dbd6ffadbd7b79d37cfd48df1396d0fda55fdd359a7f21ab55806782f3fc9",
+      "status": "not_confirmed",
+      "url": "https://melenchon2027.fr/comment-a-ete-concu-le-programme/"
+    },
     "365aebea6dd5": {
       "chunks_done": null,
       "chunks_total": null,
@@ -91855,11 +92431,12 @@
       "url": "https://attalpresident.fr/actualites/revalorisation-des-retraites-gabriel-attal-appelle-a-rompre-avec-la-gerontocratie-du-systeme-actuel"
     },
     "a41ce3e7887d": {
-      "attempts": 1,
-      "error": "RuntimeError: Gemini HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
-      "next_retry_at": "2026-12-23T02:04:46+00:00",
-      "processed_at": "2026-12-22T20:04:46+00:00",
-      "status": "technical_error",
+      "chunks_done": 2,
+      "chunks_total": 4,
+      "processed_at": "2026-12-25T07:50:26+00:00",
+      "reason": null,
+      "source_sha256": "102aa4250aa1ac1672b5339a0999a167e5511587e03a91d3246ad5650adbc693",
+      "status": "partial",
       "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
     },
     "a45c60d38f06": {
@@ -93036,6 +93613,15 @@
       "source_sha256": "84b6fafe85331c7fdc0dd67ef4b76ab86cd6b4d9cc141891c49f04953b004ce7",
       "status": "not_confirmed",
       "url": "https://anasse2027.fr/"
+    },
+    "c54a0efa6842": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-25T07:50:05+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "9312e8389b64b58a12f3456cd2a0cb540b1b514e5c8587cbc1264b9eb6232439",
+      "status": "promoted",
+      "url": "https://anasse2027.fr/programme"
     },
     "c571451ac9b7": {
       "chunks_done": null,
