@@ -3803,7 +3803,7 @@
   },
   "last_error_count": 0,
   "last_processed_count": 3,
-  "last_run_at": "2026-12-25T07:50:26+00:00",
+  "last_run_at": "2026-12-26T18:18:12+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -7381,6 +7381,39 @@
       "total": 1,
       "updated_at": "2026-12-06T21:27:58+00:00",
       "url": "https://www.youtube.com/shorts/tiG3_BZ_9D4"
+    },
+    "0b88b15985ddaf2d5be434ad": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "completed_at": "2026-12-26T18:17:50+00:00",
+      "created_at": "2026-12-26T18:17:44+00:00",
+      "document_types": [
+        "official_press_release"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-09-06"
+      ],
+      "sha256": "40761ec9e7bf99d990311f922ec7137d350e633f3950608a51988c86dacd360a",
+      "source_title": "Élection présidentielle : Fabien Roussel désigné candidat à 72% par les communistes — Site Internet du PCF",
+      "statuses": [
+        {
+          "status": {
+            "candidate_id": "fabien-roussel",
+            "effective_date": "2026-09-06",
+            "evidence_quote": "le PCF propose donc la candidature de Fabien Roussel à l’élection présidentielle de 2027.",
+            "explicit": true,
+            "new_status": "party_designated"
+          }
+        }
+      ],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-26T18:17:50+00:00",
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes"
     },
     "0bee298db235c0aeca75ea90": {
       "canonical_confirmations": [],
@@ -12566,6 +12599,26 @@
       "total": 1,
       "updated_at": "2026-09-07T22:12:21+00:00",
       "url": "https://solutiondemocratique.fr/a-quelle-condition-nous-sommes-pret-a-retirer-notre-candidature-a-la-presidentielle/"
+    },
+    "1c08f74e326514ba28de4b93": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-26T18:18:23+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "fc1441f655dd6e028beb31556eb37916e2216c51011363ea56e0e030b30aea5c",
+      "source_title": "1968-2026 : retour du spectre de la révolution ? - Entretien avec Emmanuel Barot",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-26T18:18:24+00:00",
+      "url": "https://www.youtube.com/watch?v=Q4NhPZFrqt4"
     },
     "1c24ca835dde5ab5aa9cf663": {
       "canonical_confirmations": [
@@ -50201,6 +50254,26 @@
       "updated_at": "2026-09-16T12:47:32+00:00",
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3mvmp4gdjis2a"
     },
+    "9197c37292ba64486dc9b0ed": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-26T18:18:13+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "f1f63290c62ea3498d4c91a7a61523ffa61183fa4f8ab019f8d1ec27e24f7561",
+      "source_title": "Donnons aux salariés 50 % des droits d'intervention dans les CA ! Fabien Roussel",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-26T18:18:17+00:00",
+      "url": "https://www.youtube.com/shorts/rLAAe7ISSEs"
+    },
     "91a194b18233b1d10cd1ce5d": {
       "canonical_confirmations": [],
       "claims": [],
@@ -52255,6 +52328,100 @@
       "total": 1,
       "updated_at": "2026-11-08T23:02:44+00:00",
       "url": "https://parti-equinoxe.fr/programme-2027/reprendre-la-main-sur-notre-production/"
+    },
+    "9a5e7e5ebd22f0269520db3a": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Attal propose de construire de nouveaux réacteurs nucléaires et d’accélérer aussi les renouvelables.",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de construire de nouveaux réacteurs nucléaires et d'accélérer les énergies renouvelables.",
+            "topic": "ecologie-energie"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le claim est explicitement présent dans la source officielle.",
+            "related_proposal_id": "auto-gabriel-attal-ecologie-energie-4b4d21f1a293",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Attal propose de supprimer la CSG sur le travail, sans coût pour l’employeur.",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de supprimer la contribution sociale généralisée (CSG) sur le travail sans coût pour l'employeur.",
+            "topic": "fiscalite-redistribution"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "Le claim est explicitement soutenu par la source.",
+            "related_proposal_id": "auto-gabriel-attal-fiscalite-redistribution-4f0ca2770168",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Attal propose de libérer du temps médical, pour obtenir plus de consultations.",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de libérer du temps médical afin d'obtenir un plus grand nombre de consultations.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "Présent textuellement dans la source.",
+            "related_proposal_id": "auto-gabriel-attal-services-publics-219d41af5b9f",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Attal propose de supprimer l’âge légal : chacun part selon sa durée de cotisation.",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de supprimer l'âge légal de départ à la retraite pour que chacun parte en fonction de sa durée de cotisation.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "Explicitement mentionné dans la source officielle.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-57839af08199",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-26T18:18:04+00:00",
+      "created_at": "2026-12-26T18:17:52+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [],
+      "sha256": "b36185e730a05dcf6915700b70b8e9a2b033c8c320c8e3b11baf884423d6468a",
+      "source_title": "Gabriel Attal 2027 · Site officiel · Prenons un temps d'avance",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-26T18:17:59+00:00",
+      "url": "https://attalpresident.fr/"
     },
     "9a96f219b316df0c1c9e2d23": {
       "canonical_confirmations": [],
@@ -61347,6 +61514,26 @@
       "updated_at": "2026-08-25T08:09:06+00:00",
       "url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/"
     },
+    "acd5fe70d58425daeb9d7504": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-26T18:18:18+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "73406a8ea331f2b458f9ca7e867728296cf10c18c9b24c50852f546409dafadb",
+      "source_title": "« Réindustrialisation et Innovation ! » : projet présidentiel de Florian Philippot !",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-26T18:18:19+00:00",
+      "url": "https://www.youtube.com/watch?v=fjbplAr7DQ0"
+    },
     "ad5d8eb41e4b2fbe32f4b751": {
       "canonical_confirmations": [],
       "claims": [],
@@ -64120,6 +64307,48 @@
       "total": 1,
       "updated_at": "2026-12-22T20:05:08+00:00",
       "url": "https://www.youtube.com/watch?v=OxQZjuYoB_o"
+    },
+    "b4e405be5288528b7cbcb7c0": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "1 000 € versés par l'État à chaque nouveau-né",
+            "relevance": "direct",
+            "statement": "L'État versera 1000 euros sur un plan d'épargne retraite ouvert pour chaque nouveau-né.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition est explicitement soutenue dans la source et correspond exactement au claim canonique existant.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-e6d298040aef",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2026-12-26T18:18:12+00:00",
+      "created_at": "2026-12-26T18:18:05+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-12-26"
+      ],
+      "sha256": "37975495e89b6f5844836432653cdca04560882a4fd791dadba1b270919f1bf0",
+      "source_title": "Retraite par capitalisation : le projet Attal expliqué",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-26T18:18:09+00:00",
+      "url": "https://attalpresident.fr/actualites/retraite-capitalisation-gabriel-attal-explications"
     },
     "b4e6709014e3fc10dcba87a5": {
       "canonical_confirmations": [
@@ -78942,6 +79171,26 @@
       "updated_at": "2026-08-11T20:16:20+00:00",
       "url": "https://parti-equinoxe.fr/legislatives-2022-programme-technique/"
     },
+    "e64b34d61ae1a61d8843a8e5": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-26T18:18:19+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "158350c6fece99a3c2ce6b6c367adabdf3e9736322eff4d3adb08f65d14ea25a",
+      "source_title": "🎁 Ce Noël, un des plus beaux cadeaux que tu puisses faire, c'est donner à la souscription de RP",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-26T18:18:22+00:00",
+      "url": "https://www.youtube.com/shorts/j8j7x71HkCQ"
+    },
     "e6b78ec13fa4a28210f3c925": {
       "canonical_confirmations": [],
       "claims": [],
@@ -86994,6 +87243,15 @@
       "status": "promoted",
       "url": "https://attalpresident.fr/actualites/gabriel-attal-primaire-grand-rassemblement-risque-second-tour-rn-lfi"
     },
+    "06d93159465d": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-26T18:17:50+00:00",
+      "reason": null,
+      "source_sha256": "40761ec9e7bf99d990311f922ec7137d350e633f3950608a51988c86dacd360a",
+      "status": "promoted",
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes"
+    },
     "06ed12260c13": {
       "chunks_done": null,
       "chunks_total": 1,
@@ -87263,6 +87521,15 @@
       "source_sha256": "21b6d70b990f1115340eabb0e6bca3fbfc0b4aa33d1571db650dadc7a796d85e",
       "status": "not_confirmed",
       "url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/"
+    },
+    "0f734d7da6a6": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-26T18:18:04+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "b36185e730a05dcf6915700b70b8e9a2b033c8c320c8e3b11baf884423d6468a",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/"
     },
     "0fdf7b747163": {
       "chunks_done": null,
@@ -90129,6 +90396,15 @@
       "source_sha256": "8c473e043cff66169afe8505b143f029d95292fa4c9ea6d83405f491ccc39ca1",
       "status": "not_confirmed",
       "url": "https://npa-revolutionnaires.org/communique-presidentielle-2027-selma-labib-une-candidature-ouvriere-et-revolutionnaire-soutenue-par-gael-quirante/"
+    },
+    "5e72a2c0443e": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-26T18:18:12+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "37975495e89b6f5844836432653cdca04560882a4fd791dadba1b270919f1bf0",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/actualites/retraite-capitalisation-gabriel-attal-explications"
     },
     "5f1002888a85": {
       "chunks_done": null,

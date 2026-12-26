@@ -5,7 +5,8 @@ entity_id: gabriel-attal
 topic: ecologie-energie
 certainty: explicit
 proposal_status: current
-source_document_ids: [auto-gabriel-attal-2026-12-23-82436d3b2908, auto-gabriel-attal-2026-12-24-42a3df6add2a, auto-gabriel-attal-2026-12-24-582953a992c7]
+source_document_ids: [auto-gabriel-attal-2026-12-23-82436d3b2908, auto-gabriel-attal-2026-12-24-42a3df6add2a, auto-gabriel-attal-2026-12-24-582953a992c7,
+  auto-gabriel-attal-2026-12-26-9a5e7e5ebd22]
 source_url: https://attalpresident.fr/
 source_tier: tier_1_primary_official
 first_documented_at: '2026-12-23'
@@ -16,9 +17,9 @@ evidence_sha256: 765252eae634339c73f8865ca02ff762eed600a9964df8bb30a3792b4ecd93a
 generated_by: scripts/auto_promote.py
 source_urls: ['https://attalpresident.fr/']
 evidence_sha256s: [765252eae634339c73f8865ca02ff762eed600a9964df8bb30a3792b4ecd93a9, 70379878cdd76ce6f366f96a3edcd9843736a788dcf16b20534930e23ab1cb96,
-  89e8f08359858708065d85f7e4759d4054899faee3aa1922d2fb5a06e1466d13]
-confirmation_count: 3
-last_confirmed_at: '2026-12-24'
+  89e8f08359858708065d85f7e4759d4054899faee3aa1922d2fb5a06e1466d13, b36185e730a05dcf6915700b70b8e9a2b033c8c320c8e3b11baf884423d6468a]
+confirmation_count: 4
+last_confirmed_at: '2026-12-26'
 ---
 
 # Construire de nouveaux réacteurs nucléaires et accélérer le développement des énergies renouvelables

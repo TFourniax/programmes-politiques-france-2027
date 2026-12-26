@@ -1,0 +1,47 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-26T18:18:12+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 3,
+  "proposals_created": 0,
+  "results": [
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/fabien-roussel/2026-09-06-0b88b15985dd.md",
+      "proposals": [],
+      "sha256": "40761ec9e7bf99d990311f922ec7137d350e633f3950608a51988c86dacd360a",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
+      "verified_at": "2026-12-26T18:17:50+00:00"
+    },
+    {
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-26-9a5e7e5ebd22.md",
+      "provenance_updates": [
+        "auto-gabriel-attal-ecologie-energie-4b4d21f1a293",
+        "auto-gabriel-attal-fiscalite-redistribution-4f0ca2770168",
+        "auto-gabriel-attal-retraites-57839af08199",
+        "auto-gabriel-attal-services-publics-219d41af5b9f"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "b36185e730a05dcf6915700b70b8e9a2b033c8c320c8e3b11baf884423d6468a",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/",
+      "verified_at": "2026-12-26T18:18:04+00:00"
+    },
+    {
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-26-b4e405be5288.md",
+      "provenance_updates": [
+        "auto-gabriel-attal-retraites-e6d298040aef"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "37975495e89b6f5844836432653cdca04560882a4fd791dadba1b270919f1bf0",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/actualites/retraite-capitalisation-gabriel-attal-explications",
+      "verified_at": "2026-12-26T18:18:12+00:00"
+    }
+  ],
+  "status_updates": 0
+}

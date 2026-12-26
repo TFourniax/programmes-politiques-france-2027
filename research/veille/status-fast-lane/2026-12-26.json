@@ -1,0 +1,39 @@
+{
+  "errors": [
+    {
+      "error": "ValueError: HTTP 404",
+      "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
+      "owner": "Équinoxe",
+      "processed_at": "2026-12-26T18:14:55+00:00"
+    }
+  ],
+  "generated_at": "2026-12-26T18:14:56+00:00",
+  "processed": 3,
+  "results": [
+    {
+      "candidate_id": "fabien-roussel",
+      "event_url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
+      "new_status": "declared_presidential",
+      "owner": "Fabien Roussel",
+      "processed_at": "2026-12-26T18:14:53+00:00",
+      "reason": "event_date_not_explicit_in_source",
+      "status": "date_unverified"
+    },
+    {
+      "candidate_id": "gabriel-attal",
+      "event_url": "https://attalpresident.fr/",
+      "new_status": "declared_presidential",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-26T18:14:55+00:00",
+      "status": "already_current"
+    },
+    {
+      "event_url": "https://attalpresident.fr/actualites/retraite-capitalisation-gabriel-attal-explications",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-26T18:14:56+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    }
+  ],
+  "updated": 0
+}

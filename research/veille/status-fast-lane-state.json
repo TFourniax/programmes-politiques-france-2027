@@ -118,6 +118,15 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "06d93159465d": {
+      "candidate_id": "fabien-roussel",
+      "event_url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
+      "new_status": "declared_presidential",
+      "owner": "Fabien Roussel",
+      "processed_at": "2026-12-26T18:14:53+00:00",
+      "reason": "event_date_not_explicit_in_source",
+      "status": "date_unverified"
+    },
     "06ed12260c13": {
       "event_url": "https://melenchon2027.fr/programme/plans-investissement/",
       "owner": "La France insoumise",
@@ -268,6 +277,14 @@
       "new_status": "declared_presidential",
       "owner": "Gabriel Attal",
       "processed_at": "2026-12-23T19:41:50+00:00",
+      "status": "already_current"
+    },
+    "0f734d7da6a6": {
+      "candidate_id": "gabriel-attal",
+      "event_url": "https://attalpresident.fr/",
+      "new_status": "declared_presidential",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-26T18:14:55+00:00",
       "status": "already_current"
     },
     "116bdd1aa955": {
@@ -1617,6 +1634,13 @@
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne",
       "owner": "Gabriel Attal",
       "processed_at": "2026-10-15T22:28:56+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    "5e72a2c0443e": {
+      "event_url": "https://attalpresident.fr/actualites/retraite-capitalisation-gabriel-attal-explications",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-26T18:14:56+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
@@ -3367,7 +3391,7 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-25T07:47:22+00:00",
+      "processed_at": "2026-12-26T18:14:55+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
@@ -4206,7 +4230,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2026-12-25T07:47:22+00:00",
+  "last_run_at": "2026-12-26T18:14:56+00:00",
   "last_updated_count": 0,
   "version": 1
 }
