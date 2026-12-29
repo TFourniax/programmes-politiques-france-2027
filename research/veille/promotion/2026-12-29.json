@@ -1,0 +1,57 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-29T20:58:58+00:00",
+  "historical_skipped": 0,
+  "partial": 1,
+  "processed": 3,
+  "promoted": 2,
+  "proposals_created": 12,
+  "results": [
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/fabien-roussel/2026-09-06-2a5c593f5267.md",
+      "proposals": [],
+      "sha256": "3e0b1b91b4df75cb06230b66b612b3624a145ce9b53063cb4220f87e9e5da10a",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
+      "verified_at": "2026-12-29T20:57:53+00:00"
+    },
+    {
+      "chunks_total": 4,
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-18-8ea45415ac29.md",
+      "proposals": [
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-f4eb38e3a1fa.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-5c43816255c8.md",
+        "proposals/auto/ecologie-energie/auto-la-france-insoumise-ecologie-energie-6971c1e61ce7.md",
+        "proposals/auto/institutions-democratie/auto-la-france-insoumise-institutions-democratie-1f37df50991c.md",
+        "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-6cf4e2c95448.md",
+        "proposals/auto/immigration-integration/auto-la-france-insoumise-immigration-integration-fba913b3bd2c.md",
+        "proposals/auto/pouvoir-achat-travail/auto-la-france-insoumise-pouvoir-achat-travail-746646917b6e.md",
+        "proposals/auto/retraites/auto-la-france-insoumise-retraites-95d180550f2d.md",
+        "proposals/auto/pouvoir-achat-travail/auto-jean-luc-melenchon-pouvoir-achat-travail-3f5ebca803c6.md",
+        "proposals/auto/pouvoir-achat-travail/auto-jean-luc-melenchon-pouvoir-achat-travail-216b76da0f4a.md",
+        "proposals/auto/retraites/auto-jean-luc-melenchon-retraites-23f598efa4b2.md",
+        "proposals/auto/pouvoir-achat-travail/auto-jean-luc-melenchon-pouvoir-achat-travail-aa6e8eff6b8b.md"
+      ],
+      "provenance_updates": [
+        "auto-la-france-insoumise-fiscalite-redistribution-65d53a04127f",
+        "auto-la-france-insoumise-institutions-democratie-60baf504d23e"
+      ],
+      "sha256": "102aa4250aa1ac1672b5339a0999a167e5511587e03a91d3246ad5650adbc693",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+      "verified_at": "2026-12-29T20:58:33+00:00"
+    },
+    {
+      "chunks_done": 2,
+      "chunks_remaining": 1,
+      "chunks_total": 3,
+      "sha256": "1c3fb482d78e1fc75caa69f3fdfb57762b9c8a580af0cb8d1c2d45377675f4cb",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/"
+    }
+  ],
+  "status_updates": 0
+}

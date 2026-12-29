@@ -11,6 +11,15 @@
       "status": "promoted",
       "url": "https://www.youtube.com/shorts/TzFVB-iKU-k"
     },
+    "00527f8cfa4a3bd26a47": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-29T20:59:13+00:00",
+      "provenance_updates": [],
+      "source_sha256": "f6561625aa2ea051c9ddcf4f67a4cf5230167c0e5b9be5fd254e7b8c7300efbe",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=EFnvf4lgtaA"
+    },
     "00d34e52fd3ae513f9c9": {
       "chunks_done": null,
       "chunks_total": null,
@@ -1494,6 +1503,15 @@
       "source_sha256": "6f154ad0f6cea8a658fa483e1af9053c7f3436dd5a127973305c9cb55a20cc98",
       "status": "not_confirmed",
       "url": "https://www.youtube.com/watch?v=6wdb8ocAPR4"
+    },
+    "422a79007799f99fc631": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-29T20:59:05+00:00",
+      "provenance_updates": [],
+      "source_sha256": "fdbbc2570fddc70803fac9e384dc893d665cf90615ae674607697db355d1d453",
+      "status": "promoted",
+      "url": "https://www.youtube.com/shorts/KKMEOOu9J6g"
     },
     "4338f25dfa2dbf040975": {
       "chunks_done": null,
@@ -4896,6 +4914,15 @@
       "status": "not_confirmed",
       "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4sedqqys22o"
     },
+    "da1535a5a4d58e9b3d9d": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-29T20:59:07+00:00",
+      "provenance_updates": [],
+      "source_sha256": "7b23e772745963294b478b20204810e21632336612143de0aedf07b52f141d9b",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=NArBjAutfIc"
+    },
     "da48226b9bce1c4d39d9": {
       "chunks_done": null,
       "chunks_total": null,
@@ -5639,6 +5666,15 @@
       "status": "not_confirmed",
       "url": "https://www.youtube.com/watch?v=R-AJI1bI2gk"
     },
+    "f6c354a9246622a246b9": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-29T20:59:21+00:00",
+      "provenance_updates": [],
+      "source_sha256": "12f0cfa52fb0a6a0bb64f3c06f8e18e8efdb930237db0b6ee628e05eb757c081",
+      "status": "not_confirmed",
+      "url": "https://bsky.app/profile/marinetondelier.fr/post/3n5qov3x26s2l"
+    },
     "f75063245001eb48c73a": {
       "chunks_done": null,
       "chunks_total": null,
@@ -5894,6 +5930,6 @@
   },
   "last_error_count": 0,
   "last_processed_count": 4,
-  "last_run_at": "2026-12-26T18:18:25+00:00",
+  "last_run_at": "2026-12-29T20:59:22+00:00",
   "version": 2
 }

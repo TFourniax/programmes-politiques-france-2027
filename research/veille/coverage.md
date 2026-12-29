@@ -8,10 +8,10 @@ Ce rapport est dérivé automatiquement du corpus courant. Il sert à piloter la
 
 - 68 acteurs référencés ;
 - 28 candidatures actives ou déclarées suivies ;
-- 1720 propositions atomiques courantes ;
-- 184 / 816 cases acteur × thème couvertes (22.6 %) ;
-- 89 / 336 cases candidat actif × thème couvertes (26.5 %) ;
-- 1688 propositions marquées vérifiées ; 179 appuyées par au moins deux documents de preuve.
+- 1733 propositions atomiques courantes ;
+- 185 / 816 cases acteur × thème couvertes (22.7 %) ;
+- 90 / 336 cases candidat actif × thème couvertes (26.8 %) ;
+- 1701 propositions marquées vérifiées ; 181 appuyées par au moins deux documents de preuve.
 
 ## Priorités documentaires
 
@@ -35,15 +35,15 @@ Ce rapport est dérivé automatiquement du corpus courant. Il sert à piloter la
 
 - **Numérique & IA** (`numerique-ia`) — 5 acteur(s), 6 proposition(s), dernière preuve 2026-08-14.
 - **Défense & international** (`defense-international`) — 6 acteur(s), 7 proposition(s), dernière preuve 2026-08-14.
-- **Immigration & intégration** (`immigration-integration`) — 12 acteur(s), 72 proposition(s), dernière preuve 2026-11-26.
+- **Immigration & intégration** (`immigration-integration`) — 12 acteur(s), 73 proposition(s), dernière preuve 2026-12-18.
 - **Fiscalité & redistribution** (`fiscalite-redistribution`) — 15 acteur(s), 85 proposition(s), dernière preuve 2026-12-26.
-- **Retraites** (`retraites`) — 15 acteur(s), 31 proposition(s), dernière preuve 2026-12-26.
 - **Sécurité & justice** (`securite-justice`) — 15 acteur(s), 166 proposition(s), dernière preuve 2026-12-24.
-- **Europe & souveraineté** (`europe-souverainete`) — 16 acteur(s), 136 proposition(s), dernière preuve 2026-12-10.
+- **Europe & souveraineté** (`europe-souverainete`) — 16 acteur(s), 137 proposition(s), dernière preuve 2026-12-29.
+- **Retraites** (`retraites`) — 16 acteur(s), 33 proposition(s), dernière preuve 2026-12-26.
 - **Services publics** (`services-publics`) — 18 acteur(s), 326 proposition(s), dernière preuve 2026-12-26.
 - **Économie & finances publiques** (`economie-finances`) — 19 acteur(s), 156 proposition(s), dernière preuve 2026-12-20.
-- **Écologie & énergie** (`ecologie-energie`) — 20 acteur(s), 324 proposition(s), dernière preuve 2026-12-26.
-- **Institutions & démocratie** (`institutions-democratie`) — 20 acteur(s), 290 proposition(s), dernière preuve 2026-12-19.
-- **Pouvoir d’achat & travail** (`pouvoir-achat-travail`) — 23 acteur(s), 121 proposition(s), dernière preuve 2026-12-23.
+- **Écologie & énergie** (`ecologie-energie`) — 20 acteur(s), 327 proposition(s), dernière preuve 2026-12-26.
+- **Institutions & démocratie** (`institutions-democratie`) — 20 acteur(s), 291 proposition(s), dernière preuve 2026-12-19.
+- **Pouvoir d’achat & travail** (`pouvoir-achat-travail`) — 23 acteur(s), 126 proposition(s), dernière preuve 2026-12-23.
 
 > Ce rapport est un indicateur de couverture structurée, de fraîcheur et de profondeur de preuve, pas un score de qualité politique ni d'exhaustivité absolue.
