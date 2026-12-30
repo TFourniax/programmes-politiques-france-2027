@@ -802,6 +802,15 @@
       "status": "not_confirmed",
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3myeqw7nkfc2a"
     },
+    "22b05e62080d88560f07": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-30T08:08:12+00:00",
+      "provenance_updates": [],
+      "source_sha256": "f9fd443bb7a538862640148a3322508009c59df026d45eeeb0807c6a52cd8448",
+      "status": "promoted",
+      "url": "https://www.youtube.com/watch?v=YXTUi1JmYIo"
+    },
     "22bcd1f949d1a92d3e53": {
       "chunks_done": null,
       "chunks_total": null,
@@ -1702,6 +1711,17 @@
       "status": "not_confirmed",
       "url": "https://www.youtube.com/shorts/rM1ImBZfvuI"
     },
+    "497406658cd5b913a99f": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-30T08:08:25+00:00",
+      "provenance_updates": [
+        "auto-les-ecologistes-ecologie-energie-4fe5ef51bd56"
+      ],
+      "source_sha256": "81030d3a9f2075131b5988cf65d291458dbddc06ce787219cc4fca0d30cb2a48",
+      "status": "promoted",
+      "url": "https://www.youtube.com/watch?v=Wyfo0qlu-U4"
+    },
     "4997ba57e16aac1794e5": {
       "chunks_done": null,
       "chunks_total": null,
@@ -2466,6 +2486,15 @@
       "status": "not_confirmed",
       "url": "https://www.youtube.com/shorts/-6He9myqCzQ"
     },
+    "6c9206b208b5a18af04e": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-30T08:07:50+00:00",
+      "provenance_updates": [],
+      "source_sha256": "61ca27b58745978957cb3f96085f5bac25349ac2a9398e64ed14c7102fc2d530",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=JNxL3qkHmHY"
+    },
     "6c9a7303723471a6b378": {
       "chunks_done": null,
       "chunks_total": null,
@@ -2483,6 +2512,15 @@
       "source_sha256": "5490e70bac0e22c786b1a3e2a9b87abf5ece9e9f243b38f1ecdd6dbdf2e32852",
       "status": "not_confirmed",
       "url": "https://bsky.app/profile/lesecologistes.fr/post/3muzap7fbdk2i"
+    },
+    "6d88d8df66c2be8494a4": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2026-12-30T08:07:56+00:00",
+      "provenance_updates": [],
+      "source_sha256": "dbd2e476874b87cfb90df44f5a1fd70bb65b0b12774a87787124b07b96f96519",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=P_QVbJz4BL0"
     },
     "6f3d4a642cecc2430341": {
       "chunks_done": null,
@@ -5930,6 +5968,6 @@
   },
   "last_error_count": 0,
   "last_processed_count": 4,
-  "last_run_at": "2026-12-29T20:59:22+00:00",
+  "last_run_at": "2026-12-30T08:08:26+00:00",
   "version": 2
 }

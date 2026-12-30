@@ -1,0 +1,45 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-30T08:08:26+00:00",
+  "partial": 0,
+  "processed": 4,
+  "promoted": 2,
+  "proposals_created": 1,
+  "provenance_updates": 1,
+  "results": [
+    {
+      "sha256": "61ca27b58745978957cb3f96085f5bac25349ac2a9398e64ed14c7102fc2d530",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=JNxL3qkHmHY"
+    },
+    {
+      "sha256": "dbd2e476874b87cfb90df44f5a1fd70bb65b0b12774a87787124b07b96f96519",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/watch?v=P_QVbJz4BL0"
+    },
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/partys/les-ecologistes/2026-12-03-8b0080dbcfc4.md",
+      "proposals": [
+        "proposals/auto/ecologie-energie/auto-les-ecologistes-ecologie-energie-aa6a637959d6.md"
+      ],
+      "sha256": "f9fd443bb7a538862640148a3322508009c59df026d45eeeb0807c6a52cd8448",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://www.youtube.com/watch?v=YXTUi1JmYIo",
+      "verified_at": "2026-12-30T08:08:08+00:00"
+    },
+    {
+      "document": "corpus/2027/auto/partys/les-ecologistes/2026-12-03-0e4687fd9c46.md",
+      "provenance_updates": [
+        "auto-les-ecologistes-ecologie-energie-4fe5ef51bd56"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "81030d3a9f2075131b5988cf65d291458dbddc06ce787219cc4fca0d30cb2a48",
+      "status": "promoted",
+      "url": "https://www.youtube.com/watch?v=Wyfo0qlu-U4",
+      "verified_at": "2026-12-30T08:08:25+00:00"
+    }
+  ],
+  "status_updates": 0
+}

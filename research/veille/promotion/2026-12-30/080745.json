@@ -1,0 +1,48 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-30T08:07:45+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 2,
+  "proposals_created": 8,
+  "results": [
+    {
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-30-cbf5e1e71954.md",
+      "provenance_updates": [
+        "auto-gabriel-attal-retraites-57839af08199",
+        "auto-gabriel-attal-retraites-96c306f4d208"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "63a4853c91b94dddf223f014af00f7c35daa1f7fece062d7e983f7020e29aee9",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/publics/retraites",
+      "verified_at": "2026-12-30T08:07:07+00:00"
+    },
+    {
+      "chunks_total": 3,
+      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-17-dd22263aea65.md",
+      "proposals": [
+        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-cadbdf4006bf.md",
+        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-f53bb4563ac9.md",
+        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-e75fc77681fd.md",
+        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-1b187fc0c2c9.md",
+        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-2b3cbdf603c3.md",
+        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-d46dd998b168.md",
+        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-67377b9a2237.md",
+        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-18ece78fd972.md"
+      ],
+      "sha256": "1c3fb482d78e1fc75caa69f3fdfb57762b9c8a580af0cb8d1c2d45377675f4cb",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+      "verified_at": "2026-12-30T08:07:24+00:00"
+    },
+    {
+      "sha256": "a73e58ebdc77ce947a5ccd84e43d07d3b25e47a85b0a735bf98be62d75895585",
+      "status": "not_confirmed",
+      "url": "https://melenchon2027.fr/programme/plan-thematique/"
+    }
+  ],
+  "status_updates": 0
+}
