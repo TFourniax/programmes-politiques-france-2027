@@ -1,47 +1,35 @@
 {
-  "errors": [],
-  "generated_at": "2026-12-30T08:07:45+00:00",
+  "errors": [
+    {
+      "at": "2026-12-30T20:25:20+00:00",
+      "error": "RuntimeError: Gemini HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/"
+    }
+  ],
+  "generated_at": "2026-12-30T20:25:40+00:00",
   "historical_skipped": 0,
-  "partial": 0,
-  "processed": 3,
-  "promoted": 2,
-  "proposals_created": 8,
+  "partial": 1,
+  "processed": 2,
+  "promoted": 1,
+  "proposals_created": 0,
   "results": [
     {
-      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-12-30-cbf5e1e71954.md",
-      "provenance_updates": [
-        "auto-gabriel-attal-retraites-57839af08199",
-        "auto-gabriel-attal-retraites-96c306f4d208"
-      ],
-      "reason": "canonical_duplicate_evidence",
-      "sha256": "63a4853c91b94dddf223f014af00f7c35daa1f7fece062d7e983f7020e29aee9",
-      "status": "promoted",
-      "url": "https://attalpresident.fr/programme/publics/retraites",
-      "verified_at": "2026-12-30T08:07:07+00:00"
-    },
-    {
-      "chunks_total": 3,
-      "document": "corpus/2027/auto/partys/la-france-insoumise/2026-12-17-dd22263aea65.md",
-      "proposals": [
-        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-cadbdf4006bf.md",
-        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-f53bb4563ac9.md",
-        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-e75fc77681fd.md",
-        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-1b187fc0c2c9.md",
-        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-2b3cbdf603c3.md",
-        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-d46dd998b168.md",
-        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-67377b9a2237.md",
-        "proposals/auto/services-publics/auto-la-france-insoumise-services-publics-18ece78fd972.md"
-      ],
-      "sha256": "1c3fb482d78e1fc75caa69f3fdfb57762b9c8a580af0cb8d1c2d45377675f4cb",
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/fabien-roussel/2026-09-06-247dd73af5b8.md",
+      "proposals": [],
+      "sha256": "351b74b361c67a69221843e7285e279e5b1ae897ba22338fbed57b88c72d27af",
       "status": "promoted",
       "status_updates": [],
-      "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
-      "verified_at": "2026-12-30T08:07:24+00:00"
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
+      "verified_at": "2026-12-30T20:24:57+00:00"
     },
     {
-      "sha256": "a73e58ebdc77ce947a5ccd84e43d07d3b25e47a85b0a735bf98be62d75895585",
-      "status": "not_confirmed",
-      "url": "https://melenchon2027.fr/programme/plan-thematique/"
+      "chunks_done": 2,
+      "chunks_remaining": 1,
+      "chunks_total": 3,
+      "sha256": "3c60d3be41057db4bda91f105899d1518ad882241b25981dadd5eb0f55b25643",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/"
     }
   ],
   "status_updates": 0

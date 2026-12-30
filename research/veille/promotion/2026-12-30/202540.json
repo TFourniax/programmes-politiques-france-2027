@@ -1,0 +1,36 @@
+{
+  "errors": [
+    {
+      "at": "2026-12-30T20:25:20+00:00",
+      "error": "RuntimeError: Gemini HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/"
+    }
+  ],
+  "generated_at": "2026-12-30T20:25:40+00:00",
+  "historical_skipped": 0,
+  "partial": 1,
+  "processed": 2,
+  "promoted": 1,
+  "proposals_created": 0,
+  "results": [
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/fabien-roussel/2026-09-06-247dd73af5b8.md",
+      "proposals": [],
+      "sha256": "351b74b361c67a69221843e7285e279e5b1ae897ba22338fbed57b88c72d27af",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
+      "verified_at": "2026-12-30T20:24:57+00:00"
+    },
+    {
+      "chunks_done": 2,
+      "chunks_remaining": 1,
+      "chunks_total": 3,
+      "sha256": "3c60d3be41057db4bda91f105899d1518ad882241b25981dadd5eb0f55b25643",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/"
+    }
+  ],
+  "status_updates": 0
+}

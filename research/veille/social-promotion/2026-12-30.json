@@ -1,44 +1,31 @@
 {
   "errors": [],
-  "generated_at": "2026-12-30T08:08:26+00:00",
+  "generated_at": "2026-12-30T20:25:49+00:00",
   "partial": 0,
   "processed": 4,
-  "promoted": 2,
-  "proposals_created": 1,
-  "provenance_updates": 1,
+  "promoted": 0,
+  "proposals_created": 0,
+  "provenance_updates": 0,
   "results": [
     {
-      "sha256": "61ca27b58745978957cb3f96085f5bac25349ac2a9398e64ed14c7102fc2d530",
+      "sha256": "588fa44a79737943ded7440b68941a028d22703248313107744a2966cca93a34",
       "status": "not_confirmed",
-      "url": "https://www.youtube.com/watch?v=JNxL3qkHmHY"
+      "url": "https://www.youtube.com/watch?v=c3omTtYz1bw"
     },
     {
-      "sha256": "dbd2e476874b87cfb90df44f5a1fd70bb65b0b12774a87787124b07b96f96519",
+      "sha256": "eb1be1b939a69ba7d3138ee55f22c3a0138947505b6fc069e378f7ed3de6bb83",
       "status": "not_confirmed",
-      "url": "https://www.youtube.com/watch?v=P_QVbJz4BL0"
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n5vq3rjojk2h"
     },
     {
-      "chunks_total": 1,
-      "document": "corpus/2027/auto/partys/les-ecologistes/2026-12-03-8b0080dbcfc4.md",
-      "proposals": [
-        "proposals/auto/ecologie-energie/auto-les-ecologistes-ecologie-energie-aa6a637959d6.md"
-      ],
-      "sha256": "f9fd443bb7a538862640148a3322508009c59df026d45eeeb0807c6a52cd8448",
-      "status": "promoted",
-      "status_updates": [],
-      "url": "https://www.youtube.com/watch?v=YXTUi1JmYIo",
-      "verified_at": "2026-12-30T08:08:08+00:00"
+      "sha256": "3adc97b0d9ac5f51ba2fadd8f5aff48247ad4309e9ba75bf7f1461491ebdfc53",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/0SPsQjloxx8"
     },
     {
-      "document": "corpus/2027/auto/partys/les-ecologistes/2026-12-03-0e4687fd9c46.md",
-      "provenance_updates": [
-        "auto-les-ecologistes-ecologie-energie-4fe5ef51bd56"
-      ],
-      "reason": "canonical_duplicate_evidence",
-      "sha256": "81030d3a9f2075131b5988cf65d291458dbddc06ce787219cc4fca0d30cb2a48",
-      "status": "promoted",
-      "url": "https://www.youtube.com/watch?v=Wyfo0qlu-U4",
-      "verified_at": "2026-12-30T08:08:25+00:00"
+      "sha256": "762d3bc0767ec87ee2fee270bb9a61efe130b302e35961e2616545fb0973f4e0",
+      "status": "not_confirmed",
+      "url": "https://www.youtube.com/shorts/Lu_mhblv_No"
     }
   ],
   "status_updates": 0

@@ -3911,9 +3911,9 @@
       "verified_at": "2026-08-13T08:51:16+00:00"
     }
   },
-  "last_error_count": 0,
-  "last_processed_count": 3,
-  "last_run_at": "2026-12-30T08:07:44+00:00",
+  "last_error_count": 1,
+  "last_processed_count": 2,
+  "last_run_at": "2026-12-30T20:25:40+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -9822,6 +9822,26 @@
       "updated_at": "2026-12-13T05:22:37+00:00",
       "url": "https://www.youtube.com/shorts/YSX-7FLlrpA"
     },
+    "12ff1813d064e9586a20a742": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-30T20:25:45+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "3adc97b0d9ac5f51ba2fadd8f5aff48247ad4309e9ba75bf7f1461491ebdfc53",
+      "source_title": "🇨🇺 ARGENTINE | Myriam Bregman dénonce l’agression impérialiste contre Cuba et affirme sa solidarit",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-30T20:25:46+00:00",
+      "url": "https://www.youtube.com/shorts/0SPsQjloxx8"
+    },
     "133476e1ed0d8f0a7859ce6a": {
       "canonical_confirmations": [
         {
@@ -15636,6 +15656,39 @@
       "updated_at": "2026-09-11T12:21:16+00:00",
       "url": "https://www.revolutionpermanente.fr/Une-candidature-ouvriere-revolutionnaire-et-communiste-en-2027-pour-quoi-faire"
     },
+    "247dd73af5b8d7ae06084e86": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "completed_at": "2026-12-30T20:24:57+00:00",
+      "created_at": "2026-12-30T20:24:48+00:00",
+      "document_types": [
+        "official_press_release"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-09-06"
+      ],
+      "sha256": "351b74b361c67a69221843e7285e279e5b1ae897ba22338fbed57b88c72d27af",
+      "source_title": "Élection présidentielle : Fabien Roussel désigné candidat à 72% par les communistes — Site Internet du PCF",
+      "statuses": [
+        {
+          "status": {
+            "candidate_id": "fabien-roussel",
+            "effective_date": "2026-09-06",
+            "evidence_quote": "le PCF propose donc la candidature de Fabien Roussel à l’élection présidentielle de 2027.",
+            "explicit": true,
+            "new_status": "party_designated"
+          }
+        }
+      ],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-30T20:24:57+00:00",
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes"
+    },
     "2486060ff06e6325d1f219f6": {
       "canonical_confirmations": [],
       "claims": [],
@@ -18844,6 +18897,26 @@
       "total": 1,
       "updated_at": "2026-10-02T14:03:23+00:00",
       "url": "https://rassemblementnational.fr/"
+    },
+    "3085e7a104cb5e1358e3b6f5": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-30T20:25:47+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "762d3bc0767ec87ee2fee270bb9a61efe130b302e35961e2616545fb0973f4e0",
+      "source_title": "L’étudiant de Fives qui voulait faire un stage chez moi | Juan Branco",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-30T20:25:48+00:00",
+      "url": "https://www.youtube.com/shorts/Lu_mhblv_No"
     },
     "308862b66422e99ef268059d": {
       "canonical_confirmations": [
@@ -30720,6 +30793,26 @@
       "updated_at": "2026-12-17T18:38:03+00:00",
       "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4v2zaylsk27"
     },
+    "4fe2af9a637ef3a4554ef163": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-30T20:25:40+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "588fa44a79737943ded7440b68941a028d22703248313107744a2966cca93a34",
+      "source_title": "500 parrainages : on avance, mais on a besoin de votre soutien. Rejoignez-nous ! Anasse Kazib 2027",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-30T20:25:43+00:00",
+      "url": "https://www.youtube.com/watch?v=c3omTtYz1bw"
+    },
     "5046a1f8bc2db9ef260a58aa": {
       "canonical_confirmations": [
         {
@@ -41921,6 +42014,26 @@
       "total": 1,
       "updated_at": "2026-11-21T20:15:35+00:00",
       "url": "https://bsky.app/profile/marinetondelier.fr/post/3n2tqpgk4ws27"
+    },
+    "727aa20b4c79791ed2a5108c": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-30T20:25:44+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "eb1be1b939a69ba7d3138ee55f22c3a0138947505b6fc069e378f7ed3de6bb83",
+      "source_title": "L’A69 ne sert à rien et a détruit l’habitat d’espèces protégées. Pas vos dons pour faire gagner notre coalition en 2027. Le péage de l’A69 n’est pas défiscalisé. Vos dons pour f",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-30T20:25:44+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n5vq3rjojk2h"
     },
     "72a0f8eafdc27b07f8009467": {
       "canonical_confirmations": [],
@@ -54332,6 +54445,227 @@
       "updated_at": "2026-10-02T07:09:57+00:00",
       "url": "https://www.youtube.com/shorts/HVTY1EGMd3w"
     },
+    "9fecdb53836bdf7b868a4149": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Notre première tâche sera d’abolir les plateformes Parcoursup et MonMaster",
+            "relevance": "direct",
+            "statement": "Abolir les plateformes Parcoursup et MonMaster.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La source confirme explicitement la volonté d'abolir les plateformes Parcoursup et MonMaster, en cohérence avec le canon existant.",
+            "related_proposal_id": "auto-la-france-insoumise-services-publics-22862e7a0234",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Instaurer la gratuité de l’enseignement supérieur, de la licence au doctorat",
+            "relevance": "direct",
+            "statement": "Instaurer la gratuité de l'enseignement supérieur, de la licence au doctorat.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La mesure instaurant la gratuité de l'enseignement supérieur de la licence au doctorat est explicitement formulée et constitue un nouvel ajout par rapport au canon actuel.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "lancerons un plan pluriannuel de recrutement de 40 000 personnels statutaires à minima sur 5 ans",
+            "relevance": "direct",
+            "statement": "Le gouvernement insoumis lancera un plan pluriannuel de recrutement de 40 000 personnels statutaires minimum sur 5 ans dans l'enseignement supérieur.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le recrutement de 40 000 personnels statutaires minimum sur 5 ans dans l'enseignement supérieur est explicitement soutenu par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "La revalorisation de la valeur du point d’indice des fonctionnaires de 10 %",
+            "relevance": "direct",
+            "statement": "Le gouvernement insoumis mettra en œuvre la revalorisation de la valeur du point d'indice des fonctionnaires de 10 %.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La revalorisation de la valeur du point d'indice des fonctionnaires de 10 % est explicitement présente dans la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous abrogerons les lois LRU et Fioraso",
+            "relevance": "direct",
+            "statement": "Le gouvernement insoumis abrogera les lois LRU et Fioraso.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "L'abrogation des lois LRU et Fioraso est explicitement mentionnée dans la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous supprimerons le Crédit d’impôt recherche",
+            "relevance": "direct",
+            "statement": "Le gouvernement insoumis supprimera le Crédit d'impôt recherche.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "La suppression du Crédit d'impôt recherche est explicitement soutenue par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Instaurer la gratuité de l’enseignement supérieur, de la licence au doctorat",
+            "relevance": "direct",
+            "statement": "Instaurer la gratuité de l'enseignement supérieur, de la licence au doctorat.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La mesure instaurant la gratuité de l'enseignement supérieur de la licence au doctorat est explicitement formulée et constitue un nouvel ajout par rapport au canon actuel.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "lancerons un plan pluriannuel de recrutement de 40 000 personnels statutaires à minima sur 5 ans",
+            "relevance": "direct",
+            "statement": "Le gouvernement insoumis lancera un plan pluriannuel de recrutement de 40 000 personnels statutaires minimum sur 5 ans dans l'enseignement supérieur.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "Le recrutement de 40 000 personnels statutaires minimum sur 5 ans dans l'enseignement supérieur est explicitement soutenu par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "La revalorisation de la valeur du point d’indice des fonctionnaires de 10 %",
+            "relevance": "direct",
+            "statement": "Le gouvernement insoumis mettra en œuvre la revalorisation de la valeur du point d'indice des fonctionnaires de 10 %.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La revalorisation de la valeur du point d'indice des fonctionnaires de 10 % est explicitement présente dans la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous abrogerons les lois LRU et Fioraso",
+            "relevance": "direct",
+            "statement": "Le gouvernement insoumis abrogera les lois LRU et Fioraso.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "L'abrogation des lois LRU et Fioraso est explicitement mentionnée dans la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Nous supprimerons le Crédit d’impôt recherche",
+            "relevance": "direct",
+            "statement": "Le gouvernement insoumis supprimera le Crédit d'impôt recherche.",
+            "topic": "services-publics"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "La suppression du Crédit d'impôt recherche est explicitement soutenue par la source.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "created_at": "2026-12-30T20:25:21+00:00",
+      "document_types": [
+        "thematic_platform",
+        "thematic_platform"
+      ],
+      "done": [
+        0,
+        1
+      ],
+      "published_candidates": [],
+      "sha256": "3c60d3be41057db4bda91f105899d1518ad882241b25981dadd5eb0f55b25643",
+      "source_title": "Comment nous allons refonder l’enseignement supérieur, la recherche et la formation continue - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 3,
+      "updated_at": "2026-12-30T20:25:39+00:00",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/"
+    },
     "9fffc1b9d63b8be1e0f81913": {
       "canonical_confirmations": [
         {
@@ -63612,6 +63946,44 @@
       "total": 3,
       "updated_at": "2026-12-09T13:01:04+00:00",
       "url": "https://melenchon2027.fr/programme/plans-investissement/restauration-nature/"
+    },
+    "b127bdd7893e0047e420b5dd": {
+      "claims": [
+        {
+          "claim": {
+            "actor_id": "la-france-insoumise",
+            "actor_type": "party",
+            "certainty": "explicit",
+            "evidence_quote": "Revalorisant le point d’indice des fonctionnaires de 10 %",
+            "relevance": "direct",
+            "statement": "Revaloriser le point d'indice des fonctionnaires de 10 %.",
+            "topic": "pouvoir-achat-travail"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "Explicitement soutenu dans la source et absent du canon.",
+            "related_proposal_id": null,
+            "relation": "NEW",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "created_at": "2026-12-30T20:24:58+00:00",
+      "document_types": [
+        "thematic_platform",
+        "thematic_platform"
+      ],
+      "done": [
+        0
+      ],
+      "published_candidates": [],
+      "sha256": "4fd86a944b6c8615ce9c871579d68c349693ec2ad63a821c52ec3962887f63f9",
+      "source_title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 5,
+      "updated_at": "2026-12-30T20:25:08+00:00",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/"
     },
     "b128933ee90eee371efcc11b": {
       "canonical_confirmations": [
@@ -88393,6 +88765,15 @@
       "status": "promoted",
       "url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne"
     },
+    "0b165c82cc64": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2026-12-30T20:24:57+00:00",
+      "reason": null,
+      "source_sha256": "351b74b361c67a69221843e7285e279e5b1ae897ba22338fbed57b88c72d27af",
+      "status": "promoted",
+      "url": "https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes"
+    },
     "0b6653256f9b": {
       "chunks_done": null,
       "chunks_total": 1,
@@ -92005,6 +92386,15 @@
       "status": "promoted",
       "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/"
     },
+    "71ae80f66c29": {
+      "chunks_done": 2,
+      "chunks_total": 3,
+      "processed_at": "2026-12-30T20:25:39+00:00",
+      "reason": null,
+      "source_sha256": "3c60d3be41057db4bda91f105899d1518ad882241b25981dadd5eb0f55b25643",
+      "status": "partial",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/"
+    },
     "71b55f7c4a39": {
       "chunks_done": null,
       "chunks_total": null,
@@ -94590,6 +94980,14 @@
       "source_sha256": "4c6bd22546e2f26a2204cc4f2f1db5439e5326af69519dc2f03165f8ef4770eb",
       "status": "not_confirmed",
       "url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne"
+    },
+    "bbb32e033ad0": {
+      "attempts": 1,
+      "error": "RuntimeError: Gemini HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
+      "next_retry_at": "2026-12-31T02:25:20+00:00",
+      "processed_at": "2026-12-30T20:25:20+00:00",
+      "status": "technical_error",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/"
     },
     "bbc19d3772fe": {
       "chunks_done": null,
