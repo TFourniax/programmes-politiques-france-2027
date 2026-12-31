@@ -3911,9 +3911,9 @@
       "verified_at": "2026-08-13T08:51:16+00:00"
     }
   },
-  "last_error_count": 1,
-  "last_processed_count": 2,
-  "last_run_at": "2026-12-31T08:13:10+00:00",
+  "last_error_count": 3,
+  "last_processed_count": 0,
+  "last_run_at": "2026-12-31T20:41:10+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -35732,6 +35732,26 @@
       "updated_at": "2026-08-26T02:49:09+00:00",
       "url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/"
     },
+    "5f26b8999afa50c243aaa257": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-31T20:41:20+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "254a43ddd3829ae2bcfc338b799af312b6bcb9f6249db480e2902edc0794989a",
+      "source_title": "« Bonne année 2027 ! » : Vœux de Florian Philippot aux Français !",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-31T20:41:22+00:00",
+      "url": "https://www.youtube.com/watch?v=GR80ZMR3-0o"
+    },
     "5f3eae44275f0d5c82d3063c": {
       "canonical_confirmations": [],
       "claims": [],
@@ -41539,6 +41559,26 @@
       "updated_at": "2026-11-21T20:15:12+00:00",
       "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/"
     },
+    "7118c67f2c154657c6d22b29": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-31T20:41:17+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "01002b98175875499d27510fb801c2fc4b6c8b46aacdbaacf3fadbfe6b903b90",
+      "source_title": "Et en 2027, on gagne 🌻🐢 Alors rejoignez-nous sur soutenir.eelv.fr !",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-31T20:41:20+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n5xwmynaq22a"
+    },
     "71222692753a81aaeca33385": {
       "canonical_confirmations": [],
       "claims": [],
@@ -44597,6 +44637,26 @@
       "total": 1,
       "updated_at": "2026-11-22T20:30:12+00:00",
       "url": "https://www.youtube.com/shorts/GnPl39YAIyw"
+    },
+    "7d86692d83bc6465d1c746a4": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-31T20:41:10+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "fea03f64cbb7c7cf733909dcc9b4dd67f0aa328ff35ea46c94d4cec59dc4507c",
+      "source_title": "\"2027 peut être une année d’espérance et de changement si ensemble nous nous levons pour mettre un bulletin de vote pour l’écologie politique dans l’urne.\" Merci @delphinebatho Rej",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-31T20:41:13+00:00",
+      "url": "https://bsky.app/profile/generationecologie.bsky.social/post/3n5xy3ohljs2m"
     },
     "7e4a9ad2270720918bf4644e": {
       "canonical_confirmations": [
@@ -80202,6 +80262,26 @@
       "updated_at": "2026-08-12T20:14:20+00:00",
       "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/"
     },
+    "e5141463fe1905a26eb4e951": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2026-12-31T20:41:14+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "8a41c11eb7a0d5c8d5741a6962ab3150cad852c78b36322c77477e26ab7d34a8",
+      "source_title": "Les victoires des Écologistes en 2026 !",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2026-12-31T20:41:17+00:00",
+      "url": "https://www.youtube.com/shorts/NJvueiuapkk"
+    },
     "e52bee8755508c92bb915c81": {
       "canonical_confirmations": [],
       "claims": [],
@@ -92560,12 +92640,11 @@
       "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/"
     },
     "71ae80f66c29": {
-      "chunks_done": 2,
-      "chunks_total": 3,
-      "processed_at": "2026-12-30T20:25:39+00:00",
-      "reason": null,
-      "source_sha256": "3c60d3be41057db4bda91f105899d1518ad882241b25981dadd5eb0f55b25643",
-      "status": "partial",
+      "attempts": 1,
+      "error": "ValueError: HTTP 403",
+      "next_retry_at": "2027-01-01T02:41:08+00:00",
+      "processed_at": "2026-12-31T20:41:08+00:00",
+      "status": "technical_error",
       "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/"
     },
     "71b55f7c4a39": {
@@ -94717,6 +94796,14 @@
       "status": "promoted",
       "url": "https://solutiondemocratique.fr/programme-lfi-2027/"
     },
+    "b1194ad982d9": {
+      "attempts": 1,
+      "error": "ValueError: HTTP 403",
+      "next_retry_at": "2027-01-01T02:41:09+00:00",
+      "processed_at": "2026-12-31T20:41:09+00:00",
+      "status": "technical_error",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/sante/"
+    },
     "b133a28d8f9c": {
       "chunks_done": null,
       "chunks_total": null,
@@ -95618,6 +95705,14 @@
       "source_sha256": "d2c451c7cd35303b20ab508bd4c261584e10f6cb5feaded9a23a5f80e3f8f4ab",
       "status": "promoted",
       "url": "https://solutiondemocratique.fr/parrainage2027/"
+    },
+    "c914e4f6c10e": {
+      "attempts": 1,
+      "error": "ValueError: HTTP 403",
+      "next_retry_at": "2027-01-01T02:41:09+00:00",
+      "processed_at": "2026-12-31T20:41:09+00:00",
+      "status": "technical_error",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/"
     },
     "c9816a18ec8b": {
       "chunks_done": null,

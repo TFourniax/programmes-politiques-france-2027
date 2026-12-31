@@ -4,26 +4,11 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-31T08:09:00+00:00"
+      "processed_at": "2026-12-31T20:38:37+00:00"
     }
   ],
-  "generated_at": "2026-12-31T08:09:00+00:00",
-  "processed": 2,
-  "results": [
-    {
-      "event_url": "https://attalpresident.fr/programme/mesures/controle-investissements-chinois",
-      "owner": "Gabriel Attal",
-      "processed_at": "2026-12-31T08:08:59+00:00",
-      "reason": "no_deterministic_transition",
-      "status": "not_applicable"
-    },
-    {
-      "event_url": "https://attalpresident.fr/programme/mesures/fonds-investissement-defense",
-      "owner": "Gabriel Attal",
-      "processed_at": "2026-12-31T08:08:59+00:00",
-      "reason": "no_deterministic_transition",
-      "status": "not_applicable"
-    }
-  ],
+  "generated_at": "2026-12-31T20:38:37+00:00",
+  "processed": 0,
+  "results": [],
   "updated": 0
 }

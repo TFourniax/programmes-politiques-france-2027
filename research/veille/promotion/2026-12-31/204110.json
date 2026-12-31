@@ -1,0 +1,27 @@
+{
+  "errors": [
+    {
+      "at": "2026-12-31T20:41:08+00:00",
+      "error": "ValueError: HTTP 403",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/"
+    },
+    {
+      "at": "2026-12-31T20:41:09+00:00",
+      "error": "ValueError: HTTP 403",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/sante/"
+    },
+    {
+      "at": "2026-12-31T20:41:09+00:00",
+      "error": "ValueError: HTTP 403",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/"
+    }
+  ],
+  "generated_at": "2026-12-31T20:41:10+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 0,
+  "promoted": 0,
+  "proposals_created": 0,
+  "results": [],
+  "status_updates": 0
+}
