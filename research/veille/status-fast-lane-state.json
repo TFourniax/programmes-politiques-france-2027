@@ -1506,6 +1506,13 @@
       "processed_at": "2026-10-13T07:51:18+00:00",
       "status": "already_current"
     },
+    "56b21bf119eb": {
+      "event_url": "https://attalpresident.fr/programme/mesures/controle-investissements-chinois",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-31T08:08:59+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "57314cd1fca3": {
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne",
       "owner": "Gabriel Attal",
@@ -2964,6 +2971,13 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "aef0b7d00324": {
+      "event_url": "https://attalpresident.fr/programme/mesures/fonds-investissement-defense",
+      "owner": "Gabriel Attal",
+      "processed_at": "2026-12-31T08:08:59+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "af60cb740d62": {
       "event_url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne",
       "owner": "Gabriel Attal",
@@ -3409,7 +3423,7 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2026-12-30T20:21:47+00:00",
+      "processed_at": "2026-12-31T08:09:00+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
@@ -4255,7 +4269,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2026-12-30T20:21:47+00:00",
+  "last_run_at": "2026-12-31T08:09:00+00:00",
   "last_updated_count": 0,
   "version": 1
 }

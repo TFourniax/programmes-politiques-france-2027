@@ -11,7 +11,7 @@ Ce rapport est dérivé automatiquement du corpus courant. Il sert à piloter la
 - 1742 propositions atomiques courantes ;
 - 185 / 816 cases acteur × thème couvertes (22.7 %) ;
 - 90 / 336 cases candidat actif × thème couvertes (26.8 %) ;
-- 1710 propositions marquées vérifiées ; 182 appuyées par au moins deux documents de preuve.
+- 1710 propositions marquées vérifiées ; 184 appuyées par au moins deux documents de preuve.
 
 ## Priorités documentaires
 

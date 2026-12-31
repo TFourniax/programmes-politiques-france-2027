@@ -1,0 +1,40 @@
+{
+  "errors": [
+    {
+      "at": "2026-12-31T08:13:09+00:00",
+      "error": "ValueError: HTTP 403",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/"
+    }
+  ],
+  "generated_at": "2026-12-31T08:13:10+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 2,
+  "promoted": 2,
+  "proposals_created": 0,
+  "results": [
+    {
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-09-29-aeeaef7ab6b4.md",
+      "provenance_updates": [
+        "auto-gabriel-attal-europe-souverainete-4ad984ad9f80"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "5bd933e4f0a6cfeef4d1ea8f306d89ac67d6348573da7c6327cdd74dcebe84df",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/mesures/controle-investissements-chinois",
+      "verified_at": "2026-12-31T08:13:01+00:00"
+    },
+    {
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-07-03-41e31b5c422d.md",
+      "provenance_updates": [
+        "auto-gabriel-attal-economie-finances-a5846dfc3c1b"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "8e128edb06d7cfff59dfcda07bb80f137ead6f36e56d205b68627bf5bd6bec50",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/mesures/fonds-investissement-defense",
+      "verified_at": "2026-12-31T08:13:09+00:00"
+    }
+  ],
+  "status_updates": 0
+}
