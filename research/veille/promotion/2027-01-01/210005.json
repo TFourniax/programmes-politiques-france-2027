@@ -1,0 +1,27 @@
+{
+  "errors": [
+    {
+      "at": "2027-01-01T21:00:03+00:00",
+      "error": "ValueError: HTTP 403",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/"
+    },
+    {
+      "at": "2027-01-01T21:00:04+00:00",
+      "error": "ValueError: HTTP 403",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/"
+    },
+    {
+      "at": "2027-01-01T21:00:04+00:00",
+      "error": "ValueError: HTTP 403",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/"
+    }
+  ],
+  "generated_at": "2027-01-01T21:00:05+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 0,
+  "promoted": 0,
+  "proposals_created": 0,
+  "results": [],
+  "status_updates": 0
+}

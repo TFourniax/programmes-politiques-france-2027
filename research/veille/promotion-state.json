@@ -3913,7 +3913,7 @@
   },
   "last_error_count": 3,
   "last_processed_count": 0,
-  "last_run_at": "2027-01-01T08:38:10+00:00",
+  "last_run_at": "2027-01-01T21:00:05+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -44760,6 +44760,26 @@
       "updated_at": "2026-11-09T08:12:05+00:00",
       "url": "https://www.youtube.com/shorts/yMzrBvOuicw"
     },
+    "7ed6ff5a11b0e62b93c45376": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2027-01-01T21:00:05+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "85d7988ed74facff76661ce12d5c02599849d586b43594a5993dad6f8f5bc666",
+      "source_title": "🔴 CEUX QUI FONT TOURNER LE PAYS, ÉPISODE 1 : SORTIE LE DIMANCHE 3 JANVIER À 18H",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2027-01-01T21:00:06+00:00",
+      "url": "https://www.youtube.com/shorts/i3IIe4NoQ-4"
+    },
     "7ee275a9166e6bab70b650e7": {
       "canonical_confirmations": [
         {
@@ -54975,6 +54995,26 @@
       "total": 1,
       "updated_at": "2026-10-14T22:30:33+00:00",
       "url": "https://rassemblementnational.fr/"
+    },
+    "a06e5ed682f4a1989a14337c": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2027-01-01T21:00:07+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "b3eebc8e06626f61038f6eedf9ac8418df2a0886a17c896a9b9f4e16ea6dcc1e",
+      "source_title": "🔴 Deux élus au conseil municipal, mobilisation aux côtés des lycéens, lutte contre la répression :",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2027-01-01T21:00:08+00:00",
+      "url": "https://www.youtube.com/shorts/rC2hB4xnea0"
     },
     "a0acfa7e852cda600b98e9f8": {
       "canonical_confirmations": [
@@ -71759,6 +71799,28 @@
       "updated_at": "2026-11-25T10:02:22+00:00",
       "url": "https://www.youtube.com/watch?v=7kUkukoPlCY"
     },
+    "cb3cac7017c5d9cccb49500f": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2027-01-01T21:00:09+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [
+        "2026-12-03"
+      ],
+      "sha256": "57a696cd985619cee36d12a92c0324021e8d7b37f32717b17d66fbee0cebb224",
+      "source_title": "Damien Girard est contraint de retirer sa proposition de loi sur le congé climatique",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2027-01-01T21:00:11+00:00",
+      "url": "https://www.youtube.com/watch?v=_Q6FUH68nLU"
+    },
     "cb7e209a7cfee52c42a752b4": {
       "canonical_confirmations": [],
       "claims": [],
@@ -75063,6 +75125,26 @@
       "total": 1,
       "updated_at": "2026-11-29T08:57:48+00:00",
       "url": "https://www.youtube.com/watch?v=gaHa7wB_qfs"
+    },
+    "d36774f9b51e47848afa5dc0": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2027-01-01T21:00:12+00:00",
+      "document_types": [
+        "official_press_release"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "5d6115144b295710a10b5a357f0ab355bc6b022ab5a92859659f1024cc9a240c",
+      "source_title": "Face à l’obstruction du RN et du bloc central, notre député Damien Girard est contraint de retirer sa proposition de loi sur le congé climatique.",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2027-01-01T21:00:13+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n3roetx5sk2u"
     },
     "d36ff056c685e415957560cc": {
       "canonical_confirmations": [],
@@ -93267,6 +93349,14 @@
       "status": "promoted",
       "url": "https://www.unenouvelleenergie.fr/notre-programme/"
     },
+    "80742c543405": {
+      "attempts": 1,
+      "error": "ValueError: HTTP 403",
+      "next_retry_at": "2027-01-02T03:00:04+00:00",
+      "processed_at": "2027-01-01T21:00:04+00:00",
+      "status": "technical_error",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/"
+    },
     "809c4bc480fd": {
       "chunks_done": null,
       "chunks_total": 1,
@@ -95787,10 +95877,10 @@
       "url": "https://solutiondemocratique.fr/parrainage2027/"
     },
     "c914e4f6c10e": {
-      "attempts": 1,
+      "attempts": 2,
       "error": "ValueError: HTTP 403",
-      "next_retry_at": "2027-01-01T02:41:09+00:00",
-      "processed_at": "2026-12-31T20:41:09+00:00",
+      "next_retry_at": "2027-01-02T21:00:03+00:00",
+      "processed_at": "2027-01-01T21:00:03+00:00",
       "status": "technical_error",
       "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/"
     },
@@ -97114,6 +97204,14 @@
       "source_sha256": "fd0e28339e6e06cb8baa01a1cd613f4cad99445ee591cd42d316afee1d852ffe",
       "status": "promoted",
       "url": "https://www.karimbouamrane2027.org/"
+    },
+    "ef969963a93d": {
+      "attempts": 1,
+      "error": "ValueError: HTTP 403",
+      "next_retry_at": "2027-01-02T03:00:04+00:00",
+      "processed_at": "2027-01-01T21:00:04+00:00",
+      "status": "technical_error",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/"
     },
     "efadebc6c3c1": {
       "chunks_done": null,
