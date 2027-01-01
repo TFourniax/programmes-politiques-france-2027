@@ -3913,7 +3913,7 @@
   },
   "last_error_count": 3,
   "last_processed_count": 0,
-  "last_run_at": "2026-12-31T20:41:10+00:00",
+  "last_run_at": "2027-01-01T08:38:10+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -4600,6 +4600,26 @@
       "total": 1,
       "updated_at": "2026-10-14T18:09:10+00:00",
       "url": "https://www.youtube.com/shorts/e65xyfhRFNg"
+    },
+    "02af8570181ce897e02de7e8": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2027-01-01T08:38:13+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "006c38c873f51766944930288fbe8c2387405d39ff79f244f02ba9c91bb8db06",
+      "source_title": "Les victoires de 2027 se préparent aujourd'hui. 🌻 C’est le dernier jour pour donner, défiscaliser vos dons et aider à faire gagner notre coalition ! 🌈 👉 Rendez-vous sur soutenir.",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2027-01-01T08:38:14+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n5xezqsnfs2g"
     },
     "02b6fd496b7b74738fde6636": {
       "canonical_confirmations": [
@@ -28716,6 +28736,26 @@
       "total": 1,
       "updated_at": "2026-09-02T17:20:39+00:00",
       "url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/"
+    },
+    "4780333da556e76c57e8a280": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2027-01-01T08:38:16+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "9f415bd1f3bc09b2943ca9b954781f4ac6ce3c46849c789f330d6724043267d9",
+      "source_title": "« Les député·es RN ont méprisé les agriculteur·rices et craché aux visages des millions de Français·es qui galèrent à faire leurs courses ! » Notre député @boristavernier.bsky.soc",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2027-01-01T08:38:20+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n3rq4pvfbk2n"
     },
     "47c5dd5ae80b30abc2268caa": {
       "canonical_confirmations": [],
@@ -82884,6 +82924,26 @@
       "updated_at": "2026-11-20T21:22:59+00:00",
       "url": "https://www.youtube.com/shorts/RhdfGBuJQPc"
     },
+    "ee7f6672cb20bd39aa6d05a3": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2027-01-01T08:38:11+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "be7f40dd52237d4bef033c2b9b1fd61f7b9f18e381faa85e64dde35aeb5efa7b",
+      "source_title": "Je vous souhaite une bonne année 2027 ! Fabien Roussel",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2027-01-01T08:38:12+00:00",
+      "url": "https://www.youtube.com/watch?v=ksw08rWUELs"
+    },
     "eecca1490f02dc3e1bbdc70d": {
       "canonical_confirmations": [
         {
@@ -85787,6 +85847,26 @@
       "total": 1,
       "updated_at": "2026-12-06T21:28:00+00:00",
       "url": "https://www.youtube.com/shorts/NBOo2TY5PL0"
+    },
+    "f771d648f158742eabcdc644": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2027-01-01T08:38:14+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "902c4de17a66fc74757d13ce60b3766d175db269c4085bc62d309ff899d51bed",
+      "source_title": "💸 Et si tes impôts finançaient la gauche ouvrière, communiste et anti-impérialiste, plutôt que la",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2027-01-01T08:38:15+00:00",
+      "url": "https://www.youtube.com/shorts/SyiE9WjjeJU"
     },
     "f773680d2b752284aae615aa": {
       "canonical_confirmations": [],
@@ -92640,10 +92720,10 @@
       "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/"
     },
     "71ae80f66c29": {
-      "attempts": 1,
+      "attempts": 2,
       "error": "ValueError: HTTP 403",
-      "next_retry_at": "2027-01-01T02:41:08+00:00",
-      "processed_at": "2026-12-31T20:41:08+00:00",
+      "next_retry_at": "2027-01-02T08:38:09+00:00",
+      "processed_at": "2027-01-01T08:38:09+00:00",
       "status": "technical_error",
       "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/"
     },
@@ -94797,10 +94877,10 @@
       "url": "https://solutiondemocratique.fr/programme-lfi-2027/"
     },
     "b1194ad982d9": {
-      "attempts": 1,
+      "attempts": 2,
       "error": "ValueError: HTTP 403",
-      "next_retry_at": "2027-01-01T02:41:09+00:00",
-      "processed_at": "2026-12-31T20:41:09+00:00",
+      "next_retry_at": "2027-01-02T08:38:10+00:00",
+      "processed_at": "2027-01-01T08:38:10+00:00",
       "status": "technical_error",
       "url": "https://melenchon2027.fr/programme/plans-thematiques/sante/"
     },
@@ -95251,10 +95331,10 @@
       "url": "https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne"
     },
     "bbb32e033ad0": {
-      "attempts": 2,
+      "attempts": 3,
       "error": "ValueError: HTTP 403",
-      "next_retry_at": "2027-01-01T08:13:09+00:00",
-      "processed_at": "2026-12-31T08:13:09+00:00",
+      "next_retry_at": "2027-01-04T08:38:09+00:00",
+      "processed_at": "2027-01-01T08:38:09+00:00",
       "status": "technical_error",
       "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/"
     },
