@@ -1,0 +1,50 @@
+{
+  "errors": [],
+  "generated_at": "2027-01-02T07:55:33+00:00",
+  "historical_skipped": 0,
+  "partial": 0,
+  "processed": 3,
+  "promoted": 3,
+  "proposals_created": 0,
+  "results": [
+    {
+      "chunks_total": 1,
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2026-08-27-6b684b0f19ab.md",
+      "proposals": [],
+      "provenance_updates": [
+        "auto-gabriel-attal-retraites-57839af08199",
+        "auto-gabriel-attal-retraites-e0e32a97965c",
+        "auto-gabriel-attal-retraites-e6d298040aef"
+      ],
+      "sha256": "6e34ea819dfa1d44724bcf9948b0388b7baa4a8cc3933144f6aff0aaf071132f",
+      "status": "promoted",
+      "status_updates": [],
+      "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
+      "verified_at": "2027-01-02T07:55:18+00:00"
+    },
+    {
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2027-01-02-6157c41e6ce7.md",
+      "provenance_updates": [
+        "auto-gabriel-attal-retraites-57839af08199",
+        "auto-gabriel-attal-retraites-96c306f4d208"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "d73dbbb6aa881970368b3b850016b52b6ba2d1860a116bb0400cbba7c5992dc7",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/publics/retraites",
+      "verified_at": "2027-01-02T07:55:25+00:00"
+    },
+    {
+      "document": "corpus/2027/auto/candidates/gabriel-attal/2027-01-02-3762e1386f41.md",
+      "provenance_updates": [
+        "auto-gabriel-attal-securite-justice-da69c5c3c84d"
+      ],
+      "reason": "canonical_duplicate_evidence",
+      "sha256": "21a2bd3af83510d91f595b734d24047cac0bf57698d4e0b28bc5d1f959a8d2e2",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/mesures/livre-blanc-defense-2027",
+      "verified_at": "2027-01-02T07:55:32+00:00"
+    }
+  ],
+  "status_updates": 0
+}

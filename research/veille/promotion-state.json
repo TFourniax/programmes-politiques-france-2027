@@ -3911,9 +3911,9 @@
       "verified_at": "2026-08-13T08:51:16+00:00"
     }
   },
-  "last_error_count": 3,
-  "last_processed_count": 0,
-  "last_run_at": "2027-01-01T21:00:05+00:00",
+  "last_error_count": 0,
+  "last_processed_count": 3,
+  "last_run_at": "2027-01-02T07:55:32+00:00",
   "source_chunks": {
     "000e79baea11403029d335b1": {
       "canonical_confirmations": [
@@ -10375,6 +10375,26 @@
       "total": 1,
       "updated_at": "2026-11-26T22:33:52+00:00",
       "url": "https://bsky.app/profile/lesecologistes.fr/post/3n3a5axk5ic2o"
+    },
+    "145238e68686faa83807a268": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2027-01-02T07:55:33+00:00",
+      "document_types": [
+        "other"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "722c3f1efd73fdf5f3156746c91742dcb667e62232d8707501f0ae7b54400f75",
+      "source_title": "Un des textes de la journée parlementaire du @ecologisteetsocial.fr fait la une ! C'est celui sur le retrait-gonflement de l'argile, porté par @sandrousseau.bsky.social et @juliel",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2027-01-02T07:55:34+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n3rmz4vumk2v"
     },
     "14781613317c036e4355adb2": {
       "canonical_confirmations": [
@@ -21087,6 +21107,48 @@
       "total": 1,
       "updated_at": "2026-08-19T08:04:39+00:00",
       "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027"
+    },
+    "3762e1386f411d3b345fc75c": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Publier dès 2027 un nouveau Livre blanc",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de publier dès 2027 un nouveau Livre blanc de la défense nationale.",
+            "topic": "securite-justice"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition est deja presente dans le canonique.",
+            "related_proposal_id": "auto-gabriel-attal-securite-justice-da69c5c3c84d",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2027-01-02T07:55:32+00:00",
+      "created_at": "2027-01-02T07:55:27+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2027-01-02"
+      ],
+      "sha256": "21a2bd3af83510d91f595b734d24047cac0bf57698d4e0b28bc5d1f959a8d2e2",
+      "source_title": "Défense : un nouveau Livre blanc dès 2027 | Gabriel Attal 2027",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2027-01-02T07:55:30+00:00",
+      "url": "https://attalpresident.fr/programme/mesures/livre-blanc-defense-2027"
     },
     "38248c8315a3fb0582562e82": {
       "canonical_confirmations": [],
@@ -34180,6 +34242,26 @@
       "updated_at": "2026-09-28T23:56:59+00:00",
       "url": "https://www.youtube.com/watch?v=zEfhekhO6i0"
     },
+    "59c4d6adf28447873e7b9885": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2027-01-02T07:55:43+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "b9b6db8c02e5b7ac89a64de497aae4599d868752aa0512b1c379fbd228c4a904",
+      "source_title": "De chef d’entreprise dans le bâtiment à consultant en environnement - Le pas de côté #2",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2027-01-02T07:55:47+00:00",
+      "url": "https://www.youtube.com/watch?v=Coby48WdOug"
+    },
     "5a2fc93ae64f040f350e6b51": {
       "canonical_confirmations": [],
       "claims": [],
@@ -36447,6 +36529,66 @@
       "total": 1,
       "updated_at": "2026-11-16T23:01:27+00:00",
       "url": "https://melenchon2027.fr/programme/plan-investissement-productif/"
+    },
+    "6157c41e6ce70b74dd7fd3d3": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "supprimer l'âge légal au profit de la durée de cotisation",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de supprimer l'âge légal de départ à la retraite au profit de la durée de cotisation.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition de supprimer l'âge légal au profit de la durée de cotisation est explicitement présente dans le canonique à la même date et portée.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-57839af08199",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "Flécher la moitié de l'intéressement vers l'épargne retraite",
+            "relevance": "direct",
+            "statement": "Gabriel Attal propose de flécher la moitié de l'intéressement vers l'épargne retraite.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "La proposition de flécher la moitié de l'intéressement vers l'épargne retraite est explicitement présente dans le canonique.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-96c306f4d208",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2027-01-02T07:55:25+00:00",
+      "created_at": "2027-01-02T07:55:18+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2027-01-02"
+      ],
+      "sha256": "d73dbbb6aa881970368b3b850016b52b6ba2d1860a116bb0400cbba7c5992dc7",
+      "source_title": "Nos mesures pour les retraités | Gabriel Attal 2027",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2027-01-02T07:55:22+00:00",
+      "url": "https://attalpresident.fr/programme/publics/retraites"
     },
     "6165895d8d72fe83b1b6bb1e": {
       "canonical_confirmations": [
@@ -39793,6 +39935,112 @@
       "updated_at": "2026-09-27T17:55:22+00:00",
       "url": "https://rassemblementnational.fr/"
     },
+    "6b684b0f19ab1fd98329f96b": {
+      "canonical_confirmations": [
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "supprimer l'âge légal de départ et ne garder que la durée de cotisation",
+            "relevance": "direct",
+            "statement": "Supprimer l'âge légal de départ à la retraite pour le remplacer par la durée de cotisation.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 0,
+            "reason": "La proposition de supprimer l'âge légal est explicitement présente dans le canon.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-57839af08199",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "dans un système universel avec décote et surcote",
+            "relevance": "direct",
+            "statement": "Mettre en place un système universel de retraite avec des mécanismes de décote et de surcote.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 1,
+            "reason": "Le système universel avec décote et surcote est présent dans le canon.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-4046bcf571f9",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "confier la gestion des retraites aux partenaires sociaux",
+            "relevance": "direct",
+            "statement": "Confier la gestion des retraites aux partenaires sociaux avec une obligation d'équilibre.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 2,
+            "reason": "La gestion par les partenaires sociaux est présente dans le canon.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-e0e32a97965c",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        },
+        {
+          "claim": {
+            "actor_id": "gabriel-attal",
+            "actor_type": "candidate",
+            "certainty": "explicit",
+            "evidence_quote": "1000 € versés par l'État à chaque nouveau-né",
+            "relevance": "direct",
+            "statement": "Verser 1 000 euros par l'État à chaque nouveau-né placé pour la retraite.",
+            "topic": "retraites"
+          },
+          "verdict": {
+            "index": 3,
+            "reason": "L'aide de 1000 euros pour chaque nouveau-né est présente dans le canon.",
+            "related_proposal_id": "auto-gabriel-attal-retraites-e6d298040aef",
+            "relation": "DUPLICATE",
+            "verdict": "CONFIRMED"
+          }
+        }
+      ],
+      "claims": [],
+      "completed_at": "2027-01-02T07:55:18+00:00",
+      "created_at": "2027-01-02T07:55:06+00:00",
+      "document_types": [
+        "campaign_website_page"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "promoted",
+      "published_candidates": [
+        "2026-08-27"
+      ],
+      "sha256": "6e34ea819dfa1d44724bcf9948b0388b7baa4a8cc3933144f6aff0aaf071132f",
+      "source_title": "Retraites : durée de cotisation sans âge | Gabriel Attal 2027",
+      "statuses": [
+        {
+          "status": {
+            "candidate_id": "gabriel-attal",
+            "effective_date": "2027-01-02",
+            "evidence_quote": "Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027",
+            "explicit": true,
+            "new_status": "declared_presidential"
+          }
+        }
+      ],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2027-01-02T07:55:13+00:00",
+      "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation"
+    },
     "6b9f0e3d1e99f4f4fc113f98": {
       "canonical_confirmations": [],
       "claims": [],
@@ -40630,6 +40878,26 @@
       "total": 1,
       "updated_at": "2026-10-25T06:21:19+00:00",
       "url": "https://www.youtube.com/shorts/ClB18YdNkmc"
+    },
+    "6d28ea5fdbbd0d1b1943da91": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2027-01-02T07:55:41+00:00",
+      "document_types": [
+        "official_video_transcript"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "319523d75e7458fed59dede2d9e30359880ccaf62d9837d353187246a120d2f6",
+      "source_title": "Réunion publique à Lyon | Présidentielle 2027",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2027-01-02T07:55:42+00:00",
+      "url": "https://www.youtube.com/watch?v=dhVsb6gWPFs"
     },
     "6d4f08be25174ab4caf5c8ac": {
       "canonical_confirmations": [],
@@ -85870,6 +86138,26 @@
       "updated_at": "2026-09-20T16:58:14+00:00",
       "url": "https://www.youtube.com/shorts/GRNYZKhkh5A"
     },
+    "f663885ca65c9c6c76ff8cd6": {
+      "canonical_confirmations": [],
+      "claims": [],
+      "created_at": "2027-01-02T07:55:34+00:00",
+      "document_types": [
+        "official_press_release"
+      ],
+      "done": [
+        0
+      ],
+      "final_status": "not_confirmed",
+      "published_candidates": [],
+      "sha256": "d89213eda568e3a305efe4118988e0ca870d0f6ab6b8f59f32bf78a96faeb462",
+      "source_title": "🗣️ « Pour ceux et celles qui pleurent d’angoisse et de rage dans leurs maisons fissurées : cette loi est faite pour vous. » Notre députée @sandrousseau.bsky.social présente une p",
+      "statuses": [],
+      "text_truncated": false,
+      "total": 1,
+      "updated_at": "2027-01-02T07:55:40+00:00",
+      "url": "https://bsky.app/profile/lesecologistes.fr/post/3n3rmvmdwvk2w"
+    },
     "f66c4d08c0894d4156c7653d": {
       "canonical_confirmations": [
         {
@@ -89961,6 +90249,15 @@
       "status": "historical_skipped",
       "url": "https://parti-equinoxe.fr/programme-europeennes-2024-mesure-phare-10-legislation/"
     },
+    "20e7f6973377": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2027-01-02T07:55:32+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "21a2bd3af83510d91f595b734d24047cac0bf57698d4e0b28bc5d1f959a8d2e2",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/mesures/livre-blanc-defense-2027"
+    },
     "215441658243": {
       "chunks_done": null,
       "chunks_total": 1,
@@ -90842,6 +91139,15 @@
       "source_sha256": "6d78e52ef777a93965fc4c19c32732f197074604223b1c4239af7e092738d936",
       "status": "not_confirmed",
       "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-a-Toulouse-ce-vendredi-une-candidature-pour-la-jeunesse-revolutionnaire"
+    },
+    "386583110e10": {
+      "chunks_done": null,
+      "chunks_total": null,
+      "processed_at": "2027-01-02T07:55:25+00:00",
+      "reason": "canonical_duplicate_evidence",
+      "source_sha256": "d73dbbb6aa881970368b3b850016b52b6ba2d1860a116bb0400cbba7c5992dc7",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/publics/retraites"
     },
     "38cb9928968c": {
       "chunks_done": null,
@@ -96315,6 +96621,15 @@
       "source_sha256": "64c45da36a32d401ab74ddce449436ad1a478b2a03847264f2e5f2747d800938",
       "status": "promoted",
       "url": "https://attalpresident.fr/programme"
+    },
+    "d294cd7703f9": {
+      "chunks_done": null,
+      "chunks_total": 1,
+      "processed_at": "2027-01-02T07:55:18+00:00",
+      "reason": null,
+      "source_sha256": "6e34ea819dfa1d44724bcf9948b0388b7baa4a8cc3933144f6aff0aaf071132f",
+      "status": "promoted",
+      "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation"
     },
     "d34b6d3ae4d3": {
       "chunks_done": null,

@@ -11,7 +11,8 @@ source_document_ids: [auto-gabriel-attal-2026-06-01-36681da9ebbd, auto-gabriel-a
   auto-gabriel-attal-2026-08-27-c72959d3e62d, auto-gabriel-attal-2026-12-12-bb9e7d659417, auto-gabriel-attal-2026-12-18-15681df191c5,
   auto-gabriel-attal-2026-12-22-ac7e29121bcc, auto-gabriel-attal-2026-12-23-82436d3b2908, auto-gabriel-attal-2026-12-24-1657cbaae1c8,
   auto-gabriel-attal-2026-12-24-42a3df6add2a, auto-gabriel-attal-2026-12-24-582953a992c7, auto-gabriel-attal-2026-12-24-08aa026135b1,
-  auto-gabriel-attal-2026-12-26-9a5e7e5ebd22, auto-gabriel-attal-2026-12-30-cbf5e1e71954]
+  auto-gabriel-attal-2026-12-26-9a5e7e5ebd22, auto-gabriel-attal-2026-12-30-cbf5e1e71954, auto-gabriel-attal-2026-08-27-6b684b0f19ab,
+  auto-gabriel-attal-2027-01-02-6157c41e6ce7]
 source_url: https://attalpresident.fr/actualites/gabriel-attal-rtl-autorite-ecole-retraites-rassemblement-campagne
 source_tier: tier_1_primary_official
 first_documented_at: '2026-06-01'
@@ -33,9 +34,10 @@ evidence_sha256s: [89240073cf8b5ad476043aa3c1a429c5833d6ad111411795e3d30ab8468ad
   d7e9a85ea6782745633a4315bb922028206691d6a89e564c8c499a590701fd1a, 765252eae634339c73f8865ca02ff762eed600a9964df8bb30a3792b4ecd93a9,
   922aaf6235982db14579f29e2cb7c10c87f8c20b49cd4d563078d173efda42e9, 70379878cdd76ce6f366f96a3edcd9843736a788dcf16b20534930e23ab1cb96,
   89e8f08359858708065d85f7e4759d4054899faee3aa1922d2fb5a06e1466d13, 47b5e6d3b07795d84e949290ebd1e8fc271f6877fc09ed2eb9fa936db96676a0,
-  b36185e730a05dcf6915700b70b8e9a2b033c8c320c8e3b11baf884423d6468a, 63a4853c91b94dddf223f014af00f7c35daa1f7fece062d7e983f7020e29aee9]
-confirmation_count: 20
-last_confirmed_at: '2026-12-30'
+  b36185e730a05dcf6915700b70b8e9a2b033c8c320c8e3b11baf884423d6468a, 63a4853c91b94dddf223f014af00f7c35daa1f7fece062d7e983f7020e29aee9,
+  6e34ea819dfa1d44724bcf9948b0388b7baa4a8cc3933144f6aff0aaf071132f, d73dbbb6aa881970368b3b850016b52b6ba2d1860a116bb0400cbba7c5992dc7]
+confirmation_count: 22
+last_confirmed_at: '2027-01-02'
 ---
 
 # Il propose de supprimer l'âge légal de départ à la retraite pour ne conserver que la durée de cotisation

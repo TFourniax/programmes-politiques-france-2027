@@ -1005,6 +1005,13 @@
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
+    "386583110e10": {
+      "event_url": "https://attalpresident.fr/programme/publics/retraites",
+      "owner": "Gabriel Attal",
+      "processed_at": "2027-01-02T07:52:48+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
     "38935f1cf6d4": {
       "event_url": "https://www.revolutionpermanente.fr/2000-personnes-pour-lancer-la-candidature-d-Anasse-Kazib-et-porter-une-voix-revolutionnaire-en-2027",
       "owner": "Anasse Kazib",
@@ -3423,7 +3430,7 @@
       "error": "ValueError: HTTP 404",
       "event_url": "https://parti-equinoxe.fr/articles/2022/05/la-transition-energetique-selon-les-ex-candidats-a-la-presidentielle-2/",
       "owner": "Équinoxe",
-      "processed_at": "2027-01-01T20:57:46+00:00",
+      "processed_at": "2027-01-02T07:52:49+00:00",
       "status": "technical_error"
     },
     "cb3428b2b6d3": {
@@ -3594,6 +3601,13 @@
       "event_url": "https://www.revolutionpermanente.fr/Plus-de-400-personnes-a-Toulouse-pour-lancer-la-candidature-d-Anasse-Kazib-en-2027",
       "owner": "Anasse Kazib",
       "processed_at": "2026-12-06T21:24:28+00:00",
+      "reason": "no_deterministic_transition",
+      "status": "not_applicable"
+    },
+    "d294cd7703f9": {
+      "event_url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
+      "owner": "Gabriel Attal",
+      "processed_at": "2027-01-02T07:52:48+00:00",
       "reason": "no_deterministic_transition",
       "status": "not_applicable"
     },
@@ -4269,7 +4283,7 @@
     }
   },
   "last_error_count": 1,
-  "last_run_at": "2027-01-01T20:57:46+00:00",
+  "last_run_at": "2027-01-02T07:52:49+00:00",
   "last_updated_count": 0,
   "version": 1
 }

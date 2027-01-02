@@ -1,14 +1,14 @@
 {
   "direct_feed_health": {
     "https://lafranceinsoumise.fr/feed/": {
-      "checked_at": "2027-01-01T20:57:43+00:00",
+      "checked_at": "2027-01-02T07:52:45+00:00",
       "error": "HTTP 403",
       "owner": "La France insoumise",
       "resolved_url": "https://lafranceinsoumise.fr/feed/",
       "status": 403
     },
     "https://pcf.nationbuilder.com/actualites.rss": {
-      "checked_at": "2027-01-01T20:57:43+00:00",
+      "checked_at": "2027-01-02T07:52:45+00:00",
       "error": "HTTP 404",
       "owner": "Parti communiste français",
       "resolved_url": "https://www.pcf.fr/actualites.rss",
@@ -34,18 +34,18 @@
   "discovery_seen_urls": {},
   "feeds": {},
   "last_direct_feed_event_count": 0,
-  "last_direct_feed_run_at": "2027-01-01T20:57:43+00:00",
+  "last_direct_feed_run_at": "2027-01-02T07:52:45+00:00",
   "last_gdelt_event_count": 0,
   "last_gdelt_request_count": 5,
-  "last_gdelt_run_at": "2027-01-01T20:59:34+00:00",
-  "last_run_at": "2027-01-01T20:57:42+00:00",
+  "last_gdelt_run_at": "2027-01-02T07:54:40+00:00",
+  "last_run_at": "2027-01-02T07:52:44+00:00",
   "last_run_error_count": 6,
-  "last_run_event_count": 26,
-  "last_social_event_count": 6,
+  "last_run_event_count": 13,
+  "last_social_event_count": 0,
   "last_social_profile_count": 44,
-  "last_social_run_at": "2027-01-01T20:59:58+00:00",
+  "last_social_run_at": "2027-01-02T07:55:01+00:00",
   "last_structured_primary_event_count": 0,
-  "last_structured_primary_run_at": "2027-01-01T20:57:45+00:00",
+  "last_structured_primary_run_at": "2027-01-02T07:52:47+00:00",
   "official_seen_urls": {
     "http://lesecologistes.fr/document/189dyB7KebMNOmEqGZyo2d/ecologie-union.jpg": {
       "first_seen_at": "2026-09-18T12:17:29+00:00",
@@ -582,8 +582,8 @@
     },
     "https://attalpresident.fr/": {
       "first_seen_at": "2026-08-13T12:58:56+00:00",
-      "last_seen_at": "2027-01-01T20:55:51+00:00",
-      "lastmod": "2027-01-01T15:00:01.840Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:12:59.429Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/actualites": {
@@ -1720,8 +1720,8 @@
     },
     "https://attalpresident.fr/mon-equipe": {
       "first_seen_at": "2026-09-04T16:55:37+00:00",
-      "last_seen_at": "2026-12-19T22:18:29+00:00",
-      "lastmod": "2026-12-19T21:03:53.482Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:26:18.202Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/Alexis-martinez": {
@@ -1732,7 +1732,8 @@
     },
     "https://attalpresident.fr/mon-equipe/abdoulaye-kante": {
       "first_seen_at": "2026-12-12T10:11:08+00:00",
-      "lastmod": "2026-12-11T18:29:45.960Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:19:27.236Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/abdoulaye-kante-porte-parole": {
@@ -1743,8 +1744,8 @@
     },
     "https://attalpresident.fr/mon-equipe/agnes-bricard": {
       "first_seen_at": "2026-09-22T22:18:41+00:00",
-      "last_seen_at": "2026-12-12T10:11:08+00:00",
-      "lastmod": "2026-12-11T18:29:43.883Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:18:14.616Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/agnes-pannier-runacher": {
@@ -1766,7 +1767,8 @@
     },
     "https://attalpresident.fr/mon-equipe/annie-vidal": {
       "first_seen_at": "2026-12-12T10:11:08+00:00",
-      "lastmod": "2026-12-11T18:30:36.302Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:22:06.841Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/antoine-armand": {
@@ -1777,12 +1779,14 @@
     },
     "https://attalpresident.fr/mon-equipe/arnaud-lottet": {
       "first_seen_at": "2026-12-12T10:11:08+00:00",
-      "lastmod": "2026-12-11T18:29:42.050Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:16:15.302Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/benjamin-dirx": {
       "first_seen_at": "2026-12-12T10:11:08+00:00",
-      "lastmod": "2026-12-11T18:31:16.703Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:24:26.716Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/caroline-maistre": {
@@ -1802,7 +1806,8 @@
     },
     "https://attalpresident.fr/mon-equipe/celine-geraud": {
       "first_seen_at": "2026-12-12T10:11:08+00:00",
-      "lastmod": "2026-12-11T18:31:16.424Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:23:47.816Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/celine-geraud-porte-parole": {
@@ -1824,8 +1829,8 @@
     },
     "https://attalpresident.fr/mon-equipe/emmanuelle-hoffman": {
       "first_seen_at": "2026-09-22T22:18:41+00:00",
-      "last_seen_at": "2026-12-12T10:11:08+00:00",
-      "lastmod": "2026-12-11T18:29:43.623Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:17:10.401Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/fabienne-colboc": {
@@ -1863,8 +1868,8 @@
     },
     "https://attalpresident.fr/mon-equipe/jean-charles-orsucci-porte-parole": {
       "first_seen_at": "2026-09-04T16:55:37+00:00",
-      "last_seen_at": "2026-10-19T06:19:26+00:00",
-      "lastmod": "2026-10-19T03:53:21.270Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:13:56.421Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/jean-christophe-combe": {
@@ -1881,7 +1886,8 @@
     },
     "https://attalpresident.fr/mon-equipe/jean-francois-rousset": {
       "first_seen_at": "2026-12-12T10:11:08+00:00",
-      "lastmod": "2026-12-11T18:30:36.051Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:21:50.498Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/jean-luc-fugit": {
@@ -1918,7 +1924,8 @@
     },
     "https://attalpresident.fr/mon-equipe/karl-kpossou": {
       "first_seen_at": "2026-12-12T10:11:08+00:00",
-      "lastmod": "2026-12-11T18:31:19.298Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:26:18.202Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/louis-roquebert": {
@@ -1934,7 +1941,8 @@
     },
     "https://attalpresident.fr/mon-equipe/matthieu-annereau": {
       "first_seen_at": "2026-12-12T10:11:08+00:00",
-      "lastmod": "2026-12-11T18:31:14.316Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:22:40.628Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/maxime-cordier-directeur-de-campagne": {
@@ -1945,12 +1953,14 @@
     },
     "https://attalpresident.fr/mon-equipe/nathalie-coggia": {
       "first_seen_at": "2026-12-12T10:11:08+00:00",
-      "lastmod": "2026-12-11T18:30:34.186Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:20:03.058Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/nicole-dubre-chirat": {
       "first_seen_at": "2026-12-12T10:11:08+00:00",
-      "lastmod": "2026-12-11T18:30:35.532Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:21:33.007Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/patrick-fournie": {
@@ -1971,7 +1981,8 @@
     },
     "https://attalpresident.fr/mon-equipe/philippe-amouyel": {
       "first_seen_at": "2026-12-12T10:11:08+00:00",
-      "lastmod": "2026-12-11T18:30:35.006Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:20:18.823Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/philippe-englebert": {
@@ -2034,7 +2045,8 @@
     },
     "https://attalpresident.fr/mon-equipe/veronique-riotton": {
       "first_seen_at": "2026-12-12T10:11:08+00:00",
-      "lastmod": "2026-12-11T18:31:17.820Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:25:06.047Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/vincent-caure": {
@@ -2045,20 +2057,20 @@
     },
     "https://attalpresident.fr/mon-equipe/vincent-klingbeil": {
       "first_seen_at": "2026-09-22T22:18:41+00:00",
-      "last_seen_at": "2026-12-12T10:11:08+00:00",
-      "lastmod": "2026-12-11T18:29:44.403Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:18:52.685Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/violette-spillebout-porte-parole": {
       "first_seen_at": "2026-09-04T16:55:37+00:00",
-      "last_seen_at": "2026-10-19T06:19:26+00:00",
-      "lastmod": "2026-10-19T03:53:21.270Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:15:14.864Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/xavier-iacovelli": {
       "first_seen_at": "2026-09-22T22:18:41+00:00",
-      "last_seen_at": "2026-12-12T10:11:08+00:00",
-      "lastmod": "2026-12-11T18:29:42.577Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:16:34.925Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/mon-equipe/xavier-lepine": {
@@ -2078,8 +2090,8 @@
     },
     "https://attalpresident.fr/programme": {
       "first_seen_at": "2026-08-13T12:58:56+00:00",
-      "last_seen_at": "2027-01-01T08:33:26+00:00",
-      "lastmod": "2027-01-01T03:39:13.423Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:12:59.429Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/autre-presidence": {
@@ -2227,8 +2239,8 @@
     },
     "https://attalpresident.fr/programme/mesures/amenager-cours-college": {
       "first_seen_at": "2026-11-24T01:01:14+00:00",
-      "last_seen_at": "2026-12-24T07:32:34+00:00",
-      "lastmod": "2026-12-23T23:47:32.815Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:09:12.531Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/mesures/amende-des-le-premier-acte-maltraitance": {
@@ -2455,8 +2467,8 @@
     },
     "https://attalpresident.fr/programme/mesures/defiscaliser-pensions-alimentaires": {
       "first_seen_at": "2026-11-16T22:56:55+00:00",
-      "last_seen_at": "2026-12-24T07:32:34+00:00",
-      "lastmod": "2026-12-23T23:47:27.406Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:07:32.718Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/mesures/delai-deux-mois-porteurs-projets": {
@@ -2535,8 +2547,8 @@
     },
     "https://attalpresident.fr/programme/mesures/dome-de-fer-europeen": {
       "first_seen_at": "2026-11-16T22:56:55+00:00",
-      "last_seen_at": "2026-12-24T19:35:16+00:00",
-      "lastmod": "2026-12-24T15:35:42.826Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:12:00.339Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/mesures/donnees-de-sante-chercheurs-30-jours": {
@@ -2571,8 +2583,8 @@
     },
     "https://attalpresident.fr/programme/mesures/droit-au-brut": {
       "first_seen_at": "2026-11-06T10:25:49+00:00",
-      "last_seen_at": "2026-12-29T20:52:40+00:00",
-      "lastmod": "2026-12-26T21:44:03.050Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:12:21.471Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/mesures/droit-au-repit": {
@@ -2831,8 +2843,8 @@
     },
     "https://attalpresident.fr/programme/mesures/journee-referendaire-annuelle": {
       "first_seen_at": "2026-11-06T10:25:49+00:00",
-      "last_seen_at": "2026-12-24T07:32:34+00:00",
-      "lastmod": "2026-12-23T23:47:22.607Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:06:08.175Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/mesures/juge-statue-sous-quarante-huit-heures": {
@@ -2858,8 +2870,8 @@
     },
     "https://attalpresident.fr/programme/mesures/livre-blanc-defense-2027": {
       "first_seen_at": "2026-11-06T10:25:49+00:00",
-      "last_seen_at": "2026-12-24T07:32:34+00:00",
-      "lastmod": "2026-12-23T23:47:24.516Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:06:52.558Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/mesures/livret-garde-d-enfant": {
@@ -2881,8 +2893,8 @@
     },
     "https://attalpresident.fr/programme/mesures/maire-elu-le-plus-puissant": {
       "first_seen_at": "2026-11-06T10:25:49+00:00",
-      "last_seen_at": "2026-12-24T07:32:34+00:00",
-      "lastmod": "2026-12-23T23:47:31.510Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:08:05.410Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/mesures/matieres-premieres-diplomatie": {
@@ -2900,8 +2912,8 @@
     },
     "https://attalpresident.fr/programme/mesures/mille-euros-par-nouveau-ne": {
       "first_seen_at": "2026-11-24T01:01:14+00:00",
-      "last_seen_at": "2026-12-24T07:32:34+00:00",
-      "lastmod": "2026-12-23T23:47:34.732Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:10:58.844Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/mesures/ministere-de-l-eau": {
@@ -2974,8 +2986,8 @@
     },
     "https://attalpresident.fr/programme/mesures/parcoursup-pour-l-alternance": {
       "first_seen_at": "2026-12-11T16:32:32+00:00",
-      "last_seen_at": "2026-12-24T07:32:34+00:00",
-      "lastmod": "2026-12-23T23:47:37.996Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:11:37.792Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/mesures/parquet-national-pedocriminalite": {
@@ -3015,8 +3027,8 @@
     },
     "https://attalpresident.fr/programme/mesures/plan-france-2040": {
       "first_seen_at": "2026-11-06T10:25:49+00:00",
-      "last_seen_at": "2026-12-24T07:32:34+00:00",
-      "lastmod": "2026-12-23T23:47:21.636Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:04:55.781Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/mesures/plan-investissement-dix-ans-outre-mer": {
@@ -3103,8 +3115,8 @@
     },
     "https://attalpresident.fr/programme/mesures/puissance-de-calcul-europeenne": {
       "first_seen_at": "2026-11-06T10:25:49+00:00",
-      "last_seen_at": "2026-12-29T20:52:40+00:00",
-      "lastmod": "2026-12-29T09:02:32.811Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:12:59.429Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/mesures/quintupler-capacites-geoenergie": {
@@ -3306,8 +3318,8 @@
     },
     "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation": {
       "first_seen_at": "2026-11-24T01:01:14+00:00",
-      "last_seen_at": "2026-12-24T07:32:34+00:00",
-      "lastmod": "2026-12-23T23:47:34.101Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:10:40.456Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/mesures/reutilisation-eaux-usees": {
@@ -3542,8 +3554,8 @@
     },
     "https://attalpresident.fr/programme/publics": {
       "first_seen_at": "2026-11-06T10:25:49+00:00",
-      "last_seen_at": "2027-01-01T08:33:26+00:00",
-      "lastmod": "2027-01-01T03:37:46.167Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:12:21.471Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/publics/agriculteurs": {
@@ -3554,14 +3566,14 @@
     },
     "https://attalpresident.fr/programme/publics/artisans-commercants-entrepreneurs": {
       "first_seen_at": "2026-11-06T10:25:49+00:00",
-      "last_seen_at": "2027-01-01T08:33:26+00:00",
-      "lastmod": "2027-01-01T03:37:46.167Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:04:55.781Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/publics/cadres-et-classes-moyennes": {
       "first_seen_at": "2026-11-06T10:25:49+00:00",
-      "last_seen_at": "2026-12-31T08:03:44+00:00",
-      "lastmod": "2026-12-31T03:34:25.941Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:12:21.471Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/publics/enseignants": {
@@ -3572,8 +3584,8 @@
     },
     "https://attalpresident.fr/programme/publics/familles-monoparentales": {
       "first_seen_at": "2026-11-06T10:25:49+00:00",
-      "last_seen_at": "2027-01-01T08:33:26+00:00",
-      "lastmod": "2027-01-01T03:11:27.696Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:10:58.844Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/publics/fonctionnaires": {
@@ -3584,32 +3596,32 @@
     },
     "https://attalpresident.fr/programme/publics/habitants-des-zones-rurales": {
       "first_seen_at": "2026-11-06T10:25:49+00:00",
-      "last_seen_at": "2027-01-01T08:33:26+00:00",
-      "lastmod": "2027-01-01T03:36:29.021Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:08:05.410Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/publics/jeunes-et-etudiants": {
       "first_seen_at": "2026-11-06T10:25:49+00:00",
-      "last_seen_at": "2027-01-01T08:33:26+00:00",
-      "lastmod": "2027-01-01T03:32:38.068Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:11:37.792Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/publics/parents": {
       "first_seen_at": "2026-11-06T10:25:49+00:00",
-      "last_seen_at": "2027-01-01T08:33:26+00:00",
-      "lastmod": "2027-01-01T03:23:39.637Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:10:58.844Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/publics/retraites": {
       "first_seen_at": "2026-11-06T10:25:49+00:00",
-      "last_seen_at": "2026-12-30T08:01:44+00:00",
-      "lastmod": "2026-12-30T03:09:25.609Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:10:40.456Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/publics/salaries": {
       "first_seen_at": "2026-11-06T10:25:49+00:00",
-      "last_seen_at": "2027-01-01T08:33:26+00:00",
-      "lastmod": "2027-01-01T03:30:14.353Z",
+      "last_seen_at": "2027-01-02T07:51:05+00:00",
+      "lastmod": "2027-01-02T03:12:21.471Z",
       "owner": "Gabriel Attal"
     },
     "https://attalpresident.fr/programme/thematiques/agriculture": {
@@ -17951,8 +17963,8 @@
     },
     "https://www.unenouvelleenergie.fr/questions/candidat/": {
       "first_seen_at": "2026-08-22T02:33:33+00:00",
-      "last_seen_at": "2027-01-01T20:57:12+00:00",
-      "lastmod": "2027-01-01T20:04:34.461Z",
+      "last_seen_at": "2027-01-02T07:52:18+00:00",
+      "lastmod": "2027-01-02T07:09:08.643Z",
       "owner": "Nouvelle Énergie"
     },
     "https://www.unenouvelleenergie.fr/questions/david-lisnard-est-il-candidat-a-la-presidentielle-2027/": {
@@ -17979,20 +17991,20 @@
     },
     "https://www.unenouvelleenergie.fr/questions/ecologie/": {
       "first_seen_at": "2026-08-22T02:33:33+00:00",
-      "last_seen_at": "2027-01-01T20:57:12+00:00",
-      "lastmod": "2027-01-01T20:04:34.461Z",
+      "last_seen_at": "2027-01-02T07:52:18+00:00",
+      "lastmod": "2027-01-02T07:09:08.643Z",
       "owner": "Nouvelle Énergie"
     },
     "https://www.unenouvelleenergie.fr/questions/education/": {
       "first_seen_at": "2026-08-22T02:33:33+00:00",
-      "last_seen_at": "2027-01-01T20:57:12+00:00",
-      "lastmod": "2027-01-01T20:04:34.461Z",
+      "last_seen_at": "2027-01-02T07:52:18+00:00",
+      "lastmod": "2027-01-02T07:09:08.643Z",
       "owner": "Nouvelle Énergie"
     },
     "https://www.unenouvelleenergie.fr/questions/immigration/": {
       "first_seen_at": "2026-08-22T02:33:33+00:00",
-      "last_seen_at": "2027-01-01T20:57:12+00:00",
-      "lastmod": "2027-01-01T20:04:34.461Z",
+      "last_seen_at": "2027-01-02T07:52:18+00:00",
+      "lastmod": "2027-01-02T07:09:08.643Z",
       "owner": "Nouvelle Énergie"
     },
     "https://www.unenouvelleenergie.fr/questions/le-programme-de-david-lisnard-est-il-chiffre/": {
@@ -18382,20 +18394,20 @@
     },
     "https://www.unenouvelleenergie.fr/questions/retraites/": {
       "first_seen_at": "2026-08-22T02:33:33+00:00",
-      "last_seen_at": "2027-01-01T20:57:12+00:00",
-      "lastmod": "2027-01-01T20:04:34.461Z",
+      "last_seen_at": "2027-01-02T07:52:18+00:00",
+      "lastmod": "2027-01-02T07:09:08.643Z",
       "owner": "Nouvelle Énergie"
     },
     "https://www.unenouvelleenergie.fr/questions/sante/": {
       "first_seen_at": "2026-08-22T02:33:33+00:00",
-      "last_seen_at": "2027-01-01T20:57:12+00:00",
-      "lastmod": "2027-01-01T20:04:34.461Z",
+      "last_seen_at": "2027-01-02T07:52:18+00:00",
+      "lastmod": "2027-01-02T07:09:08.643Z",
       "owner": "Nouvelle Énergie"
     },
     "https://www.unenouvelleenergie.fr/questions/securite/": {
       "first_seen_at": "2026-08-22T02:33:33+00:00",
-      "last_seen_at": "2027-01-01T20:57:12+00:00",
-      "lastmod": "2027-01-01T20:04:34.461Z",
+      "last_seen_at": "2027-01-02T07:52:18+00:00",
+      "lastmod": "2027-01-02T07:09:08.643Z",
       "owner": "Nouvelle Énergie"
     },
     "https://www.unenouvelleenergie.fr/questions/un-maire-peut-il-devenir-president-de-la-republique/": {
@@ -18729,7 +18741,7 @@
       "entity_type": "candidate",
       "identifier": "marinetondelier.fr",
       "identifier_type": "actor",
-      "last_confirmed_at": "2027-01-01T20:59:36+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:42+00:00",
       "platform": "bluesky",
       "profile_url": "https://bsky.app/profile/marinetondelier.fr",
       "provenance": "linked_from_official_website",
@@ -18743,7 +18755,7 @@
       "entity_type": "party",
       "identifier": "generationecologie.bsky.social",
       "identifier_type": "actor",
-      "last_confirmed_at": "2027-01-01T20:59:40+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:45+00:00",
       "platform": "bluesky",
       "profile_url": "https://bsky.app/profile/generationecologie.bsky.social",
       "provenance": "linked_from_official_website",
@@ -18757,7 +18769,7 @@
       "entity_type": "party",
       "identifier": "lesecologistes.fr",
       "identifier_type": "actor",
-      "last_confirmed_at": "2027-01-01T20:59:42+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:48+00:00",
       "platform": "bluesky",
       "profile_url": "https://bsky.app/profile/lesecologistes.fr",
       "provenance": "linked_from_official_website",
@@ -18771,7 +18783,7 @@
       "entity_type": "party",
       "identifier": "did:plc:vgokjilonzbartfu2wce3qei",
       "identifier_type": "actor",
-      "last_confirmed_at": "2027-01-01T20:59:48+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:53+00:00",
       "platform": "bluesky",
       "profile_url": "https://bsky.app/profile/did:plc:vgokjilonzbartfu2wce3qei",
       "provenance": "linked_from_official_website",
@@ -18785,7 +18797,7 @@
       "entity_type": "candidate",
       "identifier": "anatolium",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:35+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:41+00:00",
       "platform": "x",
       "profile_url": "https://x.com/anatolium",
       "provenance": "linked_from_official_website",
@@ -18799,7 +18811,7 @@
       "entity_type": "candidate",
       "identifier": "marinetondelier",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:36+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:42+00:00",
       "platform": "x",
       "profile_url": "https://x.com/marinetondelier",
       "provenance": "linked_from_official_website",
@@ -18981,7 +18993,7 @@
       "entity_type": "party",
       "identifier": "dupontaignan",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:37+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:43+00:00",
       "platform": "x",
       "profile_url": "https://x.com/dupontaignan",
       "provenance": "linked_from_official_website",
@@ -19443,7 +19455,7 @@
       "entity_type": "party",
       "identifier": "Avec_Edouard",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:40+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:47+00:00",
       "platform": "x",
       "profile_url": "https://x.com/Avec_Edouard",
       "provenance": "linked_from_official_website",
@@ -19485,7 +19497,7 @@
       "entity_type": "party",
       "identifier": "eelv",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:42+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:48+00:00",
       "platform": "x",
       "profile_url": "https://x.com/eelv",
       "provenance": "linked_from_official_website",
@@ -19499,7 +19511,7 @@
       "entity_type": "party",
       "identifier": "f_philippot",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:41+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:47+00:00",
       "platform": "x",
       "profile_url": "https://x.com/f_philippot",
       "provenance": "linked_from_official_website",
@@ -19513,7 +19525,7 @@
       "entity_type": "party",
       "identifier": "agnesevren",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:41+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:47+00:00",
       "platform": "x",
       "profile_url": "https://x.com/agnesevren",
       "provenance": "linked_from_official_website",
@@ -19527,7 +19539,7 @@
       "entity_type": "party",
       "identifier": "brunoretailleau",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:41+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:47+00:00",
       "platform": "x",
       "profile_url": "https://x.com/brunoretailleau",
       "provenance": "linked_from_official_website",
@@ -19541,7 +19553,7 @@
       "entity_type": "party",
       "identifier": "lesrep_senat",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:41+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:47+00:00",
       "platform": "x",
       "profile_url": "https://x.com/lesrep_senat",
       "provenance": "linked_from_official_website",
@@ -19555,7 +19567,7 @@
       "entity_type": "party",
       "identifier": "lesrepublicains",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:41+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:47+00:00",
       "platform": "x",
       "profile_url": "https://x.com/lesrepublicains",
       "provenance": "linked_from_official_website",
@@ -19569,7 +19581,7 @@
       "entity_type": "party",
       "identifier": "LutteOuvriere",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:43+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:49+00:00",
       "platform": "x",
       "profile_url": "https://x.com/LutteOuvriere",
       "provenance": "linked_from_official_website",
@@ -19583,7 +19595,7 @@
       "entity_type": "party",
       "identifier": "nouv_energie",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:44+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:49+00:00",
       "platform": "x",
       "profile_url": "https://x.com/nouv_energie",
       "provenance": "linked_from_official_website",
@@ -19597,7 +19609,7 @@
       "entity_type": "party",
       "identifier": "partisocialiste",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:46+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:51+00:00",
       "platform": "x",
       "profile_url": "https://x.com/partisocialiste",
       "provenance": "linked_from_official_website",
@@ -19611,7 +19623,7 @@
       "entity_type": "party",
       "identifier": "Fabien_Roussel",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:45+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:50+00:00",
       "platform": "x",
       "profile_url": "https://x.com/Fabien_Roussel",
       "provenance": "linked_from_official_website",
@@ -19625,7 +19637,7 @@
       "entity_type": "party",
       "identifier": "PCF",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:45+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:50+00:00",
       "platform": "x",
       "profile_url": "https://x.com/PCF",
       "provenance": "linked_from_official_website",
@@ -19639,7 +19651,7 @@
       "entity_type": "party",
       "identifier": "placepublique_",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:48+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:53+00:00",
       "platform": "x",
       "profile_url": "https://x.com/placepublique_",
       "provenance": "linked_from_official_website",
@@ -19667,7 +19679,7 @@
       "entity_type": "party",
       "identifier": "knafo_sarah",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:49+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:53+00:00",
       "platform": "x",
       "profile_url": "https://x.com/knafo_sarah",
       "provenance": "linked_from_official_website",
@@ -19681,7 +19693,7 @@
       "entity_type": "party",
       "identifier": "Reconquete_off",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:49+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:53+00:00",
       "platform": "x",
       "profile_url": "https://x.com/Reconquete_off",
       "provenance": "linked_from_official_website",
@@ -19695,7 +19707,7 @@
       "entity_type": "party",
       "identifier": "ZemmourEric",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:49+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:53+00:00",
       "platform": "x",
       "profile_url": "https://x.com/ZemmourEric",
       "provenance": "linked_from_official_website",
@@ -19709,7 +19721,7 @@
       "entity_type": "party",
       "identifier": "renaissance",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:49+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:54+00:00",
       "platform": "x",
       "profile_url": "https://x.com/renaissance",
       "provenance": "linked_from_official_website",
@@ -19723,7 +19735,7 @@
       "entity_type": "party",
       "identifier": "RevPermanente",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:49+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:54+00:00",
       "platform": "x",
       "profile_url": "https://x.com/RevPermanente",
       "provenance": "linked_from_official_website",
@@ -19737,7 +19749,7 @@
       "entity_type": "party",
       "identifier": "f_asselineau",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:50+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:54+00:00",
       "platform": "x",
       "profile_url": "https://x.com/f_asselineau",
       "provenance": "linked_from_official_website",
@@ -19745,23 +19757,18 @@
       "source_tier": "tier_1_primary_official"
     },
     "youtube:candidate:juan-branco:@juanbrancofr": {
-      "channel_id": "UCMOrzCo7Jdp6qqEX24CXuog",
-      "channel_title": "Juan Branco",
       "discovered_at": "2026-08-13T13:05:05+00:00",
-      "display_name": "Juan Branco",
       "entity_id": "juan-branco",
       "entity_name": "Juan Branco",
       "entity_type": "candidate",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMOrzCo7Jdp6qqEX24CXuog",
       "identifier": "@JuanBrancoFR",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:51+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:41+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/@JuanBrancoFR",
       "provenance": "linked_from_official_website",
       "source_site": "https://ruches.org/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     },
     "youtube:party:debout-la-france:@ndatv": {
       "discovered_at": "2026-09-23T06:09:35+00:00",
@@ -19778,61 +19785,46 @@
       "source_tier": "tier_1_primary_official"
     },
     "youtube:party:debout-la-france:ndatv": {
-      "channel_id": "UCfA5DnCDX3Ixy5QOAMGtBlA",
-      "channel_title": "Nicolas Dupont-Aignan",
       "discovered_at": "2026-08-11T07:14:58+00:00",
-      "display_name": "Nicolas Dupont-Aignan",
       "entity_id": "debout-la-france",
       "entity_name": "Debout la France",
       "entity_type": "party",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA",
       "identifier": "ndatv",
       "identifier_type": "username",
-      "last_confirmed_at": "2027-01-01T20:59:52+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:43+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/user/ndatv",
       "provenance": "linked_from_official_website",
       "source_site": "https://www.debout-la-france.fr/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     },
     "youtube:party:equinoxe:uc5kuxcr5oqs3uarodboaqsa": {
-      "channel_id": "UC5kUxcR5oqS3UArodBOaqsA",
-      "channel_title": "Parti Équinoxe",
       "discovered_at": "2026-08-11T07:15:11+00:00",
-      "display_name": "Parti Équinoxe",
       "entity_id": "equinoxe",
       "entity_name": "Équinoxe",
       "entity_type": "party",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5kUxcR5oqS3UArodBOaqsA",
       "identifier": "UC5kUxcR5oqS3UArodBOaqsA",
       "identifier_type": "channel_id",
-      "last_confirmed_at": "2027-01-01T20:59:58+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:55+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/channel/UC5kUxcR5oqS3UArodBOaqsA",
       "provenance": "linked_from_official_website",
       "source_site": "https://parti-equinoxe.fr/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     },
     "youtube:party:horizons:@edouardphilippe": {
-      "channel_id": "UCoDttl6w1T-Stuw_pvNOvLA",
-      "channel_title": "Edouard Philippe",
       "discovered_at": "2026-09-23T12:53:17+00:00",
-      "display_name": "Edouard Philippe",
       "entity_id": "horizons",
       "entity_name": "Horizons",
       "entity_type": "party",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCoDttl6w1T-Stuw_pvNOvLA",
       "identifier": "@EdouardPhilippe",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:53+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:47+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/@EdouardPhilippe",
       "provenance": "linked_from_official_website",
       "source_site": "https://horizonsleparti.fr/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     },
     "youtube:party:horizons:@horizonsleparti": {
       "discovered_at": "2026-08-11T07:15:01+00:00",
@@ -19868,175 +19860,130 @@
       "youtube_transport": "public_atom_feed"
     },
     "youtube:party:les-ecologistes:@lesecologistesfr": {
-      "channel_id": "UCB8Q3N-nvX1YlMUL7Zl_16w",
-      "channel_title": "Les Écologistes",
       "discovered_at": "2026-08-11T07:15:03+00:00",
-      "display_name": "Les Écologistes",
       "entity_id": "les-ecologistes",
       "entity_name": "Les Écologistes",
       "entity_type": "party",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB8Q3N-nvX1YlMUL7Zl_16w",
       "identifier": "@LesEcologistesFR",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:54+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:48+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/@LesEcologistesFR",
       "provenance": "linked_from_official_website",
       "source_site": "https://www.lesecologistes.fr/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     },
     "youtube:party:les-patriotes:ucjb9thdxxl4wmeb8arpna9g": {
-      "channel_id": "UCjb9thdXXl4wmeb8ArPna9g",
-      "channel_title": "Les Patriotes",
       "discovered_at": "2026-08-11T07:15:03+00:00",
-      "display_name": "Les Patriotes",
       "entity_id": "les-patriotes",
       "entity_name": "Les Patriotes",
       "entity_type": "party",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g",
       "identifier": "UCjb9thdXXl4wmeb8ArPna9g",
       "identifier_type": "channel_id",
-      "last_confirmed_at": "2027-01-01T20:59:53+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:47+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/channel/UCjb9thdXXl4wmeb8ArPna9g",
       "provenance": "linked_from_official_website",
       "source_site": "https://les-patriotes.fr/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     },
     "youtube:party:les-patriotes:uclaa_cwoqemso9mb_m1f91g": {
-      "channel_id": "UClaa_CwoQEmSo9Mb_M1f91g",
-      "channel_title": "FLORIAN PHILIPPOT",
       "discovered_at": "2026-08-11T07:15:03+00:00",
-      "display_name": "FLORIAN PHILIPPOT",
       "entity_id": "les-patriotes",
       "entity_name": "Les Patriotes",
       "entity_type": "party",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UClaa_CwoQEmSo9Mb_M1f91g",
       "identifier": "UClaa_CwoQEmSo9Mb_M1f91g",
       "identifier_type": "channel_id",
-      "last_confirmed_at": "2027-01-01T20:59:53+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:47+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/channel/UClaa_CwoQEmSo9Mb_M1f91g",
       "provenance": "linked_from_official_website",
       "source_site": "https://les-patriotes.fr/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     },
     "youtube:party:les-patriotes:ucqan4jeur_ohafzxtc3_xoa": {
-      "channel_id": "UCQaN4jeUR_OhaFzXtc3_XOA",
-      "channel_title": "Défis Souverainistes",
       "discovered_at": "2026-10-06T19:02:13+00:00",
-      "display_name": "Défis Souverainistes",
       "entity_id": "les-patriotes",
       "entity_name": "Les Patriotes",
       "entity_type": "party",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQaN4jeUR_OhaFzXtc3_XOA",
       "identifier": "UCQaN4jeUR_OhaFzXtc3_XOA",
       "identifier_type": "channel_id",
-      "last_confirmed_at": "2027-01-01T20:59:53+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:47+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/channel/UCQaN4jeUR_OhaFzXtc3_XOA",
       "provenance": "linked_from_official_website",
       "source_site": "https://les-patriotes.fr/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     },
     "youtube:party:les-republicains:uc3ma4trfxx85ozi_xkvtpwg": {
-      "channel_id": "UC3Ma4tRFxx85oZI_XKVTPwg",
-      "channel_title": "les Républicains",
       "discovered_at": "2026-08-11T14:42:26+00:00",
-      "display_name": "les Républicains",
       "entity_id": "les-republicains",
       "entity_name": "Les Républicains",
       "entity_type": "party",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3Ma4tRFxx85oZI_XKVTPwg",
       "identifier": "UC3Ma4tRFxx85oZI_XKVTPwg",
       "identifier_type": "channel_id",
-      "last_confirmed_at": "2027-01-01T20:59:53+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:47+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/channel/UC3Ma4tRFxx85oZI_XKVTPwg",
       "provenance": "linked_from_official_website",
       "source_site": "https://republicains.fr/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     },
     "youtube:party:nouvelle-energie:@david_lisnard": {
-      "channel_id": "UC2XZY-bjIEmyLZ9MPJQytZg",
-      "channel_title": "David Lisnard",
       "discovered_at": "2026-08-11T07:15:04+00:00",
-      "display_name": "David Lisnard",
       "entity_id": "nouvelle-energie",
       "entity_name": "Nouvelle Énergie",
       "entity_type": "party",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg",
       "identifier": "@david_lisnard",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:54+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:49+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/@david_lisnard",
       "provenance": "linked_from_official_website",
       "source_site": "https://www.unenouvelleenergie.fr/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     },
     "youtube:party:parti-socialiste:partisocialiste": {
-      "channel_id": "UCREhQcvc7n7zLWPzK--CopA",
-      "channel_title": "Députés Socialistes et apparentés",
       "discovered_at": "2026-08-11T07:15:06+00:00",
-      "display_name": "Députés Socialistes et apparentés",
       "entity_id": "parti-socialiste",
       "entity_name": "Parti socialiste",
       "entity_type": "party",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCREhQcvc7n7zLWPzK--CopA",
       "identifier": "partisocialiste",
       "identifier_type": "username",
-      "last_confirmed_at": "2027-01-01T20:59:55+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:51+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/user/partisocialiste",
       "provenance": "linked_from_official_website",
       "source_site": "https://parti-socialiste.fr/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     },
     "youtube:party:pcf:cnpcf": {
-      "channel_id": "UCSwPcnzaMTuDcTgjRiJvZnw",
-      "channel_title": "PCF - Parti communiste français (PCF)",
       "discovered_at": "2026-11-14T23:07:45+00:00",
-      "display_name": "PCF - Parti communiste français (PCF)",
       "entity_id": "pcf",
       "entity_name": "Parti communiste français",
       "entity_type": "party",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSwPcnzaMTuDcTgjRiJvZnw",
       "identifier": "CNPCF",
       "identifier_type": "username",
-      "last_confirmed_at": "2027-01-01T20:59:55+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:50+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/user/CNPCF",
       "provenance": "linked_from_official_website",
       "source_site": "https://www.pcf.fr/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     },
     "youtube:party:place-publique:@mouvementplacepublique": {
-      "channel_id": "UCmsItLlgl5NK0OQfvTkqsig",
-      "channel_title": "Aurore Lalucq",
       "discovered_at": "2026-08-11T07:15:07+00:00",
-      "display_name": "Aurore Lalucq",
       "entity_id": "place-publique",
       "entity_name": "Place publique",
       "entity_type": "party",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmsItLlgl5NK0OQfvTkqsig",
       "identifier": "@mouvementplacepublique",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:56+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:53+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/@mouvementplacepublique",
       "provenance": "linked_from_official_website",
       "source_site": "https://www.place-publique.eu/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     },
     "youtube:party:rassemblement-national:fnofficiel": {
       "channel_id": "UCeWMp4Frgyv275gSnWNYoZQ",
@@ -20058,99 +20005,74 @@
       "youtube_transport": "public_atom_feed"
     },
     "youtube:party:reconquete:@ericzemmouroff": {
-      "channel_id": "UCjtwBBNjlyd-wPmEFvgbK4w",
-      "channel_title": "Union nationale",
       "discovered_at": "2026-10-12T21:51:30+00:00",
-      "display_name": "Union nationale",
       "entity_id": "reconquete",
       "entity_name": "Reconquête",
       "entity_type": "party",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjtwBBNjlyd-wPmEFvgbK4w",
       "identifier": "@EricZemmourOff",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:56+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:53+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/@EricZemmourOff",
       "provenance": "linked_from_official_website",
       "source_site": "https://www.parti-reconquete.fr/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     },
     "youtube:party:reconquete:@sarahknafo-videos": {
-      "channel_id": "UC8ba7bn2fuU_lsVweb4YM4Q",
-      "channel_title": "Sarah Knafo",
       "discovered_at": "2026-10-12T21:51:30+00:00",
-      "display_name": "Sarah Knafo",
       "entity_id": "reconquete",
       "entity_name": "Reconquête",
       "entity_type": "party",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8ba7bn2fuU_lsVweb4YM4Q",
       "identifier": "@SarahKnafo-Videos",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:57+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:53+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/@SarahKnafo-Videos",
       "provenance": "linked_from_official_website",
       "source_site": "https://www.parti-reconquete.fr/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     },
     "youtube:party:renaissance:@parti-renaissance": {
-      "channel_id": "UCOcDPuYTuxoRBtfmTBXtqBA",
-      "channel_title": "Gabriel Attal",
       "discovered_at": "2026-08-11T07:15:08+00:00",
-      "display_name": "Gabriel Attal",
       "entity_id": "renaissance",
       "entity_name": "Renaissance",
       "entity_type": "party",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA",
       "identifier": "@parti-renaissance",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:57+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:54+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/@parti-renaissance",
       "provenance": "linked_from_official_website",
       "source_site": "https://parti-renaissance.fr/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     },
     "youtube:party:revolution-permanente:ucwllr_fo9dpdj9uhq4a7pja": {
-      "channel_id": "UCwLLr_Fo9dpdJ9UHq4A7PjA",
-      "channel_title": "Révolution Permanente",
       "discovered_at": "2026-08-11T07:15:08+00:00",
-      "display_name": "Révolution Permanente",
       "entity_id": "revolution-permanente",
       "entity_name": "Révolution Permanente",
       "entity_type": "party",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwLLr_Fo9dpdJ9UHq4A7PjA",
       "identifier": "UCwLLr_Fo9dpdJ9UHq4A7PjA",
       "identifier_type": "channel_id",
-      "last_confirmed_at": "2027-01-01T20:59:57+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:54+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/channel/UCwLLr_Fo9dpdJ9UHq4A7PjA",
       "provenance": "linked_from_official_website",
       "source_site": "https://www.revolutionpermanente.fr/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     },
     "youtube:party:upr:@f_asselineau": {
-      "channel_id": "UCJEJTYYZkYjLnGCgRDqnIGA",
-      "channel_title": "François Asselineau",
       "discovered_at": "2026-08-11T07:15:09+00:00",
-      "display_name": "François Asselineau",
       "entity_id": "upr",
       "entity_name": "Union populaire républicaine",
       "entity_type": "party",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJEJTYYZkYjLnGCgRDqnIGA",
       "identifier": "@f_asselineau",
       "identifier_type": "handle",
-      "last_confirmed_at": "2027-01-01T20:59:58+00:00",
+      "last_confirmed_at": "2027-01-02T07:54:54+00:00",
       "platform": "youtube",
       "profile_url": "https://www.youtube.com/@f_asselineau",
       "provenance": "linked_from_official_website",
       "source_site": "https://upr.fr/",
-      "source_tier": "tier_1_primary_official",
-      "youtube_transport": "public_atom_feed"
+      "source_tier": "tier_1_primary_official"
     }
   },
   "social_seen_items": {
@@ -21993,93 +21915,99 @@
       },
       "at://did:plc:gixn227k63od3d4cyrwp67w5/app.bsky.feed.post/3n4slwqsrhc2c": {
         "first_seen_at": "2026-12-16T21:55:07+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2026-12-16T18:30:50.521Z",
         "url": "https://bsky.app/profile/marinetondelier.fr/post/3n4slwqsrhc2c"
       },
       "at://did:plc:gixn227k63od3d4cyrwp67w5/app.bsky.feed.post/3n4u3h5tirc2p": {
         "first_seen_at": "2026-12-17T18:36:15+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2026-12-17T08:41:06.913Z",
         "url": "https://bsky.app/profile/marinetondelier.fr/post/3n4u3h5tirc2p"
       },
       "at://did:plc:gixn227k63od3d4cyrwp67w5/app.bsky.feed.post/3n4xqyltrqc2c": {
         "first_seen_at": "2026-12-19T22:22:38+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2026-12-18T19:44:39.814Z",
         "url": "https://bsky.app/profile/marinetondelier.fr/post/3n4xqyltrqc2c"
       },
       "at://did:plc:gixn227k63od3d4cyrwp67w5/app.bsky.feed.post/3n54lkt4zwc2a": {
         "first_seen_at": "2026-12-22T20:03:36+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2026-12-20T17:50:47.685Z",
         "url": "https://bsky.app/profile/marinetondelier.fr/post/3n54lkt4zwc2a"
       },
       "at://did:plc:gixn227k63od3d4cyrwp67w5/app.bsky.feed.post/3n5dtywuuoc2e": {
         "first_seen_at": "2026-12-23T19:44:13+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2026-12-23T15:10:29.472Z",
         "url": "https://bsky.app/profile/marinetondelier.fr/post/3n5dtywuuoc2e"
       },
       "at://did:plc:gixn227k63od3d4cyrwp67w5/app.bsky.feed.post/3n5dyybwobc2o": {
         "first_seen_at": "2026-12-23T19:44:13+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2026-12-23T16:39:36.222Z",
         "url": "https://bsky.app/profile/marinetondelier.fr/post/3n5dyybwobc2o"
       },
       "at://did:plc:gixn227k63od3d4cyrwp67w5/app.bsky.feed.post/3n5eabitkxk26": {
         "first_seen_at": "2026-12-23T19:44:13+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2026-12-23T18:50:01.644Z",
         "url": "https://bsky.app/profile/marinetondelier.fr/post/3n5eabitkxk26"
       },
       "at://did:plc:gixn227k63od3d4cyrwp67w5/app.bsky.feed.post/3n5gfvgk2w22y": {
         "first_seen_at": "2026-12-24T19:39:31+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2026-12-24T15:35:58.506Z",
         "url": "https://bsky.app/profile/marinetondelier.fr/post/3n5gfvgk2w22y"
       },
       "at://did:plc:gixn227k63od3d4cyrwp67w5/app.bsky.feed.post/3n5gnelk5ps2s": {
         "first_seen_at": "2026-12-24T19:39:31+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2026-12-24T17:49:43.261Z",
         "url": "https://bsky.app/profile/marinetondelier.fr/post/3n5gnelk5ps2s"
       },
       "at://did:plc:gixn227k63od3d4cyrwp67w5/app.bsky.feed.post/3n5nn7a62wc2e": {
         "first_seen_at": "2026-12-29T20:57:25+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2026-12-27T12:35:21.725Z",
         "url": "https://bsky.app/profile/marinetondelier.fr/post/3n5nn7a62wc2e"
       },
       "at://did:plc:gixn227k63od3d4cyrwp67w5/app.bsky.feed.post/3n5oi7q5eyc24": {
         "first_seen_at": "2026-12-29T20:57:25+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2026-12-27T20:38:49.514Z",
         "url": "https://bsky.app/profile/marinetondelier.fr/post/3n5oi7q5eyc24"
       },
       "at://did:plc:gixn227k63od3d4cyrwp67w5/app.bsky.feed.post/3n5q52grgtc2a": {
         "first_seen_at": "2026-12-29T20:57:25+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2026-12-28T12:24:20.230Z",
         "url": "https://bsky.app/profile/marinetondelier.fr/post/3n5q52grgtc2a"
       },
       "at://did:plc:gixn227k63od3d4cyrwp67w5/app.bsky.feed.post/3n5qov3x26s2l": {
         "first_seen_at": "2026-12-29T20:57:25+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2026-12-28T17:43:28.460Z",
         "url": "https://bsky.app/profile/marinetondelier.fr/post/3n5qov3x26s2l"
       },
       "at://did:plc:gixn227k63od3d4cyrwp67w5/app.bsky.feed.post/3n5tjecnpok2z": {
         "first_seen_at": "2026-12-29T20:57:25+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2026-12-29T20:42:35.574Z",
         "url": "https://bsky.app/profile/marinetondelier.fr/post/3n5tjecnpok2z"
       },
       "at://did:plc:gixn227k63od3d4cyrwp67w5/app.bsky.feed.post/3n62dkbasws2r": {
         "first_seen_at": "2027-01-01T20:59:52+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2027-01-01T13:47:11.147Z",
         "url": "https://bsky.app/profile/marinetondelier.fr/post/3n62dkbasws2r"
+      },
+      "at://did:plc:gixn227k63od3d4cyrwp67w5/app.bsky.feed.post/3n63nv2tvx225": {
+        "first_seen_at": "2027-01-02T07:54:56+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
+        "published_at": "2027-01-02T02:24:50.687Z",
+        "url": "https://bsky.app/profile/marinetondelier.fr/post/3n63nv2tvx225"
       }
     },
     "bluesky:party:generation-ecologie:generationecologie.bsky.social": {
@@ -22103,85 +22031,85 @@
       },
       "at://did:plc:n4sy7zwkasxrteadohpssei5/app.bsky.feed.post/3lyzdfq4vkc2c": {
         "first_seen_at": "2026-08-11T07:15:12+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2025-09-17T07:39:49.012Z",
         "url": "https://bsky.app/profile/generationecologie.bsky.social/post/3lyzdfq4vkc2c"
       },
       "at://did:plc:n4sy7zwkasxrteadohpssei5/app.bsky.feed.post/3lz4p27trjs2m": {
         "first_seen_at": "2026-08-11T07:15:12+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2025-09-18T15:46:06.955Z",
         "url": "https://bsky.app/profile/generationecologie.bsky.social/post/3lz4p27trjs2m"
       },
       "at://did:plc:n4sy7zwkasxrteadohpssei5/app.bsky.feed.post/3lzikvwib622h": {
         "first_seen_at": "2026-08-11T07:15:12+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2025-09-23T09:04:04.813Z",
         "url": "https://bsky.app/profile/generationecologie.bsky.social/post/3lzikvwib622h"
       },
       "at://did:plc:n4sy7zwkasxrteadohpssei5/app.bsky.feed.post/3lzj5t6mgyc22": {
         "first_seen_at": "2026-08-11T07:15:12+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2025-09-23T14:42:33.770Z",
         "url": "https://bsky.app/profile/generationecologie.bsky.social/post/3lzj5t6mgyc22"
       },
       "at://did:plc:n4sy7zwkasxrteadohpssei5/app.bsky.feed.post/3lzo2z4hjx22l": {
         "first_seen_at": "2026-08-11T07:15:12+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2025-09-25T13:35:30.304Z",
         "url": "https://bsky.app/profile/generationecologie.bsky.social/post/3lzo2z4hjx22l"
       },
       "at://did:plc:n4sy7zwkasxrteadohpssei5/app.bsky.feed.post/3m24ri4htx22a": {
         "first_seen_at": "2026-08-11T07:15:12+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2025-10-01T09:54:52.292Z",
         "url": "https://bsky.app/profile/generationecologie.bsky.social/post/3m24ri4htx22a"
       },
       "at://did:plc:n4sy7zwkasxrteadohpssei5/app.bsky.feed.post/3m25dojsqo22c": {
         "first_seen_at": "2026-08-11T07:15:12+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2025-10-01T15:20:34.960Z",
         "url": "https://bsky.app/profile/generationecologie.bsky.social/post/3m25dojsqo22c"
       },
       "at://did:plc:n4sy7zwkasxrteadohpssei5/app.bsky.feed.post/3m27cbumewc2o": {
         "first_seen_at": "2026-08-11T07:15:12+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2025-10-02T10:00:55.811Z",
         "url": "https://bsky.app/profile/generationecologie.bsky.social/post/3m27cbumewc2o"
       },
       "at://did:plc:n4sy7zwkasxrteadohpssei5/app.bsky.feed.post/3m3677swdec2w": {
         "first_seen_at": "2026-08-11T07:15:12+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2025-10-14T16:58:37.597Z",
         "url": "https://bsky.app/profile/generationecologie.bsky.social/post/3m3677swdec2w"
       },
       "at://did:plc:n4sy7zwkasxrteadohpssei5/app.bsky.feed.post/3m5gbsgqu4s22": {
         "first_seen_at": "2026-08-11T07:15:12+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2025-11-12T08:56:31.015Z",
         "url": "https://bsky.app/profile/generationecologie.bsky.social/post/3m5gbsgqu4s22"
       },
       "at://did:plc:n4sy7zwkasxrteadohpssei5/app.bsky.feed.post/3m6htyaxwlc2w": {
         "first_seen_at": "2026-08-11T07:15:12+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2025-11-25T17:19:45.001Z",
         "url": "https://bsky.app/profile/generationecologie.bsky.social/post/3m6htyaxwlc2w"
       },
       "at://did:plc:n4sy7zwkasxrteadohpssei5/app.bsky.feed.post/3m73ph6inqk2f": {
         "first_seen_at": "2026-08-11T07:15:12+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2025-12-03T14:51:51.776Z",
         "url": "https://bsky.app/profile/generationecologie.bsky.social/post/3m73ph6inqk2f"
       },
       "at://did:plc:n4sy7zwkasxrteadohpssei5/app.bsky.feed.post/3ma4puy3cbc27": {
         "first_seen_at": "2026-08-11T07:15:12+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2025-12-16T17:57:26.176Z",
         "url": "https://bsky.app/profile/generationecologie.bsky.social/post/3ma4puy3cbc27"
       },
       "at://did:plc:n4sy7zwkasxrteadohpssei5/app.bsky.feed.post/3n5xy3ohljs2m": {
         "first_seen_at": "2026-12-31T20:40:54+00:00",
-        "last_seen_at": "2027-01-01T20:59:52+00:00",
+        "last_seen_at": "2027-01-02T07:54:56+00:00",
         "published_at": "2026-12-31T15:16:51.051Z",
         "url": "https://bsky.app/profile/generationecologie.bsky.social/post/3n5xy3ohljs2m"
       }
@@ -23095,121 +23023,121 @@
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n4anfw3uvk2o": {
         "first_seen_at": "2026-12-10T04:21:58+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-09T15:09:17.829Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4anfw3uvk2o"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n4az3xfv322m": {
         "first_seen_at": "2026-12-10T04:21:58+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-09T18:38:28.554Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4az3xfv322m"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n4b5mmveuk2i": {
         "first_seen_at": "2026-12-10T04:21:58+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-09T19:59:22.926Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4b5mmveuk2i"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n4cm2snx622a": {
         "first_seen_at": "2026-12-11T00:26:50+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-10T09:50:30.859Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4cm2snx622a"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n4cnsreevk2f": {
         "first_seen_at": "2026-12-11T00:26:50+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-10T10:21:48.550Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4cnsreevk2f"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n4k2vf3c7c2g": {
         "first_seen_at": "2026-12-13T23:01:54+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-13T09:04:33.141Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4k2vf3c7c2g"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n4rnqxxk322q": {
         "first_seen_at": "2026-12-16T21:55:09+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-16T09:30:44.436Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4rnqxxk322q"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n4ru3mezwc2j": {
         "first_seen_at": "2026-12-16T21:55:09+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-16T11:24:03.838Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4ru3mezwc2j"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n4rurxwzbk2q": {
         "first_seen_at": "2026-12-16T21:55:09+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-16T11:36:34.165Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4rurxwzbk2q"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n4sedqqys22o": {
         "first_seen_at": "2026-12-16T21:55:09+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-16T16:14:56.735Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4sedqqys22o"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n4selurdrc2r": {
         "first_seen_at": "2026-12-16T21:55:09+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-16T16:19:29.374Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4selurdrc2r"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n4u37rig7k2p": {
         "first_seen_at": "2026-12-17T18:36:17+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-17T08:36:59.079Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4u37rig7k2p"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n4urzriay22d": {
         "first_seen_at": "2026-12-17T18:36:17+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-17T15:25:13.814Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4urzriay22d"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n4uyh3ddgs2n": {
         "first_seen_at": "2026-12-17T18:36:17+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-17T17:20:02.786Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4uyh3ddgs2n"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n4v2zaylsk27": {
         "first_seen_at": "2026-12-17T18:36:17+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-17T18:06:00.193Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4v2zaylsk27"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n4wpm7wzjs2s": {
         "first_seen_at": "2026-12-18T14:06:20+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-18T09:47:11.203Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n4wpm7wzjs2s"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n5bj7zvq2s2n": {
         "first_seen_at": "2026-12-22T20:03:41+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-22T16:52:16.889Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n5bj7zvq2s2n"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n5vq3rjojk2h": {
         "first_seen_at": "2026-12-30T20:24:32+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-30T17:48:24.846Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n5vq3rjojk2h"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n5xezqsnfs2g": {
         "first_seen_at": "2026-12-31T20:40:56+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-31T09:35:45.306Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n5xezqsnfs2g"
       },
       "at://did:plc:sdlol7kfpl4on4g6dooigtcb/app.bsky.feed.post/3n5xwmynaq22a": {
         "first_seen_at": "2026-12-31T20:40:56+00:00",
-        "last_seen_at": "2027-01-01T20:59:53+00:00",
+        "last_seen_at": "2027-01-02T07:54:57+00:00",
         "published_at": "2026-12-31T14:50:44.664Z",
         "url": "https://bsky.app/profile/lesecologistes.fr/post/3n5xwmynaq22a"
       }
@@ -40604,7 +40532,7 @@
   },
   "sources": {
     "https://anasse2027.fr/": {
-      "checked_at": "2027-01-01T20:54:44+00:00",
+      "checked_at": "2027-01-02T07:50:11+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": null,
       "excerpt": "Anasse Kazib 2027 — Candidat à la présidentielle avec Révolution Permanente Aller au contenu Candidature Candidature Meeting Actualités Programme Agenda Nous soutenir Participer Parrainer Faire un don Contact Canal WhatsApp (nouvel onglet) Instagram (nouvel onglet) X (Twitter) (nouvel onglet) Faire un don Menu Ceux qui font tourner le pays doivent décider Suivre Anasse Instagram (nouvel onglet) TikTok (nouvel onglet) X (Twitter) (nouvel onglet) YouTube de Révolution Permanente (nouvel onglet) Rejoignez la campagne Pour soutenir la candidature et nous aider à récolter les 500 parrainages, rejoignez la campagne ! Et participez aux comités ! Chargement de la carte… Comités de campagne National ",
@@ -40612,11 +40540,11 @@
       "last_modified": null,
       "owner": "Anasse Kazib",
       "resolved_url": "https://anasse2027.fr/",
-      "sha256": "5724fdcb77a507b9bdb94e04d96a514e37eda7b2cada9babf523bd6e0c3e8f56",
+      "sha256": "beeea4d48bfa12ed9fb0fb009de698ffccbfcaa260b5d97aa9594f0187c2bb07",
       "status": 200
     },
     "https://attalpresident.fr/": {
-      "checked_at": "2027-01-01T20:54:59+00:00",
+      "checked_at": "2027-01-02T07:50:23+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": null,
       "excerpt": "Gabriel Attal 2027 · Site officiel · Prenons un temps d'avance Aller au contenu principal Accueil Programme Gabriel Attal Équipe Actualités Rechercher sur le site Me connecter Nous rejoindre Me connecter Accueil Programme Gabriel Attal Équipe Actualités Gabriel Attal, candidat à l’élection présidentielle 2027 Prenons un temps d’avance Posez votre question sur le programme Posez votre question Rejoindre la campagne Soutiens la candidature en quelques secondes, depuis le web ou l’app campagne. On vous tient au courant des prochains rendez-vous, près de chez vous. Consulter mon programme Refuser le déclin, débloquer la société. Les engagements concrets qui structurent la campagne, et les dettes",
@@ -40628,7 +40556,7 @@
       "status": 200
     },
     "https://bc2027.fr/": {
-      "checked_at": "2027-01-01T20:54:46+00:00",
+      "checked_at": "2027-01-02T07:50:13+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": null,
       "excerpt": "Bernard Cazeneuve, La France, ensemble. Présidentielle 2027 Bernard Cazeneuve Bernard Cazeneuve Accueil Mon parcours Ma démarche Actualités Contact Lire ma lettre aux Françaises et aux Français Rejoindre le mouvement Découvrir la démarche Lire ma lettre aux Françaises et aux Français Rejoindre le mouvement Découvrir la démarche Lettre aux Françaises et aux Français Tenir la promesse de la France Ma lettre dit le projet que je soumets aux Françaises et aux Français et qui m’engage. Lire ma lettre et y répondre Mon parcours Un engagement au service des Françaises et des Français. Je suis le fils d'enseignants. J'ai grandi avec cette idée simple que la République n'est pas un mot abstrait : ell",
@@ -40640,7 +40568,7 @@
       "status": 200
     },
     "https://bc2027.fr/ma-demarche": {
-      "checked_at": "2027-01-01T20:54:46+00:00",
+      "checked_at": "2027-01-02T07:50:13+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": null,
       "excerpt": "Ma démarche - Bernard Cazeneuve Bernard Cazeneuve Bernard Cazeneuve Accueil Mon parcours Ma démarche Actualités Contact Ma démarche La France traverse une période d’épreuves. Les fractures sociales, territoriales et démocratiques se sont creusées. Beaucoup de nos concitoyens doutent de la capacité de la République à tenir ses promesses : l’égalité, la fraternité, la liberté. La France possède pourtant des atouts immenses : la richesse de son histoire et de sa culture, des salariés et des entrepreneurs inventifs, une géographie et une position exceptionnelles. Ma démarche s’adresse à toutes celles et tous ceux qui font vivre la République au quotidien. Elle s’adresse aussi à toutes les França",
@@ -40652,7 +40580,7 @@
       "status": 200
     },
     "https://debout.fr/": {
-      "checked_at": "2027-01-01T20:54:49+00:00",
+      "checked_at": "2027-01-02T07:50:15+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Debout! Aller au contenu ACCUEIL NOTRE MOUVEMENT NOTRE MANIFESTE NOTRE PROGRAMME Faire un don Rejoignez-nous Debout lance son anti-campagne Le RN va vous berner ! Rejoignez la campagne Ils ont l’argent, on a les gens ! Faire un don Devenir militant Le programme Plus un rond pour Macron ! JE SIGNE LA pétition Nos réseaux sociaux X (Twitter) Telegram WhatsAPP TikTok Instagram Youtube Facebook Rejoindre Jeunes Debout ! X (Twitter) TikTok Instagram Rejoignez-nous En savoir plus En quelques lignes, en quelques mots, des explications sur notre mouvement national présidé par François Ruffin Debout! c’est quoi ? Retrouvez le document cadre de Debout!, sa ligne politique, idéologique, sa raison d’êtr",
@@ -40664,7 +40592,7 @@
       "status": 200
     },
     "https://doc.parti.re/Conventions-thematiques_Nouvelle-donne.pdf": {
-      "checked_at": "2027-01-01T20:55:33+00:00",
+      "checked_at": "2027-01-02T07:50:50+00:00",
       "content_type": "application/pdf",
       "etag": "\"254ec694a0afb977e666d329db191ee9\"",
       "excerpt": "",
@@ -40676,7 +40604,7 @@
       "status": 200
     },
     "https://doc.parti.re/conventions/Restitution-Regalien-Une-Republique-ferme-une-France-apaisee.pdf": {
-      "checked_at": "2027-01-01T20:55:34+00:00",
+      "checked_at": "2027-01-02T07:50:50+00:00",
       "content_type": "application/pdf",
       "etag": "\"69eee20d84cd32683464e9228e165f68\"",
       "excerpt": "",
@@ -40688,7 +40616,7 @@
       "status": 200
     },
     "https://generationecologie.fr/": {
-      "checked_at": "2027-01-01T20:55:01+00:00",
+      "checked_at": "2027-01-02T07:50:25+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Génération Écologie - Le parti de la décroissance pour vivre autrement Aller au contenu Le parti qui veut gouverner pour vivre autrement À propos Notre raison d’être Qui sommes-nous ? Nos valeurs Notre projet Notre organisation L’équipe Le réseau des élues et élus Les groupes locaux Les commissions thématiques S’informer Nos positions Nos actualités Nos communiqués Nos résolutions politiques Nos ressources Nos podcasts Nos publications Nous suivre S'abonner à la newsletter Nos prochains évènements Agir avec nous Échanger Nous contacter S’engager Adhérer Faire un don Militer Matériel de campagne Action locale Newsletter Delphine Batho, candidate de l’écologie à l’élection présidentielle de 20",
@@ -40700,7 +40628,7 @@
       "status": 200
     },
     "https://horizonsleparti.fr/": {
-      "checked_at": "2027-01-01T20:55:07+00:00",
+      "checked_at": "2027-01-02T07:50:27+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Horizons Le parti - Édouard Philippe Le parti Les instances nationales Iéna Commission nationale d’investiture Les parlementaires L’Assemblée des maires Secrétaires nationaux Le pôle Idées Dans les territoires Les référents régionaux Les délégués départementaux Les comités et délégués municipaux Publications Le Manifeste Les Revues Les Notes Autres publications Actualités À la une L’agenda Les grands événements (ré)Adhérer Donner Boutique Rejoignez Horizons et Édouard Philippe ! Prénom * Nom * E-mail * RGPD * J'accepte la politique de confidentialité * Adhérer NOUS SUIVRE “Pour construire ensemble une France plus forte, plus libre, plus juste et plus durable” “Pour construire ensemble une Fr",
@@ -40712,7 +40640,7 @@
       "status": 200
     },
     "https://horizonsleparti.fr/evenement/grand-meeting-dedouard-philippe-a-ladidas-arena/": {
-      "checked_at": "2027-01-01T20:55:44+00:00",
+      "checked_at": "2027-01-02T07:51:00+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Grand meeting d'Édouard Philippe à l'Adidas Arena - Horizons Le parti Le parti Les instances nationales Iéna Commission nationale d’investiture Les parlementaires L’Assemblée des maires Secrétaires nationaux Le pôle Idées Dans les territoires Les référents régionaux Les délégués départementaux Les comités et délégués municipaux Publications Le Manifeste Les Revues Les Notes Autres publications Actualités À la une L’agenda Les grands événements (ré)Adhérer Donner Boutique Adidas Arena – Paris 5 juillet 2026 Dimanche 5 juillet, Édouard Philippe a officiellement lancé sa campagne à l’Adidas Arena ! Plus de 5 200 sympathisants et militants se sont réunis pour le grand meeting d’Édouard Philippe,",
@@ -40724,7 +40652,7 @@
       "status": 200
     },
     "https://horizonsleparti.fr/le-pole-idees/": {
-      "checked_at": "2027-01-01T20:55:08+00:00",
+      "checked_at": "2027-01-02T07:50:28+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Le pôle Idées - Horizons Le parti Le parti Les instances nationales Iéna Commission nationale d’investiture Les parlementaires L’Assemblée des maires Secrétaires nationaux Le pôle Idées Dans les territoires Les référents régionaux Les délégués départementaux Les comités et délégués municipaux Publications Le Manifeste Les Revues Les Notes Autres publications Actualités À la une L’agenda Les grands événements (ré)Adhérer Donner Boutique Le pôle Idées Le pôle Idées a pour mission, sous l’impulsion d’Édouard Philippe, de formuler des propositions ambitieuses et pragmatiques pour répondre aux défis du pays. Le pôle Idées s’organise autour d’une trentaine de groupes de travail réunissant plus de ",
@@ -40736,7 +40664,7 @@
       "status": 200
     },
     "https://lafrancehumaniste.fr/articles/le-moment-francais-sorbonne.html": {
-      "checked_at": "2027-01-01T20:54:52+00:00",
+      "checked_at": "2027-01-02T07:50:18+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Le moment français — Dominique de Villepin Projet France 2027 Chroniques Agir ! Élus, Parrainez ! Adhérer Faire un don Projet France 2027 Chroniques Agir ! Élus, Parrainez ! contact@lafrancehumaniste.fr Adhérer Faire un don Chroniques Le moment français Dominique de Villepin Discours lors de la Conférence à La Sorbonne le 27 mars 2026 par Dominique de Villepin Article Toutes les chroniques Aujourd'hui, je suis venu vous parler de la France, parce que personne n'en parle plus vraiment. Pas de la nouvelle France, je n’y crois pas. Pas de la France de souche, elle n’existe pas. Non, la France tout court, celle qui nous unit, celle que nous aimons, universelle et humaniste, celle que nous voulon",
@@ -40748,7 +40676,7 @@
       "status": 200
     },
     "https://lafranceinsoumise.fr/": {
-      "checked_at": "2027-01-01T20:55:12+00:00",
+      "checked_at": "2027-01-02T07:50:32+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "La France insoumise - Accueil - La France insoumise Aller au contenu Tous les sites Actus Toute l’actu Actualités du mouvement Actualités parlementaires Communiqués de presse L’Agenda national Agir Créer ou rejoindre un groupe d’action Créer ou rejoindre un événement Les Caravanes populaires Commander du matériel Faire un don Les fiches pratiques pour agir Rejoindre un groupe thématique Les ateliers des lois Le mouvement La France insoumise, comment ça marche ? Charte graphique de la France insoumise Les principes de la France insoumise Charte des groupes d’action de la France insoumise Achat et animation des QG insoumis Nos parlementaires Réseaux sociaux et médias de la France insoumise Nou",
@@ -40761,7 +40689,7 @@
       "status": 403
     },
     "https://lafranceinsoumise.fr/2026/06/22/parrainages-elus-pour-election-presidentielle-2027/": {
-      "checked_at": "2027-01-01T20:55:08+00:00",
+      "checked_at": "2027-01-02T07:50:28+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Parrainages d'élu·es pour l'élection présidentielle 2027 - La France insoumise Aller au contenu Tous les sites Actus Toute l'actu Actualités du mouvement Actualités parlementaires Communiqués de presse L'Agenda national Agir Créer ou rejoindre un groupe d’action Créer ou rejoindre un événement Les Caravanes populaires Commander du matériel Faire un don Les fiches pratiques pour agir Rejoindre un groupe thématique Les ateliers des lois Le mouvement La France insoumise, comment ça marche ? Charte graphique de la France insoumise Les principes de la France insoumise Charte des groupes d’action de la France insoumise Achat et animation des QG insoumis Nos parlementaires Réseaux sociaux et médias",
@@ -40774,9 +40702,9 @@
       "status": 403
     },
     "https://les-patriotes.fr/": {
-      "checked_at": "2027-01-01T20:55:13+00:00",
+      "checked_at": "2027-01-02T07:50:32+00:00",
       "content_type": "text/html; charset=UTF-8",
-      "etag": "\"21151-1798832256;gz\"",
+      "etag": "\"21681-1798841601;gz\"",
       "excerpt": "Les Patriotes - Rejoignez le combat pour la France Mouvement S’impliquer Les référents Patriotes Les Jeunes Patriotes L’Académie des Patriotes Équipe nationale Comité Exécutif Les statuts Charte des Patriotes Photos des derniers événements Tracts et affiches Prochains événements Projet pour la France Pétitions Boutique Adhérer Ré-Adhérer Donner Soutien financier au mouvement Élections 2027 : aidez-nous ! Présidentielle, législatives : 2027 exige des moyens colossaux, et ni l'État ni les banques ne nous aident. J'apporte mon soutien Voir toutes les vidéos de la chaîne Dernière vidéo de la chaine des Patriotes : Voir toutes les vidéos de la chaîne Dernière vidéo du pôle d’expertise : Voir tout",
       "kind": "party_official",
       "last_modified": null,
@@ -40786,7 +40714,7 @@
       "status": 200
     },
     "https://les-patriotes.fr/projetpourlafrance/": {
-      "checked_at": "2027-01-01T20:55:13+00:00",
+      "checked_at": "2027-01-02T07:50:32+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": "\"21180-1798832535;gz\"",
       "excerpt": "Projet pour la France - Les Patriotes Mouvement S’impliquer Les référents Patriotes Les Jeunes Patriotes L’Académie des Patriotes Équipe nationale Comité Exécutif Les statuts Charte des Patriotes Photos des derniers événements Tracts et affiches Prochains événements Projet pour la France Pétitions Boutique Adhérer Ré-Adhérer Donner Home / Projet pour la France Projet pour la France Projet pour la France 2026 v2 Télécharger Élections 2027 Ce projet, aidez-nous à le porter en 2027 ! Je soutiens ce projet pour 2027 Réduction d'impôt de 66 % : un soutien de 100 € ne vous coûte que 34 €. Pôle d'expertise Mouvement Projet pour la France L’Équipe Nationale La Charte S'engager Adhérer Faire un don S",
@@ -40798,7 +40726,7 @@
       "status": 200
     },
     "https://lesecologistes.fr/": {
-      "checked_at": "2027-01-01T20:55:16+00:00",
+      "checked_at": "2027-01-02T07:50:34+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Les Écologistes Le mouvement Social, citoyen, politique Nos élu·es Régions et GL Commissions et groupes de travail Pôle régulation Programme Projet 2027 L'accord avec LFI Carnets de doctrine Livrets thématiques Dossiers d'actu Actus Action Plus Adhérer Donner Le mouvement Social, citoyen, politique Nos élu·es Régions et GL Commissions et groupes de travail Pôle régulation Programme Projet 2027 L'accord avec LFI Carnets de doctrine Livrets thématiques Dossiers d'actu Actus Action Adhérer Donner Se connecter Nous sommes Les Écologistes Passer à l'action Je m'abonne J'accepte de recevoir une présentation du projet et la newsletter des Écologistes Campagne en cours Pour l'écologie, pour l'union ",
@@ -40810,7 +40738,7 @@
       "status": 200
     },
     "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf": {
-      "checked_at": "2027-01-01T20:55:18+00:00",
+      "checked_at": "2027-01-02T07:50:36+00:00",
       "content_type": "application/pdf",
       "etag": null,
       "excerpt": "",
@@ -40835,7 +40763,7 @@
       "status": 404
     },
     "https://marinetondelier.fr/": {
-      "checked_at": "2027-01-01T20:55:20+00:00",
+      "checked_at": "2027-01-02T07:50:38+00:00",
       "content_type": "text/html;charset=utf-8",
       "etag": "W/\"c715acbc80952f218265d2e81fd34e8a\"",
       "excerpt": "Pour l'écologie, pour l'union 0 Passer au contenu Pour l'écologie Notre campagne Journal de campagne Dossiers d'actu Conseil scientifique Podcast BLOG Nos propositions L'accord de coalition Nos 557 mesures Nos livrets thématiques Nos carnets de doctrine Contact Dons Ouvrir le menu Fermer le menu Pour l'écologie Notre campagne Journal de campagne Dossiers d'actu Conseil scientifique Podcast BLOG Nos propositions L'accord de coalition Nos 557 mesures Nos livrets thématiques Nos carnets de doctrine Contact Dons Ouvrir le menu Fermer le menu Dossier : Notre campagne Retour Journal de campagne Dossiers d'actu Conseil scientifique Podcast BLOG Dossier : Nos propositions Retour L'accord de coalitio",
@@ -40847,9 +40775,9 @@
       "status": 200
     },
     "https://marinetondelier.fr/blog/instinct-primaire": {
-      "checked_at": "2027-01-01T20:55:20+00:00",
+      "checked_at": "2027-01-02T07:50:38+00:00",
       "content_type": "text/html;charset=utf-8",
-      "etag": "W/\"2d3e6c6a32014ea279b08348e881b4c2\"",
+      "etag": "W/\"2d3e6c6a32014ea279b08348e881b4c2--gzip\"",
       "excerpt": "Instinct primaire — Pour l'écologie 0 Passer au contenu Pour l'écologie Notre campagne Journal de campagne Dossiers d'actu Conseil scientifique Podcast BLOG Nos propositions L'accord de coalition Nos 557 mesures Nos livrets thématiques Nos carnets de doctrine Contact Dons Ouvrir le menu Fermer le menu Pour l'écologie Notre campagne Journal de campagne Dossiers d'actu Conseil scientifique Podcast BLOG Nos propositions L'accord de coalition Nos 557 mesures Nos livrets thématiques Nos carnets de doctrine Contact Dons Ouvrir le menu Fermer le menu Dossier : Notre campagne Retour Journal de campagne Dossiers d'actu Conseil scientifique Podcast BLOG Dossier : Nos propositions Retour L'accord de co",
       "kind": "candidate_official_evidence",
       "last_modified": null,
@@ -40859,7 +40787,7 @@
       "status": 200
     },
     "https://marinetondelier.fr/journal-de-campagne": {
-      "checked_at": "2027-01-01T20:55:20+00:00",
+      "checked_at": "2027-01-02T07:50:38+00:00",
       "content_type": "text/html;charset=utf-8",
       "etag": "W/\"6f5e598c04185a7a2ea9ae2a344f540c\"",
       "excerpt": "Journal de campagne des Présidentielles 2027 — Pour l'écologie 0 Passer au contenu Pour l'écologie Notre campagne Journal de campagne Dossiers d'actu Conseil scientifique Podcast BLOG Nos propositions L'accord de coalition Nos 557 mesures Nos livrets thématiques Nos carnets de doctrine Contact Dons Ouvrir le menu Fermer le menu Pour l'écologie Notre campagne Journal de campagne Dossiers d'actu Conseil scientifique Podcast BLOG Nos propositions L'accord de coalition Nos 557 mesures Nos livrets thématiques Nos carnets de doctrine Contact Dons Ouvrir le menu Fermer le menu Dossier : Notre campagne Retour Journal de campagne Dossiers d'actu Conseil scientifique Podcast BLOG Dossier : Nos proposi",
@@ -40871,9 +40799,9 @@
       "status": 200
     },
     "https://marinetondelier.fr/manifeste": {
-      "checked_at": "2027-01-01T20:55:20+00:00",
+      "checked_at": "2027-01-02T07:50:38+00:00",
       "content_type": "text/html;charset=utf-8",
-      "etag": "W/\"109440a5cb74f89ea4f2342635fbc039\"",
+      "etag": "W/\"109440a5cb74f89ea4f2342635fbc039--gzip\"",
       "excerpt": "Ce que nous vous devons, le manifeste de Marine Tondelier pour une primaire — Pour l'écologie 0 Passer au contenu Pour l'écologie Notre campagne Journal de campagne Dossiers d'actu Conseil scientifique Podcast BLOG Nos propositions L'accord de coalition Nos 557 mesures Nos livrets thématiques Nos carnets de doctrine Contact Dons Ouvrir le menu Fermer le menu Pour l'écologie Notre campagne Journal de campagne Dossiers d'actu Conseil scientifique Podcast BLOG Nos propositions L'accord de coalition Nos 557 mesures Nos livrets thématiques Nos carnets de doctrine Contact Dons Ouvrir le menu Fermer le menu Dossier : Notre campagne Retour Journal de campagne Dossiers d'actu Conseil scientifique Pod",
       "kind": "registry_source",
       "last_modified": null,
@@ -40883,7 +40811,7 @@
       "status": 200
     },
     "https://melenchon2027.fr/programme2025/livre/": {
-      "checked_at": "2027-01-01T20:55:12+00:00",
+      "checked_at": "2027-01-02T07:50:32+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "L’Avenir en commun – Table des matières - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle Aller au contenu Accueil Programme Découvrir le programme L’Avenir en commun Les plans thématiques Les plans d’investissement productif Les accords de coalition Agenda de campagne Actualités Rechercher dans le site Faire un don Je soutiens Accueil Programme Découvrir le programme L’Avenir en commun Les plans thématiques Les plans d’investissement productif Les accords de coalition Agenda de campagne Actualités Rechercher dans le site Faire un don Je soutiens Accueil Programme Fermer Programme Ouvrir Programme Découvrir L'Avenir en commun Les plans thématiques Les plans d'investissem",
@@ -40896,7 +40824,7 @@
       "status": 403
     },
     "https://nouspresident.fr/": {
-      "checked_at": "2027-01-01T20:54:55+00:00",
+      "checked_at": "2027-01-02T07:50:21+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "François Ruffin 2027 Nous Président ! Nous Président ! Faire un don Rejoignez-nous Rejoignez-nous Faire un don Le PROGRAMMe Les cAHIERS DE CAMPAGNE 01 Pour les travailleurs essentiels Nous construirons un « statut des travailleurs essentiels » pour les femmes de ménage, AVS, caristes, agriculteurs et tous les autres qui ont tenu le pays debout pendant le Covid : avec salaires, carrières, horaires et une retraite avancée. 02 Pour séparer l’argent de l’état A cause de la corruption, de la confusion entre l’Argent et l’État, nos fleurons industriels sont bradés, soldés. À cause des pantouflages et rétro-pantouflages, les intérêts privés l’emportent sur l’intérêt national, l’intérêt général. Les",
@@ -40908,7 +40836,7 @@
       "status": 200
     },
     "https://nouspresident.fr/pour-le-travail/": {
-      "checked_at": "2027-01-01T20:54:55+00:00",
+      "checked_at": "2027-01-02T07:50:21+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "François Ruffin 2027 Nous Président ! Nous Président ! Faire un don Rejoignez-nous Rejoignez-nous Faire un don Le PROGRAMMe Les cAHIERS DE CAMPAGNE 01 Pour les travailleurs essentiels Nous construirons un « statut des travailleurs essentiels » pour les femmes de ménage, AVS, caristes, agriculteurs et tous les autres qui ont tenu le pays debout pendant le Covid : avec salaires, carrières, horaires et une retraite avancée. 02 Pour séparer l’argent de l’état A cause de la corruption, de la confusion entre l’Argent et l’État, nos fleurons industriels sont bradés, soldés. À cause des pantouflages et rétro-pantouflages, les intérêts privés l’emportent sur l’intérêt national, l’intérêt général. Les",
@@ -40920,7 +40848,7 @@
       "status": 200
     },
     "https://nouspresident.fr/separation-argent-etat/": {
-      "checked_at": "2027-01-01T20:54:56+00:00",
+      "checked_at": "2027-01-02T07:50:22+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Pour une séparation de l’argent et de l’État - Ruffin 2027 Nous Président ! Nous Président ! Faire un don Rejoignez-nous Rejoignez-nous Faire un don Pour une séparation de l’argent et de l’État L’édito de François Ruffin « Crime contre la Nation. » L’expression figure dans le jugement rendu, en première instance, contre Nicolas Sarkozy. C’est qu’il a envoyé ses lieutenants, Hortefeux et Guéant, discuter avec Abdallah Senoussi, beau-frère de Mohamed Kadhafi, lui-même condamné pour terrorisme, par contumace, pour avoir commandité l’attentat contre le DC10 d’UTA, et tué 170 personnes, dont 54 Français. Invitées à témoigner à la barre, les familles des victimes n’ont pas seulement parlé de leur ",
@@ -40932,7 +40860,7 @@
       "status": 200
     },
     "https://nouspresident.fr/temps-loisirs/": {
-      "checked_at": "2027-01-01T20:54:57+00:00",
+      "checked_at": "2027-01-02T07:50:22+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Pour renouer avec le temps des loisirs - Ruffin 2027 Nous Président ! Nous Président ! Faire un don Rejoignez-nous Rejoignez-nous Faire un don Pour renouer avec le temps des loisirs Édito de François Ruffin Gloire aux associations ! C’est par là que le pays tient encore debout : non par le haut, par l’Élysée ou l’Assemblée. Mais par le bas, par les travailleurs, par des entrepreneurs, par les élus locaux, et pour beaucoup, par les assos. Si dans (presque) tous les quartiers de toutes les villes, si dans (presque) tous les villages de tous les cantons, il y a du sport pour les enfants et pour les plus grands, de la musique, de la solidarité, des fêtes, des braderies, des concerts, etc., c’est",
@@ -40944,7 +40872,7 @@
       "status": 200
     },
     "https://npa-revolutionnaires.org/": {
-      "checked_at": "2027-01-01T20:55:21+00:00",
+      "checked_at": "2027-01-02T07:50:39+00:00",
       "content_type": "text/html",
       "etag": null,
       "excerpt": "NPA RÃ©volutionnaires â ActualitÃ©s et luttes Aller au contenu NPA â RÃ©volutionnaires Nos vies valent plus que leurs profits RÃ©volutionnaires le journal Vie militante PrÃ©sidentielle 2027 NPA Jeunes rÃ©volutionnaires Faire un don Nous contacter Faire un don Politique International Dossiers PremiÃ¨res lignes BrÃ¨ves Culture et Histoire Ãditos Le journal VidÃ©os Dans les mÃ©dias Agenda Ãditos En 2027, faudra que Ã§a pÃ¨teÂ ! VoilÃ donc Macron et Lecornu remerciÃ©s chaleureusement par lâextrÃªme droite, la droite et Glucksmannâ¦ parce quâils ont enfin annoncÃ© que les dates de lâÃ©lection prÃ©sidentielle allaient Ãªtre avancÃ©es pour Ã©viter que le deuxiÃ¨me tour ne se dÃ©roule l",
@@ -40956,7 +40884,7 @@
       "status": 200
     },
     "https://npa-revolutionnaires.org/communique-presidentielle-2027-selma-labib-une-candidature-ouvriere-et-revolutionnaire-soutenue-par-gael-quirante/": {
-      "checked_at": "2027-01-01T20:55:35+00:00",
+      "checked_at": "2027-01-02T07:50:51+00:00",
       "content_type": "text/html",
       "etag": null,
       "excerpt": "CommuniquÃ© â PrÃ©sidentielle 2027Â : Selma Labib, une candidature ouvriÃ¨re et rÃ©volutionnaire, soutenue par GaÃ«l Quirante â NPA RÃ©volutionnaires Aller au contenu NPA â RÃ©volutionnaires Nos vies valent plus que leurs profits RÃ©volutionnaires le journal Vie militante PrÃ©sidentielle 2027 NPA Jeunes rÃ©volutionnaires Faire un don Nous contacter Faire un don Politique International Dossiers PremiÃ¨res lignes BrÃ¨ves Culture et Histoire Ãditos Le journal VidÃ©os Dans les mÃ©dias Agenda Accueil âº Politique âº CommuniquÃ©s de presse âº CommuniquÃ© â PrÃ©sidentielle 2027Â : Selma Labib, une candidature ouvriÃ¨re et rÃ©volutionnaire, soutenue par GaÃ«l Quirante Politique Communiqu",
@@ -40968,7 +40896,7 @@
       "status": 200
     },
     "https://parti-equinoxe.fr/": {
-      "checked_at": "2027-01-01T20:55:49+00:00",
+      "checked_at": "2027-01-02T07:51:04+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": "\"14-1798737590;gz\"",
       "excerpt": "Accueil - Parti Équinoxe Aller au contenu Le parti Notre histoire Notre méthode Nos actualités Nous rencontrer Nos groupes locaux Nos événements Présidentielle 2027 Notre programme Notre candidat Vous êtes maire ? Faire un don Faire un don Adhérer Adhérer Le parti Notre histoire Notre méthode Nos actualités Nous rencontrer Nos groupes locaux Nos événements Présidentielle 2027 Notre programme Notre candidat Vous êtes maire ? Nous rejoindre Faire un don Se connecter Équinoxe, un parti pour le monde qui vient Tout va toujours plus vite. Politique, économie, environnement, social… Nous sommes entrés dans l’ère de la démesure . Les mots sont vidés de leur sens, les gouvernements se succèdent, les",
@@ -40980,7 +40908,7 @@
       "status": 200
     },
     "https://parti-equinoxe.fr/le-projet/": {
-      "checked_at": "2027-01-01T20:55:49+00:00",
+      "checked_at": "2027-01-02T07:51:04+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": "\"6-1798737441;gz\"",
       "excerpt": "Parti Équinoxe - Programme 2027 Aller au contenu Le parti Notre histoire Notre méthode Nos actualités Nous rencontrer Nos groupes locaux Nos événements Présidentielle 2027 Notre programme Notre candidat Vous êtes maire ? Faire un don Faire un don Adhérer Adhérer Le parti Notre histoire Notre méthode Nos actualités Nous rencontrer Nos groupes locaux Nos événements Présidentielle 2027 Notre programme Notre candidat Vous êtes maire ? Nous rejoindre Faire un don Se connecter Notre programme Renouer avec notre avenir. Équinoxe défend une transformation profonde, patiente, ancrée dans le réel : une France qui ne court plus après la démesure et qui retrouve le sens de ce qui dure, en mesurant sa ré",
@@ -40992,7 +40920,7 @@
       "status": 200
     },
     "https://parti-equinoxe.fr/qui-est-antoine-mikolajczak/": {
-      "checked_at": "2027-01-01T20:54:45+00:00",
+      "checked_at": "2027-01-02T07:50:12+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": "\"31-1798738227;gz\"",
       "excerpt": "Qui est Antoine Mikolajczak ? - Parti Équinoxe Aller au contenu Le parti Notre histoire Notre méthode Nos actualités Nous rencontrer Nos groupes locaux Nos événements Présidentielle 2027 Notre programme Notre candidat Vous êtes maire ? Faire un don Faire un don Adhérer Adhérer Le parti Notre histoire Notre méthode Nos actualités Nous rencontrer Nos groupes locaux Nos événements Présidentielle 2027 Notre programme Notre candidat Vous êtes maire ? Nous rejoindre Faire un don Se connecter Qui est Antoine Mikolajczak ? Antoine Mikolajczak Candidat à l’élection présidentielle Ingénieur · 28 ans Antoine Mikolajczak est le candidat à l’élection présidentielle de 2027 pour Équinoxe, suite à l’électi",
@@ -41004,31 +40932,31 @@
       "status": 200
     },
     "https://parti-renaissance.fr/": {
-      "checked_at": "2027-01-01T20:55:34+00:00",
+      "checked_at": "2027-01-02T07:50:50+00:00",
       "content_type": "text/html",
       "etag": null,
       "excerpt": "Renaissance â Parti politique franÃ§ais | ProgrÃ¨s, Europe, RÃ©publique Le parti Nos dÃ©partements Nos Ã©vÃ©nements Mon espace J'adhÃ¨re BÃ¢tissons ensemble une Nouvelle RÃ©publique Thank you! Your submission has been received! Oops! Une erreur est survenue. DÃ©jÃ adhÃ©rent ? Mon espace Tout doit changer NOUVELLE RÃPUBLIQUE Participez Ã la grande consultation et contribuez â¨Ã bÃ¢tir une Nouvelle RÃ©publique ! Je participe CONVENTIONSÂ ThÃ©matiques Pour une nouvelle donne Ã©conomique et climatique DÃ©couvrez toutes propositions pour un nouveau modÃ¨le Ã©conomique, social et Ã©cologique pour la France ð±ð«ð· Voir nos propositions CONVENTIONSÂ ThÃ©matiques Une RÃ©publique ferme, une ",
       "kind": "party_official",
-      "last_modified": "Fri, 01 Jan 2027 00:25:15 GMT",
+      "last_modified": "Sat, 02 Jan 2027 00:20:50 GMT",
       "owner": "Renaissance",
       "resolved_url": "https://parti-renaissance.fr/",
       "sha256": "0bda94aaeb60fe200b624318078b6134153364e3dbf60ba86dc227ca65ca35c3",
       "status": 200
     },
     "https://parti-socialiste.fr/": {
-      "checked_at": "2027-01-01T20:55:26+00:00",
+      "checked_at": "2027-01-02T07:50:43+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Parti Socialiste Aller au contenu Le Parti Socialiste Fermer Le Parti Socialiste Ouvrir Le Parti Socialiste Le Parti Socialiste Le Premier Secrétaire Figure clé du rassemblement de la gauche en France, Olivier Faure a mené une carrière de conseiller politique et de député avant de devenir premier secrétaire du Parti socialiste en 2018 Les instances Comprendre les instances de démocratie interne Nos fédérations Les fédérations socialistes, actrices du militantisme quotidien Nos élu·e·s Le Parti socialiste bénéficie du maillage territorial le plus fin des partis politiques de gauche Nos porte-parole Découvrez celles et ceux qui s’engagent au quotidien pour faire entendre nos valeurs Nos parten",
       "kind": "registry_source",
-      "last_modified": "Fri, 01 Jan 2027 18:07:45 GMT",
+      "last_modified": "Sat, 02 Jan 2027 07:07:04 GMT",
       "owner": "Parti socialiste",
       "resolved_url": "https://parti-socialiste.fr/",
       "sha256": "d335f41f9180974ea2d7f6e3a143a182f1ecd099a3e28c589b9da3425985578c",
       "status": 200
     },
     "https://place-publique.eu/": {
-      "checked_at": "2027-01-01T20:55:31+00:00",
+      "checked_at": "2027-01-02T07:50:47+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Place publique Le parti Le projet Nos actualités Glucks 2027 Agir Adhérer Faire un don Événements nationaux Trouver sa Place publique locale Événements locaux Mobilisation numérique Nous contacter Adhérer Faire un don Le parti Le projet Nos actualités Glucks 2027 Agir Adhérer Faire un don Événements nationaux Trouver sa Place publique locale Événements locaux Mobilisation numérique Nous contacter Adhérer Faire un don Soutenez la campagne Je fais un don J'adhère Rejoins-nous À la une Rendez-vous dimanche 31 janvier au Zénith de Toulouse ! 🔥 Rendez-vous dimanche 31 janvier au Zénith de Toulouse pour le Grand Meeting populaire de Raphaël Glucksmann ! Rejoignez-nous pour ce grand moment d'échang",
@@ -41040,7 +40968,7 @@
       "status": 200
     },
     "https://place-publique.eu/pages/69jA2SKIG5udlNX7wI3dmc/le-projet": {
-      "checked_at": "2027-01-01T20:55:31+00:00",
+      "checked_at": "2027-01-02T07:50:48+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Le projet | Place publique Le parti Le projet Nos actualités Glucks 2027 Agir Adhérer Faire un don Événements nationaux Trouver sa Place publique locale Événements locaux Mobilisation numérique Nous contacter Adhérer Faire un don Le parti Le projet Nos actualités Glucks 2027 Agir Adhérer Faire un don Événements nationaux Trouver sa Place publique locale Événements locaux Mobilisation numérique Nous contacter Adhérer Faire un don Soutenez la campagne Je fais un don Aller sur glucks2027.fr Le projet Une prise de conscience collective « Il est des moments dans l’histoire qui définissent le destin des peuples et des nations. Nous en vivons un, et les choix que nous ferons dans les mois et les an",
@@ -41052,7 +40980,7 @@
       "status": 200
     },
     "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i": {
-      "checked_at": "2027-01-01T20:55:32+00:00",
+      "checked_at": "2027-01-02T07:50:49+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "L'Acte I | Place publique Le parti Le projet Nos actualités Glucks 2027 Agir Adhérer Faire un don Événements nationaux Trouver sa Place publique locale Événements locaux Mobilisation numérique Nous contacter Adhérer Faire un don Le parti Le projet Nos actualités Glucks 2027 Agir Adhérer Faire un don Événements nationaux Trouver sa Place publique locale Événements locaux Mobilisation numérique Nous contacter Adhérer Faire un don Soutenez la campagne Je fais un don Aller sur glucks2027.fr L'Acte I Description La politique prise au sérieux suppose d’abord de proposer une vision claire aux citoyens. Voici donc le premier acte : notre vision pour la France. Faisons la vivre et grandir ensemble ! ",
@@ -41064,7 +40992,7 @@
       "status": 200
     },
     "https://programme.lafranceinsoumise.fr/": {
-      "checked_at": "2027-01-01T20:55:13+00:00",
+      "checked_at": "2027-01-02T07:50:32+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "L’Avenir en commun – Table des matières - Mélenchon 2027 : Soutenez ma candidature à l’élection présidentielle Aller au contenu Accueil Programme Découvrir le programme L’Avenir en commun Les plans thématiques Les plans d’investissement productif Les accords de coalition Agenda de campagne Actualités Rechercher dans le site Faire un don Je soutiens Accueil Programme Découvrir le programme L’Avenir en commun Les plans thématiques Les plans d’investissement productif Les accords de coalition Agenda de campagne Actualités Rechercher dans le site Faire un don Je soutiens Accueil Programme Fermer Programme Ouvrir Programme Découvrir L'Avenir en commun Les plans thématiques Les plans d'investissem",
@@ -41077,7 +41005,7 @@
       "status": 403
     },
     "https://projet-socialiste.fr/": {
-      "checked_at": "2027-01-01T20:55:27+00:00",
+      "checked_at": "2027-01-02T07:50:44+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Le Projet Socialiste Aller au contenu Le Projet Socialiste Accueil Le projet en bref Le projet À propos La construction du projet L’actualité du projet Commandez votre exemplaire Découvrez aussi : Notre Parti Notre Think Tank Rechercher Rechercher Rechercher Menu Le projet en bref Consulter le projet Le projet en bref Consulter le projet Le Projet Socialiste Face aux grands défis du 21e siècle, notre responsabilité est immense. Notre ambition l’est aussi. Bienvenue sur le site du projet du Parti socialiste. Cette ambition, nous l’avons traduite en six grands engagements. Retournez chaque carte pour en découvrir les mesures principales : Vivre libres Mieux vivre au travail et de son travail C",
@@ -41089,7 +41017,7 @@
       "status": 200
     },
     "https://rassemblementnational.fr/": {
-      "checked_at": "2027-01-01T20:55:32+00:00",
+      "checked_at": "2027-01-02T07:50:49+00:00",
       "content_type": "text/html",
       "etag": null,
       "excerpt": "You are being redirected...",
@@ -41101,7 +41029,7 @@
       "status": 307
     },
     "https://republicains.fr/": {
-      "checked_at": "2027-01-01T20:55:14+00:00",
+      "checked_at": "2027-01-02T07:50:33+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Les Républicains Skip to the content Qui sommes-nous ? Votre Fédération Nos propositions Actualités Je donne J'adhère Qui sommes-nous ? Votre Fédération Nos propositions Actualités Je donne J'adhère Je donne J'adhère Qui sommes-nous ? Votre Fédération Nos propositions Actualités Les républicains Rassembler et bâtir la France de demain Je souhaite m'engager VIDEOS à LA UNE 19.12.2026 Passage TV Vidéos à la une Plus jamais de sursis ! 17.12.2026 Passage TV Vidéos à la une Il ne peut pas y avoir de liberté quand il n’y a pas d’ordre public, quand il n’y a pas d’autorité. 16.12.2026 Passage TV Vidéos à la une Le travail ne paye plus. 09.12.2026 Passage TV Vidéos à la une Bruno Retailleau face à ",
@@ -41113,7 +41041,7 @@
       "status": 200
     },
     "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/": {
-      "checked_at": "2027-01-01T20:54:48+00:00",
+      "checked_at": "2027-01-02T07:50:14+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Je suis candidat à l'élection présidentielle. - Les Républicains Skip to the content Qui sommes-nous ? Votre Fédération Nos propositions Actualités Je donne J'adhère Qui sommes-nous ? Votre Fédération Nos propositions Actualités Je donne J'adhère Je donne J'adhère Qui sommes-nous ? Votre Fédération Nos propositions Actualités 12.02.2026 By Bruno Retailleau Vidéos à la une Je suis candidat à l’élection présidentielle. Mes chers compatriotes, J’ai pris la décision d’être candidat à l’élection présidentielle, car je refuse de laisser notre pays dans l’état où il se trouve aujourd’hui : une France qui s’enfonce, une France qui s’efface, dans un monde de plus en plus menaçant. Qui d’entre nous pe",
@@ -41121,11 +41049,11 @@
       "last_modified": null,
       "owner": "Bruno Retailleau",
       "resolved_url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/",
-      "sha256": "af5f602d875d48a49d7b464652ef4c840dee6eb23ce56f8fb8367cae94503d26",
+      "sha256": "aa6631b4962b9942339888c43a000c554c00a0b6d09c108772768bcb7e091d51",
       "status": 200
     },
     "https://republicains.fr/nos-propositions/": {
-      "checked_at": "2027-01-01T20:55:14+00:00",
+      "checked_at": "2027-01-02T07:50:33+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Nos propositions - Les Républicains Skip to the content Qui sommes-nous ? Votre Fédération Nos propositions Actualités Je donne J'adhère Qui sommes-nous ? Votre Fédération Nos propositions Actualités Je donne J'adhère Je donne J'adhère Qui sommes-nous ? Votre Fédération Nos propositions Actualités Les idées qui nous rassemblent Nos propositions Compétitivité et pouvoir d'achat Le pouvoir d’achat et la compétitivité sont au cœur des préoccupations des Français. Pour répondre à ces enjeux majeurs, nous portons une vision fondée sur le travail, la responsabilité et la création de richesse. Nos propositions visent à protéger les ménages, renforcer nos entreprises et préparer l’avenir économique ",
@@ -41137,9 +41065,9 @@
       "status": 200
     },
     "https://ruches.org/": {
-      "checked_at": "2027-01-01T20:55:09+00:00",
+      "checked_at": "2027-01-02T07:50:29+00:00",
       "content_type": "text/html; charset=utf-8",
-      "etag": "\"10yjcp15ey96p8c\"",
+      "etag": "\"13x2bmq0ptl6p10\"",
       "excerpt": "Les Ruches — Mouvement citoyen pour Juan Branco en 2027 Le Mouvement Branco 2027 Ressources Contact L’application Soutenir Connexion Le Mouvement Un mouvement citoyen organisé en cellules locales. Sans parti, sans chef, financé à 100 % par le peuple. Découvrir Présentation Qui nous sommes Les équipes Votre Ruche Carte des ruches Agenda Événements & réunions Branco 2027 La candidature et le projet pour la présidentielle 2027 — construire une alternative citoyenne. Le projet Faire un don Juan Branco Le candidat Foire aux questions Juan Branco : vos questions Les jeux Quiz, cartes de La Voie La Voie Programme politique Parrainages 2027 Soutiens & élus Ressources Comprendre, se former et s’outil",
       "kind": "registry_source",
       "last_modified": null,
@@ -41149,7 +41077,7 @@
       "status": 200
     },
     "https://ruches.org/le-projet": {
-      "checked_at": "2027-01-01T20:55:09+00:00",
+      "checked_at": "2027-01-02T07:50:29+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": "\"vr9vaf5e24f9d9\"",
       "excerpt": "La Voie — Programme de Juan Branco pour 2027 Le Mouvement Branco 2027 Ressources Contact L’application Soutenir Connexion Le Mouvement Un mouvement citoyen organisé en cellules locales. Sans parti, sans chef, financé à 100 % par le peuple. Découvrir Présentation Qui nous sommes Les équipes Votre Ruche Carte des ruches Agenda Événements & réunions Branco 2027 La candidature et le projet pour la présidentielle 2027 — construire une alternative citoyenne. Le projet Faire un don Juan Branco Le candidat Foire aux questions Juan Branco : vos questions Les jeux Quiz, cartes de La Voie La Voie Programme politique Parrainages 2027 Soutiens & élus Ressources Comprendre, se former et s’outiller pour le",
@@ -41161,7 +41089,7 @@
       "status": 200
     },
     "https://segolene-ordrejuste.fr/": {
-      "checked_at": "2027-01-01T20:55:41+00:00",
+      "checked_at": "2027-01-02T07:50:57+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": null,
       "excerpt": "Ségolène Royal | L’Ordre Juste – Site officiel LA LETTRE DE SÉGOLÈNE SUIVRE L’ACTUALITÉ Je rejoins Ségolène Royal — L’Ordre Juste, la France Tranquille PRIORITÉS Les priorités de Ségolène Royal Cinq engagements concrets portés par Ségolène Royal pour protéger, rassembler et préparer l'avenir. Retrouvez-les développés dans la lettre de Ségolène Royal . 1 Un ordre juste Redonner du pouvoir d'achat, relancer l'activité économique sans détruire les protections sociales, lutter contre la vie chère et garantir un ordre juste pour l'éducation, la santé et la sécurité quotidienne. 2 L'urgence climatique Appliquer avec énergie les décisions de la COP21 pour accélérer la transition écologique, protége",
@@ -41173,7 +41101,7 @@
       "status": 200
     },
     "https://solutiondemocratique.fr/": {
-      "checked_at": "2027-01-01T20:55:37+00:00",
+      "checked_at": "2027-01-02T07:50:53+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Solution Démocratique, parti politique pour la démocratie directe Aller au contenu Accueil Programme Qui sommes-nous ? Adhérez Faites un don 🛒 Rechercher : Rechercher Rechercher Rechercher : Rechercher Rechercher Accueil Programme Qui sommes-nous ? Adhérez Faites un don 🛒 Solution Démocratique souhaite changer les règles du jeu à l’avantage de tous. En s’inspirant de ce qui marche bien ailleurs depuis longtemps. Adhérez Recevez notre newsletter Ce que nous voulons Comme beaucoup de Français, nous sommes préoccupés par la sécurité, le pouvoir d’achat, le changement climatique, la pauvreté ou les questions migratoires. Mais un constat s’impose : malgré les alternances politiques, les problèmes",
@@ -41185,7 +41113,7 @@
       "status": 200
     },
     "https://solutiondemocratique.fr/notre-solution/calendrier-president/": {
-      "checked_at": "2027-01-01T20:55:39+00:00",
+      "checked_at": "2027-01-02T07:50:55+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Présidentielle 2027 : découvrez le programme de notre candidat Aller au contenu Accueil Programme Qui sommes-nous ? Adhérez Faites un don 🛒 Rechercher : Rechercher Rechercher Accueil Notre solution (et notre stratégie) Calendrier une fois élu président Rechercher : Rechercher Rechercher Accueil Notre solution (et notre stratégie) Calendrier une fois élu président Accueil Programme Qui sommes-nous ? Adhérez Faites un don 🛒 Présidentielle 2027 : comment enfin donner aux élus locaux et citoyens marge de manoeuvre et contrôle Nous expliquons comment notre candidat s’engage à les mettre en œuvre dès le début du mandat deux réformes institutionnelles précises . Ces deux réformes répondent à une pr",
@@ -41197,7 +41125,7 @@
       "status": 200
     },
     "https://solutiondemocratique.fr/parrainage2027/": {
-      "checked_at": "2027-01-01T20:55:41+00:00",
+      "checked_at": "2027-01-02T07:50:57+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Parrainage 2027 - Solution Démocratique - Parti politique pour instaurer la démocratie directe Aller au contenu Accueil Programme Qui sommes-nous ? Adhérez Faites un don 🛒 Rechercher : Rechercher Rechercher Accueil Parrainage 2027 Rechercher : Rechercher Rechercher Accueil Parrainage 2027 Accueil Programme Qui sommes-nous ? Adhérez Faites un don 🛒 Avec Clara Egger, un projet pour répondre à une crise de confiance devenue centrale dans notre vie démocratique, en replaçant les citoyens et les élus locaux au cœur du fonctionnement politique. Accédez à notre formulaire d’intérêt Ce que nous voulons Depuis plusieurs années, un constat s’impose : une grande partie des Français ne croit plus que le",
@@ -41209,7 +41137,7 @@
       "status": 200
     },
     "https://trajectoire2027.fr/programme.html": {
-      "checked_at": "2027-01-01T20:55:19+00:00",
+      "checked_at": "2027-01-02T07:50:37+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": null,
       "excerpt": "Programme — Trajectoire Aller au contenu Le projet Programme Le tour de France L'équipe Presse FAQ Soutenir Programme « Le plus grand défi du 21 e siècle, ce n'est pas le changement climatique, l'effondrement des espèces, les crises migratoires ou économiques ; c'est notre capacité à construire des organisations qui pourront résoudre tous ces problèmes. » Jean-François Noubel En 2025, le fonctionnement de notre système politique est devenu la première préoccupation des Françaises et des Français (enquête Cevipof 2025). L'objectif d'une refonte institutionnelle est donc double : 01 Répondre à la colère Répondre à la colère d'une très large majorité de la population, qui considère que la class",
@@ -41221,7 +41149,7 @@
       "status": 200
     },
     "https://trajectoire2027.fr/qui-sommes-nous.html": {
-      "checked_at": "2027-01-01T20:55:19+00:00",
+      "checked_at": "2027-01-02T07:50:37+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": null,
       "excerpt": "L'équipe — Trajectoire Aller au contenu Le projet Programme Le tour de France L'équipe Presse FAQ Soutenir Qui sommes-nous ? Une équipe de six personnes convaincues qu'une démocratie plus juste est possible. 6 personnes dans l'équipe 58 maires rencontrés 3 promesses de parrainage Candidat élection présidentielle Manolo Mlekuz Première carte en main à 15 ans, j'ai adhéré au PS avant de me retrouver en stage à La France Insoumise, puis à militer sous les couleurs du Nouveau Front Populaire dans le 93. Le bilan ? Un désenchantement total. J'ai vu de l'intérieur le fonctionnement de la politique traditionnelle : ses petits arrangements, son entre-soi étanche et ces acteurs qui la traitent comme ",
@@ -41233,7 +41161,7 @@
       "status": 200
     },
     "https://upr.fr/": {
-      "checked_at": "2027-01-01T20:55:42+00:00",
+      "checked_at": "2027-01-02T07:50:58+00:00",
       "content_type": "text/html",
       "etag": null,
       "excerpt": "Union Populaire RÃ©publicaine DÃ©couvrir l'UPR Programme ActualitÃ©s S'engager Presse Boutique Contact Espace membre N i g a u c h e n i d r o i t e : u n i s p o u r l a F r a n c e ! R e j o i g n e z l e m o u v e m e n t . AdhÃ©rer Ã l'UPR Faire un don Union Populaire RÃ©publicaine Pour le Frexit , avec FranÃ§ois Asselineau AdhÃ©rer Ã l'UPR Faire un don Le programme Ãlection prÃ©sidentielle 2027 Pour mener Ã bien la campagne prÃ©sidentielle de 2027, nous avons impÃ©rativement besoin d'un budget minimal de 1 500 000 â¬. Chacune de vos adhÃ©sions, chacun de vos dons sont comptabilisÃ©s en temps rÃ©el dans ce compteur, qui permet de suivre la rÃ©alisation de cet objectif. 0Â â¬ collectÃ©",
@@ -41241,11 +41169,11 @@
       "last_modified": null,
       "owner": "Union populaire républicaine",
       "resolved_url": "https://upr.fr/",
-      "sha256": "94a579d2115dc9eefb364b96d2fbd195e6cf29af156cceff5455cb0f52edc9bd",
+      "sha256": "322889a4d001d78a1400b2cfb1bf81ca63df240557755659b47d7f346ad6c9ca",
       "status": 200
     },
     "https://www.debout-la-france.fr/": {
-      "checked_at": "2027-01-01T20:54:50+00:00",
+      "checked_at": "2027-01-02T07:50:16+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Debout La France - Une France Indépendante, des Français Libres Passer au contenu Debout La France Projet Actualités NDA Organisation DLF Près de chez vous Le Bureau National Les Chargés de mission régionaux Les Conseillers Nationaux Espace Militant Statuts Debout La France Boutique Contact Nous contacter DLF près de chez vous Recherche : DONNER ADHÉRER Projet Actualités NDA Organisation DLF Près de chez vous Le Bureau National Les Chargés de mission régionaux Les Conseillers Nationaux Espace Militant Statuts Debout La France Boutique Contact Nous contacter DLF près de chez vous UNE FRANCE INDÉPENDANTE, DES FRANÇAIS LIBRES ! ILS ONT DES MILLIONS, NOUS AVONS DES CONVICTIONS ! AIDEZ-NOUS À LIB",
@@ -41253,11 +41181,11 @@
       "last_modified": null,
       "owner": "Debout la France",
       "resolved_url": "https://www.debout-la-france.fr/",
-      "sha256": "0a42ff4db217ac73d5e90a65969d6e320ffec17c131407feaf3891d4ad200072",
+      "sha256": "615dee4011776a50df34bdb7d0c3e7e726b50950d98fe11dc600900f06be59ec",
       "status": 200
     },
     "https://www.debout-la-france.fr/notre-projet/": {
-      "checked_at": "2027-01-01T20:54:50+00:00",
+      "checked_at": "2027-01-02T07:50:17+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Projet - Debout La France Passer au contenu Debout La France Projet Actualités NDA Organisation DLF Près de chez vous Le Bureau National Les Chargés de mission régionaux Les Conseillers Nationaux Espace Militant Statuts Debout La France Boutique Contact Nous contacter DLF près de chez vous Recherche : DONNER ADHÉRER Projet Actualités NDA Organisation DLF Près de chez vous Le Bureau National Les Chargés de mission régionaux Les Conseillers Nationaux Espace Militant Statuts Debout La France Boutique Contact Nous contacter DLF près de chez vous Le Projet de Debout La France Retrouvez notre projet, nos idées pour permettre de retrouver l'indépendance de la France et la liberté des Français Le pr",
@@ -41269,7 +41197,7 @@
       "status": 200
     },
     "https://www.dupontaignan.fr/": {
-      "checked_at": "2027-01-01T20:55:23+00:00",
+      "checked_at": "2027-01-02T07:50:40+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Nicolas Dupont-Aignan - Candidat à l'élection présidentielle 2027 ! Skip to content Skip to footer DUPONT-AIGNAN 2027 Aider Donner Actualités Parrainages Projet Réseaux sociaux Nicolas Dupont-Aignan Contact Équipe Rechercher Accueil Actualités Rechercher 2027 Projet NDA Contact Accueil Projet Rechercher Donnez Contact Aider Donner Donner LIBÉRONS LA FRANCE ! PARTAGEZ ! Partagez nos réseaux sociaux ! Je partage DONNEZ ! Donnez-nous les moyens de faire campagne ! Je donne MILITEZ ! Défendez nos idées ! Je contribue Faire un don ! Donnez-nous les moyens de faire campagne ! 5 € 50 € 100 € 1000 € 4600 € Autre Libérons la France ! · Discours de rentrée de Nicolas Dupont-Aignan À l’occasion de la p",
@@ -41277,11 +41205,11 @@
       "last_modified": null,
       "owner": "Nicolas Dupont-Aignan",
       "resolved_url": "https://www.dupontaignan.fr/",
-      "sha256": "b3df78f02473161b1e7e0826c8d62b7c7d8d8782653a93e49bfab70cc608ac14",
+      "sha256": "a7c9b512c1ffce5afd0b8004b4e565034f71751438b0ff1b1aea7ba18bf47bcf",
       "status": 200
     },
     "https://www.edouardphilippe.fr/": {
-      "checked_at": "2027-01-01T20:55:46+00:00",
+      "checked_at": "2027-01-02T07:51:01+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": null,
       "excerpt": "Avec Édouard — Édouard Philippe, présidentielle 2027 Aller au contenu Aller au contenu principal Édouard Philippe — Présidentielle 2027 Édouard Philippe Le programme Actus Déplacements Dans les médias L’équipe L’équipe de campagne Les jeunes avec Édouard Les comités avec Édouard Les élus avec Édouard Donner Boutique Rejoindre Rejoindre → Donner Boutique Rejoindre Édouard Philippe Le programme Actus Déplacements Dans les médias L’équipe L’équipe de campagne Les jeunes avec Édouard Les comités avec Édouard Les élus avec Édouard Édouard Philippe Défiler janv. 24 2027 Grand meeting Arras Dimanche 24 janvier 2027 Je m’inscris → 🚌 Transport gratuit pour venir à Arras La campagne affrète des trains",
@@ -41293,7 +41221,7 @@
       "status": 200
     },
     "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-conquerante": {
-      "checked_at": "2027-01-01T20:55:46+00:00",
+      "checked_at": "2027-01-02T07:51:02+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": null,
       "excerpt": "Le programme — Avec Édouard 2027 Aller au contenu Édouard Philippe Le programme Actus Déplacements Dans les médias L’équipe L’équipe de campagne Les jeunes avec Édouard Les comités avec Édouard Les élus avec Édouard Donner Boutique Rejoindre Rejoindre → Donner Boutique Rejoindre Édouard Philippe Le programme Actus Déplacements Dans les médias L’équipe L’équipe de campagne Les jeunes avec Édouard Les comités avec Édouard Les élus avec Édouard Le programme Que prévoit le programme pour vous ? Rechercher dans le programme Par exemple : « Que propose Édouard Philippe pour la justice ? » Le livret du programme, volume 1 Les propositions d’Édouard Philippe réunies dans un livret à lire, à imprimer",
@@ -41305,7 +41233,7 @@
       "status": 200
     },
     "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere": {
-      "checked_at": "2027-01-01T20:55:47+00:00",
+      "checked_at": "2027-01-02T07:51:02+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": null,
       "excerpt": "Le programme — Avec Édouard 2027 Aller au contenu Édouard Philippe Le programme Actus Déplacements Dans les médias L’équipe L’équipe de campagne Les jeunes avec Édouard Les comités avec Édouard Les élus avec Édouard Donner Boutique Rejoindre Rejoindre → Donner Boutique Rejoindre Édouard Philippe Le programme Actus Déplacements Dans les médias L’équipe L’équipe de campagne Les jeunes avec Édouard Les comités avec Édouard Les élus avec Édouard Le programme Que prévoit le programme pour vous ? Rechercher dans le programme Par exemple : « Que propose Édouard Philippe pour la justice ? » Le livret du programme, volume 1 Les propositions d’Édouard Philippe réunies dans un livret à lire, à imprimer",
@@ -41317,7 +41245,7 @@
       "status": 200
     },
     "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure": {
-      "checked_at": "2027-01-01T20:55:48+00:00",
+      "checked_at": "2027-01-02T07:51:03+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": null,
       "excerpt": "Le programme — Avec Édouard 2027 Aller au contenu Édouard Philippe Le programme Actus Déplacements Dans les médias L’équipe L’équipe de campagne Les jeunes avec Édouard Les comités avec Édouard Les élus avec Édouard Donner Boutique Rejoindre Rejoindre → Donner Boutique Rejoindre Édouard Philippe Le programme Actus Déplacements Dans les médias L’équipe L’équipe de campagne Les jeunes avec Édouard Les comités avec Édouard Les élus avec Édouard Le programme Que prévoit le programme pour vous ? Rechercher dans le programme Par exemple : « Que propose Édouard Philippe pour la justice ? » Le livret du programme, volume 1 Les propositions d’Édouard Philippe réunies dans un livret à lire, à imprimer",
@@ -41329,7 +41257,7 @@
       "status": 200
     },
     "https://www.generationecologie.fr/2026/11/03/delphine-batho-candidate-de-lecologie-a-lelection-presidentielle-de-2027/": {
-      "checked_at": "2027-01-01T20:54:52+00:00",
+      "checked_at": "2027-01-02T07:50:18+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Delphine Batho, candidate de l’écologie à l’élection présidentielle de 2027 - Génération Écologie Aller au contenu À propos Notre raison d’être Qui sommes-nous ? Nos valeurs Notre projet Notre organisation L’équipe Le réseau des élues et élus Les groupes locaux Les commissions thématiques S’informer Nos positions Nos actualités Nos communiqués Nos résolutions politiques Nos ressources Nos podcasts Nos publications Nous suivre S'abonner à la newsletter Nos prochains évènements Agir avec nous Échanger Nous contacter S’engager Adhérer Faire un don Militer Matériel de campagne Action locale Newsletter Retour à l'accueil Nos actualités Delphine Batho, candidate de l’écologie… Delphine Batho, cand",
@@ -41341,7 +41269,7 @@
       "status": 200
     },
     "https://www.generationecologie.fr/a-propos/generation-ecologie/notre-projet/": {
-      "checked_at": "2027-01-01T20:55:02+00:00",
+      "checked_at": "2027-01-02T07:50:26+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Notre projet - Génération Écologie Aller au contenu À propos Notre raison d’être Qui sommes-nous ? Nos valeurs Notre projet Notre organisation L’équipe Le réseau des élues et élus Les groupes locaux Les commissions thématiques S’informer Nos positions Nos actualités Nos communiqués Nos résolutions politiques Nos ressources Nos podcasts Nos publications Nous suivre S'abonner à la newsletter Nos prochains évènements Agir avec nous Échanger Nous contacter S’engager Adhérer Faire un don Militer Matériel de campagne Action locale Newsletter Retour à l'accueil À propos Notre raison d’être Notre projet Notre projet Les réponses à l’état d’urgence écologique qui ont prévalu jusqu’ici ont échoué. Gén",
@@ -41353,31 +41281,31 @@
       "status": 200
     },
     "https://www.jerome-guedj.fr/": {
-      "checked_at": "2027-01-01T20:55:10+00:00",
+      "checked_at": "2027-01-02T07:50:29+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": "W/\"e75f567ddfd8b937438da4577f039d9f\"",
       "excerpt": "Jérôme Guedj — Député de l'Essonne",
       "kind": "registry_source",
-      "last_modified": "Wed, 30 Dec 2026 15:39:19 GMT",
+      "last_modified": "Wed, 30 Dec 2026 15:22:06 GMT",
       "owner": "Jérôme Guedj",
       "resolved_url": "https://www.jerome-guedj.fr/",
       "sha256": "8f0fc94b5094bf91786320a525737bbfe73aed3536110e6e63aecdae12df2c62",
       "status": 200
     },
     "https://www.jerome-guedj.fr/la-clarte-plutot-que-les-slogans-pourquoi-jai-annonce-ma-candidature-pour-2027/": {
-      "checked_at": "2027-01-01T20:55:10+00:00",
+      "checked_at": "2027-01-02T07:50:29+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": "W/\"e75f567ddfd8b937438da4577f039d9f\"",
       "excerpt": "Jérôme Guedj — Député de l'Essonne",
       "kind": "candidate_official_evidence",
-      "last_modified": "Thu, 31 Dec 2026 11:06:12 GMT",
+      "last_modified": "Wed, 30 Dec 2026 16:02:17 GMT",
       "owner": "Jérôme Guedj",
       "resolved_url": "https://www.jerome-guedj.fr/la-clarte-plutot-que-les-slogans-pourquoi-jai-annonce-ma-candidature-pour-2027/",
       "sha256": "8f0fc94b5094bf91786320a525737bbfe73aed3536110e6e63aecdae12df2c62",
       "status": 200
     },
     "https://www.karimbouamrane2027.org/": {
-      "checked_at": "2027-01-01T20:55:10+00:00",
+      "checked_at": "2027-01-02T07:50:30+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": "W/\"1569b-1a0f977b8c0\"",
       "excerpt": "Karim Bouamrane 2027 — La France Humaine & Forte ♥ Je soutiens Je fais un don → Parce que nous avons pris conscience de notre force Je soutiens → Karim Bouamrane 2027 La force c’est nous Karim Bouamrane 2027 La force c’est nous Karim Bouamrane 2027 La force c’est nous Karim Bouamrane 2027 La force c’est nous Le manifeste Mes chèr-e-s compatriotes, Je suis candidat à la présidence de la République parce que je veux une France humaine, une France forte. Je suis candidat parce que nous sommes la majorité à vouloir un projet qui améliore concrètement la vie des Françaises et des Français, en les respectant tous, sans les opposer, sans les stigmatiser, en leur donnant un véritable espoir républic",
@@ -41389,7 +41317,7 @@
       "status": 200
     },
     "https://www.la-convention.fr/": {
-      "checked_at": "2027-01-01T20:55:11+00:00",
+      "checked_at": "2027-01-02T07:50:30+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "La Convention - Site Toggle navigation Public Profile Settings Login & security Spread the word Your pages Qui sommes-nous? Événements et Propositions Pôle Jeunes X (Twitter) Youtube Inscription à la lettre d'information Lire la lettre en intégralité (86 pages) Lire le résumé de la lettre (8 pages) Écouter la lettre lue (Le feuilleton audio) Répondre à la lettre #JeRépondsÀBernard Partager la lettre X Instagram Facebook WhatsApp LinkedIn E-mail Lancé à l’initiative de Bernard Cazeneuve en mars 2023, notre mouvement — La Convention — a vocation à rassembler des femmes et des hommes qui souhaitent construire, pour notre pays, un projet social-démocrate, républicain, humaniste et écologique. Is",
@@ -41402,7 +41330,7 @@
       "status": 403
     },
     "https://www.lafrancehumaineetforte.fr/": {
-      "checked_at": "2027-01-01T20:55:11+00:00",
+      "checked_at": "2027-01-02T07:50:31+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": "W/\"1569b-1a0f977b8c0\"",
       "excerpt": "Karim Bouamrane 2027 — La France Humaine & Forte ♥ Je soutiens Je fais un don → Parce que nous avons pris conscience de notre force Je soutiens → Karim Bouamrane 2027 La force c’est nous Karim Bouamrane 2027 La force c’est nous Karim Bouamrane 2027 La force c’est nous Karim Bouamrane 2027 La force c’est nous Le manifeste Mes chèr-e-s compatriotes, Je suis candidat à la présidence de la République parce que je veux une France humaine, une France forte. Je suis candidat parce que nous sommes la majorité à vouloir un projet qui améliore concrètement la vie des Françaises et des Français, en les respectant tous, sans les opposer, sans les stigmatiser, en leur donnant un véritable espoir républic",
@@ -41414,7 +41342,7 @@
       "status": 200
     },
     "https://www.lafrancehumaniste.fr/": {
-      "checked_at": "2027-01-01T20:55:12+00:00",
+      "checked_at": "2027-01-02T07:50:32+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "La France Humaniste — Le mouvement de Dominique de Villepin Projet France 2027 Chroniques Agir ! Élus, Parrainez ! Adhérer Faire un don Projet France 2027 Chroniques Agir ! Élus, Parrainez ! contact@lafrancehumaniste.fr Adhérer Faire un don Dominique de Villepin est candidat Rejoindre dès maintenant Faire un don Je suis élu et souhaite parrainer Dominique de Villepin est candidat Rejoindre dès maintenant Faire un don Je suis élu et souhaite parrainer L’application et le site de mobilisation de La France Humaniste Passez à l’action avec Agir ! Trouvez votre Cercle Humaniste parmi plus de 1 000 partout en France, rejoignez les actions et les événements près de chez vous et retrouvez tous les k",
@@ -41426,31 +41354,31 @@
       "status": 200
     },
     "https://www.lutte-ouvriere.org/": {
-      "checked_at": "2027-01-01T20:55:18+00:00",
+      "checked_at": "2027-01-02T07:50:36+00:00",
       "content_type": "text/html",
-      "etag": null,
+      "etag": "\"18535-6640e6eb5ec80-gzip\"",
       "excerpt": "Portail de Lutte ouvriÃ¨re Portail Journal Revue CLT AudioLO Union communiste internationaliste FÃªte Nous soutenir Les autres sites Portail Journal Revue CLT AudioLO Union communiste internationaliste FÃªte Nous soutenir ActualitÃ©s Dans le monde Dans les entreprises Interventions de nos Ã©lus Leur sociÃ©tÃ© Municipales 2026 PrÃ©sidentielle - Programme Ãditoriaux CommuniquÃ©s BrÃ¨ves Agenda Meetings Affiches Autocollants Revue de presse Qui sommes-nousÂ ? PrÃ©sentation Notre organisation Nos idÃ©es et positions politiques En rÃ©gions Auvergne-RhÃ´ne-Alpes Bourgogne-Franche-ComtÃ© Bretagne Centre-Val de Loire Grand Est Hauts-de-France Ãle-de-France Paris Seine-et-Marne Yvelines Essonne Hau",
       "kind": "party_official",
-      "last_modified": null,
+      "last_modified": "Sat, 02 Jan 2027 04:10:10 GMT",
       "owner": "Lutte ouvrière",
       "resolved_url": "https://www.lutte-ouvriere.org/",
       "sha256": "981bb3cb10a216f5e0e3cf3b3efe26ac3666990b9569e2ee803dc59d600ac49c",
       "status": 200
     },
     "https://www.lutte-ouvriere.org/portail/nathalie-arthaud.html": {
-      "checked_at": "2027-01-01T20:55:21+00:00",
+      "checked_at": "2027-01-02T07:50:39+00:00",
       "content_type": "text/html",
-      "etag": null,
+      "etag": "\"aa20-6640e68830280-gzip\"",
       "excerpt": "Le site de Nathalie Arthaud ActualitÃ©s Agenda MultimÃ©dia Nos positions Contact Menu Menu Accueil ActualitÃ©s Agenda MultimÃ©dia Nos positions Contact Ãlection prÃ©sidentielle 2027 Le camp des travailleurs Rejoindre la campagne Nos positions Â« Ouvriers, employÃ©s, notre travail fait tourner toute la sociÃ©tÃ©Â ! Eh bien, nous avons les moyens de la faire tourner Ã lâendroit, de faire passer les intÃ©rÃªts des familles populaires avant les dividendes de TotalEnergies, avant les exigences du Medef. Lire le texte intÃ©gral RÃ©duire le texte Le Medef dicte son programme, les travailleurs doivent imposer le leurÂ ! Au supermarchÃ©, Ã la pompe Ã essence, devant les factures dâÃ©lectricitÃ©,",
       "kind": "registry_source",
-      "last_modified": null,
+      "last_modified": "Sat, 02 Jan 2027 04:08:26 GMT",
       "owner": "Nathalie Arthaud",
       "resolved_url": "https://www.lutte-ouvriere.org/portail/nathalie-arthaud.html",
       "sha256": "f4053e8671c531a550f35d4ec986917933a72b203fd478e377f2d1184015031c",
       "status": 200
     },
     "https://www.parti-reconquete.fr/": {
-      "checked_at": "2027-01-01T20:55:33+00:00",
+      "checked_at": "2027-01-02T07:50:49+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "RECONQUÊTE! · Le mouvement d'Éric Zemmour Aller au contenu Notre mouvement L’équipe J’agis Génération Z Contact Espace adhérent Athos Faire un don J’adhère Faire un don J’adhère Notre mouvement L’équipe J’agis Génération Z Contact Le Parlement européen Actualités La boutique ↗ Les pétitions Nos tracts Les Parents Vigilants ↗ sarahknafo.fr ↗ combienjegagne.fr ↗ budget2027.fr ↗ Athos — espace adhérent Je milite Rejoignez les équipes pour participer aux actions nationales et locales de Reconquête. J’adhère Devenez membre officiel de Reconquête et soutenez durablement notre action politique. Je m’informe Recevez les actualités de Reconquête, d’Éric Zemmour et de Sarah Knafo. Je donne Soutenez co",
@@ -41458,23 +41386,23 @@
       "last_modified": null,
       "owner": "Reconquête",
       "resolved_url": "https://www.parti-reconquete.fr/",
-      "sha256": "d7f564bd1658dfbac0cf25c2e12b5b5f205c3c518c8752d119b3b3a639bd77ba",
+      "sha256": "cb558dfa81f9945d8a05a9fe08e6ef75624be965e019660f38bcf7cdf5ef7d31",
       "status": 200
     },
     "https://www.parti-socialiste.fr/": {
-      "checked_at": "2027-01-01T20:55:29+00:00",
+      "checked_at": "2027-01-02T07:50:45+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Parti Socialiste Aller au contenu Le Parti Socialiste Fermer Le Parti Socialiste Ouvrir Le Parti Socialiste Le Parti Socialiste Le Premier Secrétaire Figure clé du rassemblement de la gauche en France, Olivier Faure a mené une carrière de conseiller politique et de député avant de devenir premier secrétaire du Parti socialiste en 2018 Les instances Comprendre les instances de démocratie interne Nos fédérations Les fédérations socialistes, actrices du militantisme quotidien Nos élu·e·s Le Parti socialiste bénéficie du maillage territorial le plus fin des partis politiques de gauche Nos porte-parole Découvrez celles et ceux qui s’engagent au quotidien pour faire entendre nos valeurs Nos parten",
       "kind": "party_official",
-      "last_modified": "Fri, 01 Jan 2027 18:07:45 GMT",
+      "last_modified": "Sat, 02 Jan 2027 07:07:04 GMT",
       "owner": "Parti socialiste",
       "resolved_url": "https://parti-socialiste.fr/",
       "sha256": "d335f41f9180974ea2d7f6e3a143a182f1ecd099a3e28c589b9da3425985578c",
       "status": 200
     },
     "https://www.pcf.fr/": {
-      "checked_at": "2027-01-01T20:55:25+00:00",
+      "checked_at": "2027-01-02T07:50:42+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Site Internet du PCF Aller au contenu Rechercher sur le site Actualités Le Parti L'histoire du PCF Les élu·es Le siège du Parti communiste français - L’Espace Niemeyer Les fédérations Le CN et le CEN Les secteurs Adhérer (nouvel onglet) Agir Rechercher sur le site Menu Fermer Actualités Le Parti Retour au menu Le Parti L'histoire du PCF Les élu·es Le siège du Parti communiste français - L’Espace Niemeyer Les fédérations Le CN et le CEN Les secteurs Adhérer Agir Nous contacter Partager cette page Fermer la recherche Que cherchez-vous ? Rechercher sur le site Rechercher Voir tous les résultats Vous cherchez ? Adhérer ↑ ↓ parcourir · Entrée ouvrir · Échap fermer · / chercher depuis n’importe qu",
@@ -41486,7 +41414,7 @@
       "status": 200
     },
     "https://www.pcf.fr/le_programme": {
-      "checked_at": "2027-01-01T20:55:25+00:00",
+      "checked_at": "2027-01-02T07:50:42+00:00",
       "content_type": "text/html; charset=UTF-8",
       "kind": "party_programme",
       "last_fetch_error": "HTTP 404",
@@ -41495,7 +41423,7 @@
       "status": 404
     },
     "https://www.pcf.fr/presidentielle2027_fabien_roussel_designe_candidat": {
-      "checked_at": "2027-01-01T20:54:54+00:00",
+      "checked_at": "2027-01-02T07:50:20+00:00",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "excerpt": "Élection présidentielle : Fabien Roussel désigné candidat à 72% par les communistes — Site Internet du PCF Aller au contenu Rechercher sur le site Actualités Le Parti L'histoire du PCF Les élu·es Le siège du Parti communiste français - L’Espace Niemeyer Les fédérations Le CN et le CEN Les secteurs Adhérer (nouvel onglet) Agir Rechercher sur le site Menu Fermer Actualités Le Parti Retour au menu Le Parti L'histoire du PCF Les élu·es Le siège du Parti communiste français - L’Espace Niemeyer Les fédérations Le CN et le CEN Les secteurs Adhérer Agir Nous contacter Partager cette page Fermer la recherche Que cherchez-vous ? Rechercher sur le site Rechercher Voir tous les résultats Vous cherchez ?",
@@ -41507,7 +41435,7 @@
       "status": 200
     },
     "https://www.philippe-brun.fr/": {
-      "checked_at": "2027-01-01T20:55:29+00:00",
+      "checked_at": "2027-01-02T07:50:46+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": "W/\"0a7830fc3c2e342c7d667edbe3cfc516\"",
       "excerpt": "Philippe Brun · Le candidat des salaires Philippe Brun, le candidat des salaires. Rejoignez une campagne nationale de proximité pour remettre les salaires, les factures, le logement et les services publics au centre du débat. Nom Code postal Email Téléphone Rejoindre J’accepte d’être contacté par l’équipe de campagne de Philippe Brun. Philippe Brun Menu Pouvoir d'achat Programme Simulateur Fête populaire La caisse populaire Signer la pétition Notre proposition : le salaire Brun Le salaire Brun rend la CSG progressive pour augmenter le salaire net des travailleurs qui en ont le plus besoin. Le principe est simple : les bas salaires paient moins de CSG, puis le taux remonte progressivement jus",
@@ -41519,7 +41447,7 @@
       "status": 200
     },
     "https://www.philippe-brun.fr/actualites/salaire-brun-proposition-pouvoir-achat": {
-      "checked_at": "2027-01-01T20:55:29+00:00",
+      "checked_at": "2027-01-02T07:50:46+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": "W/\"4q1sj7ba8olob\"",
       "excerpt": "Le salaire brun, proposition centrale pour augmenter le net · Philippe Brun Philippe Brun Menu Pouvoir d'achat Programme Simulateur Fête populaire La caisse populaire Signer la pétition Retour Pouvoir d'achat · 21 juin 2026 Le salaire brun, proposition centrale pour augmenter le net Une CSG progressive pour redonner du pouvoir d’achat aux bas et moyens salaires sans complexifier la fiche de paie. Le salaire brun part d’un constat simple : beaucoup de Français travaillent, mais ne voient pas assez la différence sur leur salaire net à la fin du mois. La proposition consiste à rendre la CSG progressive. Les bas et moyens salaires paieraient moins, puis le taux remonterait graduellement jusqu’au",
@@ -41531,31 +41459,31 @@
       "status": 200
     },
     "https://www.revolutionpermanente.fr/": {
-      "checked_at": "2027-01-01T20:55:34+00:00",
+      "checked_at": "2027-01-02T07:50:50+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": null,
       "excerpt": "Revolution Permanente × Qui sommes-nous ? Nous rejoindre Faire un don Anasse 2027 Politique Notre Classe International Racisme et violences d’État Genre et Sexualités Écologie Jeunesse Formations Armes de la critique Nous rejoindre Faire un don Édito Derniers vœux de Macron : dix ans d’offensives patronales et de résistances ouvrières et populaires Faites un don ! SOUSCRIPTION 2026 : construire une gauche RÉVOLUTIONNAIRE à la hauteur de la période Vidéo 🎥🇨🇺 Les États-Unis BOMBARDENT Cuba : à bas l’agression IMPÉRIALISTE de Trump ! - INTERRÈGNE Présidentielle 500 parrainages : on avance, mais on a besoin de votre soutien. Rejoignez-nous ! Édito Trump bombarde Cuba : pour la défense de l’île e",
       "kind": "party_official",
-      "last_modified": "Fri, 01 Jan 2027 20:51:06 GMT",
+      "last_modified": "Sat, 02 Jan 2027 07:46:58 GMT",
       "owner": "Révolution Permanente",
       "resolved_url": "https://www.revolutionpermanente.fr/",
-      "sha256": "7490b8a44fdd5a78b4d0c144eb0e570cc7274e1e6ade5f6b5e4ab1ed1d1b059f",
+      "sha256": "6f7f57e866d40b61ceaa56ad84491c35eb6c4a01aa3b0ff7214f91d6954fc806",
       "status": 200
     },
     "https://www.revolutionpermanente.fr/Anasse-Kazib-2027": {
-      "checked_at": "2027-01-01T20:54:44+00:00",
+      "checked_at": "2027-01-02T07:50:11+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": null,
       "excerpt": "Anasse Kazib 2027 × Qui sommes-nous ? Nous rejoindre Faire un don Anasse 2027 Politique Notre Classe International Racisme et violences d’État Genre et Sexualités Écologie Jeunesse Formations Armes de la critique Nous rejoindre Faire un don Anasse Kazib 2027 Présidentielle 500 parrainages : on avance, mais on a besoin de votre soutien. Rejoignez-nous ! 30 décembre 2026 Faites un don ! SOUSCRIPTION 2026 : construire une gauche RÉVOLUTIONNAIRE à la hauteur de la période 30 décembre 2026 Vidéo « Solidarité avec Cuba ! » : Anasse Kazib dénonce l’agression impérialiste contre Cuba 28 décembre 2026 Saint-Denis La gauche au pouvoir à Saint-Denis et l’enjeu d’une politique indépendante : billet d’An",
       "kind": "registry_source",
-      "last_modified": "Fri, 01 Jan 2027 20:54:44 GMT",
+      "last_modified": "Sat, 02 Jan 2027 07:40:49 GMT",
       "owner": "Anasse Kazib",
       "resolved_url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027",
       "sha256": "83ea911819d7a7910c1e6fd2aad66f112f923494a7a2ded88631e9bb1fbf17ce",
       "status": 200
     },
     "https://www.unenouvelleenergie.fr/": {
-      "checked_at": "2027-01-01T20:55:24+00:00",
+      "checked_at": "2027-01-02T07:50:41+00:00",
       "content_type": "text/html; charset=utf-8",
       "etag": "\"6up2e5o6rm48l0\"",
       "excerpt": "Nouvelle Énergie - David Lisnard Aller au contenu Réglages d’affichage Mon compte Agenda Nous contacter J’adhère Découvrir notre parti Programme Actualités Donnez J’adhère Explorer Découvrir notre parti À propos David Lisnard Une nouvelle espérance Vos questions Notre organisation L’équipe Les relais Comment contribuer ? Groupes de soutien Notre vision Notre credo Notre programme Explorer Programme Être maître de notre destin Réussir une nouvelle ambition française Générer un renouveau civique La réponse à vos questions Apporter vos idées Explorer Actualités Nos actualités Dans les médias Nos évènements Nouvelle Énergie · avec David Lisnard Les idées avancent quand on s’engage. Une France pl",
@@ -41567,9 +41495,9 @@
       "status": 200
     },
     "https://www.unenouvelleenergie.fr/notre-programme/": {
-      "checked_at": "2027-01-01T20:55:24+00:00",
+      "checked_at": "2027-01-02T07:50:41+00:00",
       "content_type": "text/html; charset=utf-8",
-      "etag": "\"wr4hgyl3dr4dyv\"",
+      "etag": "\"52aecwqu2a4dza\"",
       "excerpt": "Le programme pour 2027 | Nouvelle Énergie Aller au contenu Réglages d’affichage Mon compte Agenda Nous contacter J’adhère Découvrir notre parti Programme Actualités Donnez J’adhère Explorer Découvrir notre parti À propos David Lisnard Une nouvelle espérance Vos questions Notre organisation L’équipe Les relais Comment contribuer ? Groupes de soutien Notre vision Notre credo Notre programme Explorer Programme Être maître de notre destin Réussir une nouvelle ambition française Générer un renouveau civique La réponse à vos questions Apporter vos idées Explorer Actualités Nos actualités Dans les médias Nos évènements Notre programme Le programme de Nouvelle Énergie pour 2027 Trois axes pour la Fr",
       "kind": "party_programme",
       "last_modified": null,
@@ -41579,7 +41507,7 @@
       "status": 200
     },
     "https://www.upr.fr/": {
-      "checked_at": "2027-01-01T20:55:43+00:00",
+      "checked_at": "2027-01-02T07:50:59+00:00",
       "content_type": "text/html",
       "etag": null,
       "excerpt": "Union Populaire RÃ©publicaine DÃ©couvrir l'UPR Programme ActualitÃ©s S'engager Presse Boutique Contact Espace membre N i g a u c h e n i d r o i t e : u n i s p o u r l a F r a n c e ! R e j o i g n e z l e m o u v e m e n t . AdhÃ©rer Ã l'UPR Faire un don Union Populaire RÃ©publicaine Pour le Frexit , avec FranÃ§ois Asselineau AdhÃ©rer Ã l'UPR Faire un don Le programme Ãlection prÃ©sidentielle 2027 Pour mener Ã bien la campagne prÃ©sidentielle de 2027, nous avons impÃ©rativement besoin d'un budget minimal de 1 500 000 â¬. Chacune de vos adhÃ©sions, chacun de vos dons sont comptabilisÃ©s en temps rÃ©el dans ce compteur, qui permet de suivre la rÃ©alisation de cet objectif. 0Â â¬ collectÃ©",
@@ -41587,7 +41515,7 @@
       "last_modified": null,
       "owner": "Union populaire républicaine",
       "resolved_url": "https://upr.fr/",
-      "sha256": "94a579d2115dc9eefb364b96d2fbd195e6cf29af156cceff5455cb0f52edc9bd",
+      "sha256": "322889a4d001d78a1400b2cfb1bf81ca63df240557755659b47d7f346ad6c9ca",
       "status": 200
     }
   },
@@ -41614,7 +41542,7 @@
         17,
         18
       ],
-      "checked_at": "2027-01-01T20:57:45+00:00",
+      "checked_at": "2027-01-02T07:52:47+00:00",
       "complete": false,
       "contiguous": true,
       "coverage_urls": [

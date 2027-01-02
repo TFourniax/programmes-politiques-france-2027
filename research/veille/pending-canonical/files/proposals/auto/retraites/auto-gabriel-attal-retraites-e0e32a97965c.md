@@ -5,7 +5,7 @@ entity_id: gabriel-attal
 topic: retraites
 certainty: explicit
 proposal_status: current
-source_document_ids: [auto-gabriel-attal-2026-08-27-c72959d3e62d, auto-gabriel-attal-2026-08-27-79cc45a91781]
+source_document_ids: [auto-gabriel-attal-2026-08-27-c72959d3e62d, auto-gabriel-attal-2026-08-27-79cc45a91781, auto-gabriel-attal-2026-08-27-6b684b0f19ab]
 source_url: https://attalpresident.fr/programme/mesures/retraite-duree-cotisation
 source_tier: tier_1_primary_official
 first_documented_at: '2026-08-27'
@@ -15,8 +15,9 @@ verification_method: primary_source_exact_quote_plus_independent_gemini_verifier
 evidence_sha256: 27dc3189f665d1cec2fb5328e78e27684bd1788715f56875f62478901b37e77c
 generated_by: scripts/auto_promote.py
 source_urls: ['https://attalpresident.fr/programme/mesures/retraite-duree-cotisation']
-evidence_sha256s: [27dc3189f665d1cec2fb5328e78e27684bd1788715f56875f62478901b37e77c, 9ce93b3059b21e5377d1bcd5861a80858ec0f9bac7b5aa05ecf8df2855816bb5]
-confirmation_count: 2
+evidence_sha256s: [27dc3189f665d1cec2fb5328e78e27684bd1788715f56875f62478901b37e77c, 9ce93b3059b21e5377d1bcd5861a80858ec0f9bac7b5aa05ecf8df2855816bb5,
+  6e34ea819dfa1d44724bcf9948b0388b7baa4a8cc3933144f6aff0aaf071132f]
+confirmation_count: 3
 last_confirmed_at: '2026-08-27'
 ---
 
